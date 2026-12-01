@@ -1,0 +1,112 @@
+Evaluating set functions...:   0%|          | 0/114 [00:00<?, ?it/s]Evaluating set functions...:  21%|##1       | 24/114 [00:00<00:02, 42.82it/s]Evaluating set functions...:  32%|###1      | 36/114 [00:01<00:04, 18.58it/s]Evaluating set functions...:  42%|####2     | 48/114 [00:02<00:04, 14.63it/s]Evaluating set functions...:  53%|#####2    | 60/114 [00:04<00:04, 12.70it/s]Evaluating set functions...:  63%|######3   | 72/114 [00:05<00:03, 11.81it/s]Evaluating set functions...:  74%|#######3  | 84/114 [00:06<00:02, 11.27it/s]Evaluating set functions...:  84%|########4 | 96/114 [00:07<00:01, 12.45it/s]Evaluating set functions...:  95%|#########4| 108/114 [00:08<00:00, 12.60it/s]Evaluating set functions...: 100%|##########| 114/114 [00:08<00:00, 14.24it/s]
+cadrift_none_0 done
+Evaluating set functions...:   0%|          | 0/8 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 8/8 [00:00<00:00, 5317.66it/s]
+cadrift_none_1 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 4003.15it/s]
+cadrift_none_10 done
+Evaluating set functions...:   0%|          | 0/81 [00:00<?, ?it/s]Evaluating set functions...:  30%|##9       | 24/81 [00:00<00:00, 168.59it/s]Evaluating set functions...:  59%|#####9    | 48/81 [00:01<00:00, 41.52it/s] Evaluating set functions...:  89%|########8 | 72/81 [00:01<00:00, 34.35it/s]Evaluating set functions...: 100%|##########| 81/81 [00:01<00:00, 43.37it/s]
+cadrift_none_11 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 3990.77it/s]
+cadrift_none_12 done
+Evaluating set functions...:   0%|          | 0/109 [00:00<?, ?it/s]Evaluating set functions...:  22%|##2       | 24/109 [00:00<00:00, 147.00it/s]Evaluating set functions...:  44%|####4     | 48/109 [00:01<00:01, 31.66it/s] Evaluating set functions...:  66%|######6   | 72/109 [00:02<00:01, 25.24it/s]Evaluating set functions...:  77%|#######7  | 84/109 [00:03<00:01, 18.95it/s]Evaluating set functions...:  88%|########8 | 96/109 [00:04<00:00, 15.31it/s]Evaluating set functions...:  99%|#########9| 108/109 [00:06<00:00, 13.52it/s]Evaluating set functions...: 100%|##########| 109/109 [00:06<00:00, 18.13it/s]
+cadrift_none_13 done
+Evaluating set functions...:   0%|          | 0/16 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 16/16 [00:00<00:00, 8004.40it/s]
+cadrift_none_15 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 3889.92it/s]
+cadrift_none_16 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 4001.24it/s]
+cadrift_none_17 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1999.91it/s]
+cadrift_none_19 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 2000.14it/s]
+cadrift_none_3 done
+Evaluating set functions...:   0%|          | 0/53 [00:00<?, ?it/s]Evaluating set functions...:  45%|####5     | 24/53 [00:00<00:00, 153.18it/s]Evaluating set functions...:  91%|######### | 48/53 [00:01<00:00, 36.72it/s] Evaluating set functions...: 100%|##########| 53/53 [00:01<00:00, 45.76it/s]
+cadrift_none_4 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1615.06it/s]
+cadrift_none_5 done
+Evaluating set functions...:   0%|          | 0/16 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 16/16 [00:00<00:00, 7993.91it/s]
+cadrift_none_6 done
+Evaluating set functions...:   0%|          | 0/114 [00:00<?, ?it/s]Evaluating set functions...:  21%|##1       | 24/114 [00:00<00:00, 176.67it/s]Evaluating set functions...:  42%|####2     | 48/114 [00:00<00:01, 48.15it/s] Evaluating set functions...:  63%|######3   | 72/114 [00:01<00:00, 42.48it/s]Evaluating set functions...:  84%|########4 | 96/114 [00:02<00:00, 37.44it/s]Evaluating set functions...: 100%|##########| 114/114 [00:02<00:00, 49.47it/s]
+cadrift_real_0 done
+Evaluating set functions...:   0%|          | 0/8 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 8/8 [00:00<00:00, 3717.94it/s]
+cadrift_real_1 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 2652.94it/s]
+cadrift_real_10 done
+Evaluating set functions...:   0%|          | 0/86 [00:00<?, ?it/s]Evaluating set functions...:  28%|##7       | 24/86 [00:00<00:00, 167.84it/s]Evaluating set functions...:  56%|#####5    | 48/86 [00:00<00:00, 46.81it/s] Evaluating set functions...:  84%|########3 | 72/86 [00:01<00:00, 41.21it/s]Evaluating set functions...: 100%|##########| 86/86 [00:01<00:00, 54.44it/s]
+cadrift_real_11 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 2001.82it/s]
+cadrift_real_12 done
+Evaluating set functions...:   0%|          | 0/115 [00:00<?, ?it/s]Evaluating set functions...:  21%|##        | 24/115 [00:00<00:00, 110.85it/s]Evaluating set functions...:  31%|###1      | 36/115 [00:01<00:03, 21.83it/s] Evaluating set functions...:  42%|####1     | 48/115 [00:02<00:04, 16.14it/s]Evaluating set functions...:  52%|#####2    | 60/115 [00:03<00:04, 13.47it/s]Evaluating set functions...:  63%|######2   | 72/115 [00:04<00:03, 12.24it/s]Evaluating set functions...:  73%|#######3  | 84/115 [00:05<00:02, 11.52it/s]Evaluating set functions...:  83%|########3 | 96/115 [00:07<00:01, 10.97it/s]Evaluating set functions...:  94%|#########3| 108/115 [00:08<00:00, 10.68it/s]Evaluating set functions...: 100%|##########| 115/115 [00:08<00:00, 13.77it/s]
+cadrift_real_13 done
+Evaluating set functions...:   0%|          | 0/16 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 16/16 [00:00<00:00, 5334.57it/s]
+cadrift_real_15 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1999.67it/s]
+cadrift_real_16 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1333.32it/s]
+cadrift_real_17 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1248.68it/s]
+cadrift_real_19 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1325.01it/s]
+cadrift_real_3 done
+Evaluating set functions...:   0%|          | 0/51 [00:00<?, ?it/s]Evaluating set functions...:  47%|####7     | 24/51 [00:00<00:00, 155.41it/s]Evaluating set functions...:  94%|#########4| 48/51 [00:01<00:00, 38.55it/s] Evaluating set functions...: 100%|##########| 51/51 [00:01<00:00, 46.15it/s]
+cadrift_real_4 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1580.67it/s]
+cadrift_real_5 done
+Evaluating set functions...:   0%|          | 0/16 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 16/16 [00:00<00:00, 5333.30it/s]
+cadrift_real_6 done
+Evaluating set functions...:   0%|          | 0/124 [00:00<?, ?it/s]Evaluating set functions...:  19%|#9        | 24/124 [00:00<00:00, 207.92it/s]Evaluating set functions...:  39%|###8      | 48/124 [00:00<00:01, 57.01it/s] Evaluating set functions...:  58%|#####8    | 72/124 [00:01<00:01, 47.63it/s]Evaluating set functions...:  77%|#######7  | 96/124 [00:02<00:00, 42.47it/s]Evaluating set functions...:  97%|#########6| 120/124 [00:02<00:00, 41.48it/s]Evaluating set functions...: 100%|##########| 124/124 [00:02<00:00, 47.43it/s]
+cadrift_severe_0 done
+Evaluating set functions...:   0%|          | 0/8 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 8/8 [00:00<00:00, 2666.65it/s]
+cadrift_severe_1 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 2000.86it/s]
+cadrift_severe_10 done
+Evaluating set functions...:   0%|          | 0/87 [00:00<?, ?it/s]Evaluating set functions...:  28%|##7       | 24/87 [00:00<00:00, 202.23it/s]Evaluating set functions...:  55%|#####5    | 48/87 [00:00<00:00, 55.52it/s] Evaluating set functions...:  83%|########2 | 72/87 [00:01<00:00, 47.27it/s]Evaluating set functions...: 100%|##########| 87/87 [00:01<00:00, 63.59it/s]
+cadrift_severe_11 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1235.98it/s]
+cadrift_severe_12 done
+Evaluating set functions...:   0%|          | 0/118 [00:00<?, ?it/s]Evaluating set functions...:  20%|##        | 24/118 [00:00<00:00, 156.53it/s]Evaluating set functions...:  41%|####      | 48/118 [00:00<00:01, 44.56it/s] Evaluating set functions...:  61%|######1   | 72/118 [00:01<00:01, 38.13it/s]Evaluating set functions...:  81%|########1 | 96/118 [00:02<00:00, 34.64it/s]Evaluating set functions...: 100%|##########| 118/118 [00:02<00:00, 47.41it/s]
+cadrift_severe_13 done
+Evaluating set functions...:   0%|          | 0/16 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 16/16 [00:00<00:00, 4484.69it/s]
+cadrift_severe_15 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1334.07it/s]
+cadrift_severe_16 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 2000.14it/s]
+cadrift_severe_17 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1332.37it/s]
+cadrift_severe_19 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1333.01it/s]
+cadrift_severe_3 done
+Evaluating set functions...:   0%|          | 0/50 [00:00<?, ?it/s]Evaluating set functions...:  48%|####8     | 24/50 [00:00<00:00, 229.24it/s]Evaluating set functions...:  96%|#########6| 48/50 [00:00<00:00, 61.64it/s] Evaluating set functions...: 100%|##########| 50/50 [00:00<00:00, 72.11it/s]
+cadrift_severe_4 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1335.02it/s]
+cadrift_severe_5 done
+Evaluating set functions...:   0%|          | 0/16 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 16/16 [00:00<00:00, 5332.45it/s]
+cadrift_severe_6 done
+Evaluating set functions...:   0%|          | 0/122 [00:00<?, ?it/s]Evaluating set functions...:  20%|#9        | 24/122 [00:00<00:00, 221.53it/s]Evaluating set functions...:  39%|###9      | 48/122 [00:00<00:01, 60.66it/s] Evaluating set functions...:  59%|#####9    | 72/122 [00:01<00:00, 51.09it/s]Evaluating set functions...:  79%|#######8  | 96/122 [00:01<00:00, 45.70it/s]Evaluating set functions...:  98%|#########8| 120/122 [00:02<00:00, 44.19it/s]Evaluating set functions...: 100%|##########| 122/122 [00:02<00:00, 49.83it/s]
+cadrift_virtual_0 done
+Evaluating set functions...:   0%|          | 0/8 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 8/8 [00:00<00:00, 2588.08it/s]
+cadrift_virtual_1 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1262.77it/s]
+cadrift_virtual_10 done
+Evaluating set functions...:   0%|          | 0/83 [00:00<?, ?it/s]Evaluating set functions...:  29%|##8       | 24/83 [00:00<00:00, 222.63it/s]Evaluating set functions...:  58%|#####7    | 48/83 [00:00<00:00, 60.46it/s] Evaluating set functions...:  87%|########6 | 72/83 [00:01<00:00, 51.16it/s]Evaluating set functions...: 100%|##########| 83/83 [00:01<00:00, 65.76it/s]
+cadrift_virtual_11 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 2000.14it/s]
+cadrift_virtual_12 done
+Evaluating set functions...:   0%|          | 0/117 [00:00<?, ?it/s]Evaluating set functions...:  21%|##        | 24/117 [00:00<00:00, 173.39it/s]Evaluating set functions...:  41%|####1     | 48/117 [00:00<00:01, 50.44it/s] Evaluating set functions...:  62%|######1   | 72/117 [00:01<00:01, 42.39it/s]Evaluating set functions...:  82%|########2 | 96/117 [00:02<00:00, 38.41it/s]Evaluating set functions...: 100%|##########| 117/117 [00:02<00:00, 52.25it/s]
+cadrift_virtual_13 done
+Evaluating set functions...:   0%|          | 0/16 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 16/16 [00:00<00:00, 4000.29it/s]
+cadrift_virtual_15 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 977.92it/s]
+cadrift_virtual_16 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1000.13it/s]
+cadrift_virtual_17 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1331.53it/s]
+cadrift_virtual_19 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1000.25it/s]
+cadrift_virtual_3 done
+Evaluating set functions...:   0%|          | 0/55 [00:00<?, ?it/s]Evaluating set functions...:  44%|####3     | 24/55 [00:00<00:00, 236.75it/s]Evaluating set functions...:  87%|########7 | 48/55 [00:00<00:00, 62.39it/s] Evaluating set functions...: 100%|##########| 55/55 [00:00<00:00, 79.76it/s]
+cadrift_virtual_4 done
+Evaluating set functions...:   0%|          | 0/4 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 4/4 [00:00<00:00, 1140.38it/s]
+cadrift_virtual_5 done
+Evaluating set functions...:   0%|          | 0/16 [00:00<?, ?it/s]Evaluating set functions...: 100%|##########| 16/16 [00:00<00:00, 3553.18it/s]
+cadrift_virtual_6 done

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,online_popularity,1,T1,same,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,values,0.0004114914160675183
+proxy,online_popularity,1,T1_small,same,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,values,7.265833651885305e-05
+proxy,online_popularity,1,T2,region,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,values,-0.002642806339728613
+proxy,online_popularity,1,T2_nolap,region_unverifiable,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,values,0.18461839852273884
+proxy,online_popularity,1,T3_level,variation,0.01,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.018249828535216433
+proxy,online_popularity,1,T3_slope,variation,0.01,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.05398381953058332
+proxy,online_popularity,1,T3_flip,variation,0.01,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.6196962031721782
+proxy,online_popularity,1,T3_weak,variation,0.01,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.07978095050625526
+proxy,online_popularity,1,T4_blend,relationship,0.01,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.17656501081268242
+proxy,online_popularity,1,T4_add,relationship,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.05628116740361818
+proxy,online_popularity,1,T5,none,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.15615345184995977
+proxy,online_popularity,1,T_mix,mix,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,values,-0.0003505598621323565
+proxy,online_popularity,1,T4_swap,relationship,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.437834131111346
+proxy,online_popularity,1,T_saturate,region,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,values,-0.003920858222803081
+proxy,online_popularity,1,T_form,variation,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-0.016555820753371624
+proxy,online_popularity,1,U_unit,unit,0.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,relation,-420.9224637813427

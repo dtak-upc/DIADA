@@ -1,0 +1,23 @@
+{
+ "offline_s": 4.194916059999741,
+ "online_s": 300.67951641000036,
+ "materialize_s": 0.0,
+ "plan": [
+  "Press_mm_hg",
+  "RH_out",
+  "Visibility"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.2853341880972051,
+  "join_paths": 1
+ },
+ "n_added": 3,
+ "added_columns": [
+  "Press_mm_hg",
+  "RH_out",
+  "Visibility"
+ ]
+}

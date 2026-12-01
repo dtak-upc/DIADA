@@ -1,0 +1,51 @@
+{
+ "offline_s": 3.276501374999498,
+ "params": {
+  "join_paths_df_path": "/q/diada_pol/jp_autofeat.csv",
+  "base_node_id": "diada_pol.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "foo",
+  "features": [],
+  "data_lake_path": "/lakes/diada_pol",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "regression"
+ },
+ "online_s": 4.6649387749994276,
+ "materialize_s": 0.602367772999969,
+ "wall_s": 5.270940698000231,
+ "plan": [
+  "f8",
+  "f5",
+  "f16",
+  "f23",
+  "f19",
+  "f21",
+  "f6",
+  "f25",
+  "f15",
+  "f22",
+  "f9",
+  "f20",
+  "f24",
+  "f7"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "f8",
+  "f5",
+  "f16",
+  "f23",
+  "f19",
+  "f21",
+  "f6",
+  "f25",
+  "f15",
+  "f22",
+  "f9",
+  "f20",
+  "f24",
+  "f7"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "offline_s": 4.194916059999741,
+ "params": {
+  "join_paths_df_path": "/q/diada_appliances/jp_arda.csv",
+  "query_table_path": "/q/diada_appliances/diada_appliances.csv",
+  "base_node_id": "diada_appliances.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "Appliances",
+  "features": [],
+  "data_lake_path": "/lakes/diada_appliances",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": true
+ },
+ "online_s": 61.852408810998895,
+ "materialize_s": 0.14123211100013577,
+ "wall_s": 23.248745509999935,
+ "plan": [],
+ "n_added": 0,
+ "added_columns": []
+}

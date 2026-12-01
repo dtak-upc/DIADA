@@ -1,0 +1,46 @@
+{
+ "offline_s": 6.907858648000911,
+ "params": {
+  "join_paths_df_path": "/q/diada_nasa/jp_arda.csv",
+  "query_table_path": "/q/diada_nasa/diada_nasa.csv",
+  "base_node_id": "diada_nasa.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "class",
+  "features": [],
+  "data_lake_path": "/lakes/diada_nasa",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": true
+ },
+ "online_s": 177.8440918060005,
+ "materialize_s": 0.3142553350007802,
+ "wall_s": 140.7808580890014,
+ "plan": [
+  "sensor_9",
+  "sensor_12",
+  "sensor_4",
+  "sensor_2",
+  "sensor_7",
+  "sensor_11",
+  "sensor_3",
+  "sensor_13",
+  "sensor_14",
+  "sensor_15",
+  "sensor_17"
+ ],
+ "n_added": 11,
+ "added_columns": [
+  "sensor_9",
+  "sensor_12",
+  "sensor_4",
+  "sensor_2",
+  "sensor_7",
+  "sensor_11",
+  "sensor_3",
+  "sensor_13",
+  "sensor_14",
+  "sensor_15",
+  "sensor_17"
+ ]
+}

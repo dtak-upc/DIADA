@@ -1,0 +1,22 @@
+{
+ "offline_s": 0.3195216289996097,
+ "discovery_s": 2.416942007999751,
+ "materialize_s": 0.025711622000017087,
+ "label_s": 0.07241931999942608,
+ "compose_s": 0.007986816000084218,
+ "online_s": 2.523059765999278,
+ "edges": 19,
+ "input_columns": 11,
+ "target_neighbours": [
+  "table_1_1.housing",
+  "table_2_3.property_magnitude",
+  "table_2_4.credit_history"
+ ],
+ "freyja_joins": 3,
+ "n_added": 3,
+ "added_columns": [
+  "table_1_1.housing",
+  "table_2_3.property_magnitude",
+  "table_2_4.credit_history"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "offline_s": 3.1465829539997685,
+ "params": {
+  "join_paths_df_path": "/q/diada_diamonds/jp_arda.csv",
+  "query_table_path": "/q/diada_diamonds/diada_diamonds.csv",
+  "base_node_id": "diada_diamonds.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "price",
+  "features": [],
+  "data_lake_path": "/lakes/diada_diamonds",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": true
+ },
+ "online_s": 130.6202463479999,
+ "materialize_s": 0.25047261299960155,
+ "wall_s": 91.69756590299994,
+ "plan": [
+  "carat",
+  "y",
+  "z",
+  "x",
+  "clarity",
+  "color"
+ ],
+ "n_added": 6,
+ "added_columns": [
+  "carat",
+  "y",
+  "z",
+  "x",
+  "clarity",
+  "color"
+ ]
+}

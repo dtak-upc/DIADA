@@ -1,0 +1,66 @@
+{
+ "lake": "eyemove",
+ "profile_seconds": 0.1898080000000002,
+ "online_seconds": 0.2253826000000001,
+ "queries": 9,
+ "tables": 7,
+ "reached": 7,
+ "joins": [
+  {
+   "hop": 1,
+   "left_table": "table_0_0.csv",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_2.csv",
+   "right_column": "Key_0_0",
+   "rank": 1,
+   "score": 0.661145495268229
+  },
+  {
+   "hop": 1,
+   "left_table": "table_0_0.csv",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_3.csv",
+   "right_column": "Key_0_0",
+   "rank": 2,
+   "score": 0.661145495268229
+  },
+  {
+   "hop": 1,
+   "left_table": "table_0_0.csv",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_1.csv",
+   "right_column": "Key_0_0",
+   "rank": 4,
+   "score": 0.661145495268229
+  },
+  {
+   "hop": 1,
+   "left_table": "table_0_0.csv",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_4.csv",
+   "right_column": "Key_1_1",
+   "rank": 6,
+   "score": 0.661145495268229
+  },
+  {
+   "hop": 1,
+   "left_table": "table_0_0.csv",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_5.csv",
+   "right_column": "Key_1_1",
+   "rank": 7,
+   "score": 0.661145495268229
+  },
+  {
+   "hop": 1,
+   "left_table": "table_0_0.csv",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_6.csv",
+   "right_column": "Key_1_1",
+   "rank": 8,
+   "score": 0.661145495268229
+  }
+ ],
+ "hops": 3,
+ "top_k": 10
+}

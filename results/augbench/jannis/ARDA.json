@@ -1,0 +1,37 @@
+{
+ "offline_s": 10.595648997999888,
+ "params": {
+  "join_paths_df_path": "/q/jannis/jp_arda.csv",
+  "query_table_path": "/q/jannis/jannis.csv",
+  "base_node_id": "jannis.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "class",
+  "features": [
+   "V4",
+   "V46",
+   "V54",
+   "V42"
+  ],
+  "data_lake_path": "/lakes/jannis",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": false
+ },
+ "online_s": 129.43349029500132,
+ "materialize_s": 0.6645397580014105,
+ "wall_s": 94.10558620200027,
+ "plan": [
+  "V27",
+  "V28",
+  "V34",
+  "V33"
+ ],
+ "n_added": 4,
+ "added_columns": [
+  "V27",
+  "V28",
+  "V34",
+  "V33"
+ ]
+}

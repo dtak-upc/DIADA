@@ -1,0 +1,30 @@
+{
+ "offline_s": 100.6294512960012,
+ "online_s": 100.92314166700089,
+ "runtime_s": 98.83025543300027,
+ "plan": [
+  "house_sales.csv.grade_median",
+  "house_sales.csv.yrbuilt_median",
+  "house_sales.csv.sqftliving_median",
+  "house_sales.csv.bathrooms_min",
+  "house_sales.csv.sqftliving15_median",
+  "house_sales.csv.long_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  }
+ },
+ "n_added": 6,
+ "added_columns": [
+  "house_sales.csv.grade_median",
+  "house_sales.csv.yrbuilt_median",
+  "house_sales.csv.sqftliving_median",
+  "house_sales.csv.bathrooms_min",
+  "house_sales.csv.sqftliving15_median",
+  "house_sales.csv.long_min"
+ ]
+}

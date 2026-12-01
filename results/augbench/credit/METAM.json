@@ -1,0 +1,27 @@
+{
+ "offline_s": 0.572681690000536,
+ "online_s": 162.92896921200008,
+ "materialize_s": 0.0,
+ "plan": [
+  "Key_1_1",
+  "Key_1_2",
+  "credit_amount",
+  "housing",
+  "age"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.6975717439293597,
+  "join_paths": 7
+ },
+ "n_added": 5,
+ "added_columns": [
+  "Key_1_1",
+  "Key_1_2",
+  "credit_amount",
+  "housing",
+  "age"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "offline_s": 0.3116842409999663,
+ "discovery_s": 8.454527152000082,
+ "materialize_s": 0.21929736600031902,
+ "label_s": 0.14713450399995054,
+ "compose_s": 0.34769129599953885,
+ "online_s": 9.16865031799989,
+ "edges": 54,
+ "input_columns": 24,
+ "target_neighbours": [
+  "table_1_3.leavingPos"
+ ],
+ "freyja_joins": 6,
+ "n_added": 7,
+ "added_columns": [
+  "table_1_2.assgNo",
+  "table_1_2.firstPassFixDur",
+  "table_1_2.lineNo",
+  "table_1_2.lineNo.1",
+  "table_1_3.P1stFixation",
+  "table_1_3.leavingPos",
+  "table_1_3.pupilDiamMax"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "offline_s": 19.443585159999884,
+ "online_s": 36.37236330499991,
+ "runtime_s": 35.1134817950001,
+ "plan": [
+  "pendigits.csv.input16_min",
+  "pendigits.csv.input15_min",
+  "pendigits.csv.input5_min",
+  "pendigits.csv.input10_min",
+  "pendigits.csv.input4_min",
+  "pendigits.csv.input1_min",
+  "pendigits.csv.input11_min",
+  "pendigits.csv.input2_min",
+  "pendigits.csv.input9_min",
+  "pendigits.csv.input8_min",
+  "pendigits.csv.input14_min",
+  "pendigits.csv.input12_min",
+  "pendigits.csv.input13_min",
+  "pendigits.csv.input3_min",
+  "pendigits.csv.input6_min",
+  "pendigits.csv.input7_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 16,
+ "added_columns": [
+  "pendigits.csv.input16_min",
+  "pendigits.csv.input15_min",
+  "pendigits.csv.input5_min",
+  "pendigits.csv.input10_min",
+  "pendigits.csv.input4_min",
+  "pendigits.csv.input1_min",
+  "pendigits.csv.input11_min",
+  "pendigits.csv.input2_min",
+  "pendigits.csv.input9_min",
+  "pendigits.csv.input8_min",
+  "pendigits.csv.input14_min",
+  "pendigits.csv.input12_min",
+  "pendigits.csv.input13_min",
+  "pendigits.csv.input3_min",
+  "pendigits.csv.input6_min",
+  "pendigits.csv.input7_min"
+ ]
+}

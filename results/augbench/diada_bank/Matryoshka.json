@@ -1,0 +1,30 @@
+{
+ "offline_s": 18.1331093459994,
+ "online_s": 22.43000434199712,
+ "runtime_s": 21.082341187000566,
+ "plan": [
+  "bank.csv.v12_min",
+  "bank.csv.v14_min",
+  "bank.csv.v15_min",
+  "bank.csv.v6_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 4,
+ "added_columns": [
+  "bank.csv.v12_min",
+  "bank.csv.v14_min",
+  "bank.csv.v15_min",
+  "bank.csv.v6_min"
+ ]
+}

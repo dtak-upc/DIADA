@@ -1,0 +1,28 @@
+{
+ "offline_s": 0.0,
+ "discovery_s": 0.0,
+ "materialize_s": 0.5306966130001456,
+ "label_s": 0.15812726199965255,
+ "compose_s": 0.48637648499970965,
+ "online_s": 1.1752003599995078,
+ "edges": 161,
+ "input_columns": 22,
+ "target_neighbours": [
+  "table_2_5.firstSaccLen",
+  "table_2_6.nextWordRegress",
+  "table_2_6.prevFixPos",
+  "table_2_6.regressDur",
+  "table_2_6.titleNo",
+  "table_2_6.wordNo"
+ ],
+ "freyja_joins": 6,
+ "n_added": 6,
+ "added_columns": [
+  "table_2_5.firstSaccLen",
+  "table_2_6.nextWordRegress",
+  "table_2_6.prevFixPos",
+  "table_2_6.regressDur",
+  "table_2_6.titleNo",
+  "table_2_6.wordNo"
+ ]
+}

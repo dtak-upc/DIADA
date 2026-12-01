@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,miniboone,1,T1,same,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,values,0.05900825746336491
+proxy,miniboone,1,T1_small,same,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,values,0.008491856561927266
+proxy,miniboone,1,T2,region,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-0.15871810910077952
+proxy,miniboone,1,T2_nolap,region_unverifiable,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-0.21802589085555338
+proxy,miniboone,1,T3_level,variation,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,values,-0.00787553612440306
+proxy,miniboone,1,T3_slope,variation,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-26352.343253567145
+proxy,miniboone,1,T3_flip,variation,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-0.9043790980183594
+proxy,miniboone,1,T3_weak,variation,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-0.04826008638784751
+proxy,miniboone,1,T4_blend,relationship,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,values,-0.005919009093366105
+proxy,miniboone,1,T4_add,relationship,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-3188.6208641110966
+proxy,miniboone,1,T5,none,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-0.28854224791388705
+proxy,miniboone,1,T_mix,mix,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,values,0.009349892459875239
+proxy,miniboone,1,T4_swap,relationship,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-0.24236113746490517
+proxy,miniboone,1,T_saturate,region,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,values,0.00040245230494602896
+proxy,miniboone,1,T_form,variation,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,values,0.013062725306591657
+proxy,miniboone,1,U_unit,unit,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,relation,-259.62589699024437

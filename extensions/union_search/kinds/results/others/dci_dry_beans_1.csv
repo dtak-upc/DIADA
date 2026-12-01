@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+dci,dry_beans,1,T1,same,1.46,,ShapeFactor2,Compactness,Solidity,no_relation_change
+dci,dry_beans,1,T1_small,same,0.74,,ShapeFactor2,Compactness,Solidity,no_relation_change
+dci,dry_beans,1,T2,region,1.58,AspectRation+Compactness+ConvexArea+MinorAxisLength+Perimeter+ShapeFactor2,ShapeFactor2,Compactness,Solidity,variation
+dci,dry_beans,1,T2_nolap,region_unverifiable,1.75,ConvexArea+MinorAxisLength+Perimeter+ShapeFactor2,ShapeFactor2,Compactness,Solidity,variation
+dci,dry_beans,1,T3_level,variation,1.28,,ShapeFactor2,Compactness,Solidity,no_relation_change
+dci,dry_beans,1,T3_slope,variation,1.41,,ShapeFactor2,Compactness,Solidity,no_relation_change
+dci,dry_beans,1,T3_flip,variation,1.87,AspectRation+Compactness+MajorAxisLength+MinorAxisLength+ShapeFactor2,ShapeFactor2,Compactness,Solidity,variation
+dci,dry_beans,1,T3_weak,variation,1.3,AspectRation+Compactness,ShapeFactor2,Compactness,Solidity,none
+dci,dry_beans,1,T4_blend,relationship,1.52,,ShapeFactor2,Compactness,Solidity,no_relation_change
+dci,dry_beans,1,T4_add,relationship,1.38,Compactness+Solidity,ShapeFactor2,Compactness,Solidity,variation
+dci,dry_beans,1,T5,none,1.43,AspectRation+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+Solidity+roundness,ShapeFactor2,Compactness,Solidity,none
+dci,dry_beans,1,T_mix,mix,1.31,ConvexArea+MinorAxisLength,ShapeFactor2,Compactness,Solidity,variation
+dci,dry_beans,1,T4_swap,relationship,1.4,AspectRation+Compactness,ShapeFactor2,Compactness,Solidity,variation
+dci,dry_beans,1,T_saturate,region,1.58,ConvexArea+Perimeter,ShapeFactor2,Compactness,Solidity,variation
+dci,dry_beans,1,T_form,variation,1.44,,ShapeFactor2,Compactness,Solidity,no_relation_change
+dci,dry_beans,1,U_unit,unit,1.39,AspectRation+Compactness+MajorAxisLength+ShapeFactor2,ShapeFactor2,Compactness,Solidity,variation

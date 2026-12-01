@@ -1,0 +1,10 @@
+{
+ "compose_s": 9.573851589000697,
+ "n_added": 4,
+ "added_columns": [
+  "table_1_1.housing",
+  "table_1_2.other_payment_plans",
+  "table_2_3.foreign_worker",
+  "table_2_5.checking_status"
+ ]
+}

@@ -1,0 +1,4 @@
+drive_diagnosis_0 {'cdm': 1.88, 'salesforce': 167.44, 'stablerca': 0.57}
+flats_0 {'cdm': 0.7, 'salesforce': 51.09, 'stablerca': 0.46}
+jannis_0 {'cdm': 1.4, 'salesforce': 20.96, 'stablerca': 0.47}
+mice_protein_0 {'cdm': 0.96, 'salesforce': 11.34, 'stablerca': 0.24}

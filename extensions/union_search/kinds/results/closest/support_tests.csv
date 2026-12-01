@@ -1,0 +1,201 @@
+case,same_mechanism,seed,method,answer
+"hinge, no overlap, link appears",True,0,ours,region_unverifiable
+"hinge, no overlap, link appears",True,0,cdnod,values
+"hinge, no overlap, link appears",True,0,dci,relationship
+"hinge, no overlap, link appears",True,0,webb_rule,relation
+"hinge, no overlap, link vanishes",True,0,ours,none
+"hinge, no overlap, link vanishes",True,0,cdnod,values
+"hinge, no overlap, link vanishes",True,0,dci,none
+"hinge, no overlap, link vanishes",True,0,webb_rule,relation
+"hinge, some overlap, link appears",True,0,ours,region
+"hinge, some overlap, link appears",True,0,cdnod,values
+"hinge, some overlap, link appears",True,0,dci,variation
+"hinge, some overlap, link appears",True,0,webb_rule,values
+"hinge, some overlap, link vanishes",True,0,ours,region
+"hinge, some overlap, link vanishes",True,0,cdnod,values
+"hinge, some overlap, link vanishes",True,0,dci,variation
+"hinge, some overlap, link vanishes",True,0,webb_rule,values
+"gate, Q closed, T open",True,0,ours,region_unverifiable
+"gate, Q closed, T open",True,0,cdnod,values
+"gate, Q closed, T open",True,0,dci,relationship
+"gate, Q closed, T open",True,0,webb_rule,values
+"gate, mostly closed, mostly open",True,0,ours,region_unverifiable
+"gate, mostly closed, mostly open",True,0,cdnod,values
+"gate, mostly closed, mostly open",True,0,dci,no_relation_change
+"gate, mostly closed, mostly open",True,0,webb_rule,values
+"changed, same range, link appears",False,0,ours,relationship
+"changed, same range, link appears",False,0,cdnod,relation
+"changed, same range, link appears",False,0,dci,relationship
+"changed, same range, link appears",False,0,webb_rule,values
+"changed, same range, link vanishes",False,0,ours,none
+"changed, same range, link vanishes",False,0,cdnod,relation
+"changed, same range, link vanishes",False,0,dci,none
+"changed, same range, link vanishes",False,0,webb_rule,values
+"changed, some overlap, link appears",False,0,ours,relationship
+"changed, some overlap, link appears",False,0,cdnod,values
+"changed, some overlap, link appears",False,0,dci,relationship
+"changed, some overlap, link appears",False,0,webb_rule,relation
+same table,True,0,ours,same
+same table,True,0,cdnod,same
+same table,True,0,dci,no_relation_change
+same table,True,0,webb_rule,same
+"hinge, no overlap, link appears",True,1,ours,region_unverifiable
+"hinge, no overlap, link appears",True,1,cdnod,values
+"hinge, no overlap, link appears",True,1,dci,relationship
+"hinge, no overlap, link appears",True,1,webb_rule,relation
+"hinge, no overlap, link vanishes",True,1,ours,none
+"hinge, no overlap, link vanishes",True,1,cdnod,values
+"hinge, no overlap, link vanishes",True,1,dci,variation
+"hinge, no overlap, link vanishes",True,1,webb_rule,relation
+"hinge, some overlap, link appears",True,1,ours,region
+"hinge, some overlap, link appears",True,1,cdnod,values
+"hinge, some overlap, link appears",True,1,dci,variation
+"hinge, some overlap, link appears",True,1,webb_rule,values
+"hinge, some overlap, link vanishes",True,1,ours,region
+"hinge, some overlap, link vanishes",True,1,cdnod,values
+"hinge, some overlap, link vanishes",True,1,dci,variation
+"hinge, some overlap, link vanishes",True,1,webb_rule,values
+"gate, Q closed, T open",True,1,ours,region_unverifiable
+"gate, Q closed, T open",True,1,cdnod,values
+"gate, Q closed, T open",True,1,dci,relationship
+"gate, Q closed, T open",True,1,webb_rule,values
+"gate, mostly closed, mostly open",True,1,ours,region_unverifiable
+"gate, mostly closed, mostly open",True,1,cdnod,values
+"gate, mostly closed, mostly open",True,1,dci,no_relation_change
+"gate, mostly closed, mostly open",True,1,webb_rule,values
+"changed, same range, link appears",False,1,ours,relationship
+"changed, same range, link appears",False,1,cdnod,relation
+"changed, same range, link appears",False,1,dci,relationship
+"changed, same range, link appears",False,1,webb_rule,values
+"changed, same range, link vanishes",False,1,ours,none
+"changed, same range, link vanishes",False,1,cdnod,relation
+"changed, same range, link vanishes",False,1,dci,none
+"changed, same range, link vanishes",False,1,webb_rule,values
+"changed, some overlap, link appears",False,1,ours,relationship
+"changed, some overlap, link appears",False,1,cdnod,values
+"changed, some overlap, link appears",False,1,dci,relationship
+"changed, some overlap, link appears",False,1,webb_rule,relation
+same table,True,1,ours,same
+same table,True,1,cdnod,same
+same table,True,1,dci,no_relation_change
+same table,True,1,webb_rule,same
+"hinge, no overlap, link appears",True,2,ours,region_unverifiable
+"hinge, no overlap, link appears",True,2,cdnod,values
+"hinge, no overlap, link appears",True,2,dci,relationship
+"hinge, no overlap, link appears",True,2,webb_rule,relation
+"hinge, no overlap, link vanishes",True,2,ours,none
+"hinge, no overlap, link vanishes",True,2,cdnod,values
+"hinge, no overlap, link vanishes",True,2,dci,none
+"hinge, no overlap, link vanishes",True,2,webb_rule,relation
+"hinge, some overlap, link appears",True,2,ours,region
+"hinge, some overlap, link appears",True,2,cdnod,values
+"hinge, some overlap, link appears",True,2,dci,variation
+"hinge, some overlap, link appears",True,2,webb_rule,values
+"hinge, some overlap, link vanishes",True,2,ours,region
+"hinge, some overlap, link vanishes",True,2,cdnod,values
+"hinge, some overlap, link vanishes",True,2,dci,variation
+"hinge, some overlap, link vanishes",True,2,webb_rule,values
+"gate, Q closed, T open",True,2,ours,region_unverifiable
+"gate, Q closed, T open",True,2,cdnod,values
+"gate, Q closed, T open",True,2,dci,relationship
+"gate, Q closed, T open",True,2,webb_rule,values
+"gate, mostly closed, mostly open",True,2,ours,region_unverifiable
+"gate, mostly closed, mostly open",True,2,cdnod,values
+"gate, mostly closed, mostly open",True,2,dci,no_relation_change
+"gate, mostly closed, mostly open",True,2,webb_rule,values
+"changed, same range, link appears",False,2,ours,relationship
+"changed, same range, link appears",False,2,cdnod,relation
+"changed, same range, link appears",False,2,dci,relationship
+"changed, same range, link appears",False,2,webb_rule,values
+"changed, same range, link vanishes",False,2,ours,none
+"changed, same range, link vanishes",False,2,cdnod,relation
+"changed, same range, link vanishes",False,2,dci,none
+"changed, same range, link vanishes",False,2,webb_rule,values
+"changed, some overlap, link appears",False,2,ours,relationship
+"changed, some overlap, link appears",False,2,cdnod,values
+"changed, some overlap, link appears",False,2,dci,relationship
+"changed, some overlap, link appears",False,2,webb_rule,relation
+same table,True,2,ours,same
+same table,True,2,cdnod,same
+same table,True,2,dci,no_relation_change
+same table,True,2,webb_rule,same
+"hinge, no overlap, link appears",True,3,ours,region_unverifiable
+"hinge, no overlap, link appears",True,3,cdnod,values
+"hinge, no overlap, link appears",True,3,dci,relationship
+"hinge, no overlap, link appears",True,3,webb_rule,relation
+"hinge, no overlap, link vanishes",True,3,ours,none
+"hinge, no overlap, link vanishes",True,3,cdnod,values
+"hinge, no overlap, link vanishes",True,3,dci,none
+"hinge, no overlap, link vanishes",True,3,webb_rule,relation
+"hinge, some overlap, link appears",True,3,ours,region
+"hinge, some overlap, link appears",True,3,cdnod,values
+"hinge, some overlap, link appears",True,3,dci,variation
+"hinge, some overlap, link appears",True,3,webb_rule,values
+"hinge, some overlap, link vanishes",True,3,ours,region
+"hinge, some overlap, link vanishes",True,3,cdnod,values
+"hinge, some overlap, link vanishes",True,3,dci,variation
+"hinge, some overlap, link vanishes",True,3,webb_rule,values
+"gate, Q closed, T open",True,3,ours,region_unverifiable
+"gate, Q closed, T open",True,3,cdnod,values
+"gate, Q closed, T open",True,3,dci,relationship
+"gate, Q closed, T open",True,3,webb_rule,values
+"gate, mostly closed, mostly open",True,3,ours,region_unverifiable
+"gate, mostly closed, mostly open",True,3,cdnod,values
+"gate, mostly closed, mostly open",True,3,dci,no_relation_change
+"gate, mostly closed, mostly open",True,3,webb_rule,values
+"changed, same range, link appears",False,3,ours,relationship
+"changed, same range, link appears",False,3,cdnod,relation
+"changed, same range, link appears",False,3,dci,relationship
+"changed, same range, link appears",False,3,webb_rule,values
+"changed, same range, link vanishes",False,3,ours,none
+"changed, same range, link vanishes",False,3,cdnod,relation
+"changed, same range, link vanishes",False,3,dci,none
+"changed, same range, link vanishes",False,3,webb_rule,values
+"changed, some overlap, link appears",False,3,ours,relationship
+"changed, some overlap, link appears",False,3,cdnod,values
+"changed, some overlap, link appears",False,3,dci,relationship
+"changed, some overlap, link appears",False,3,webb_rule,relation
+same table,True,3,ours,same
+same table,True,3,cdnod,same
+same table,True,3,dci,no_relation_change
+same table,True,3,webb_rule,same
+"hinge, no overlap, link appears",True,4,ours,region_unverifiable
+"hinge, no overlap, link appears",True,4,cdnod,values
+"hinge, no overlap, link appears",True,4,dci,relationship
+"hinge, no overlap, link appears",True,4,webb_rule,relation
+"hinge, no overlap, link vanishes",True,4,ours,none
+"hinge, no overlap, link vanishes",True,4,cdnod,values
+"hinge, no overlap, link vanishes",True,4,dci,none
+"hinge, no overlap, link vanishes",True,4,webb_rule,relation
+"hinge, some overlap, link appears",True,4,ours,region
+"hinge, some overlap, link appears",True,4,cdnod,values
+"hinge, some overlap, link appears",True,4,dci,variation
+"hinge, some overlap, link appears",True,4,webb_rule,values
+"hinge, some overlap, link vanishes",True,4,ours,region
+"hinge, some overlap, link vanishes",True,4,cdnod,values
+"hinge, some overlap, link vanishes",True,4,dci,variation
+"hinge, some overlap, link vanishes",True,4,webb_rule,values
+"gate, Q closed, T open",True,4,ours,region_unverifiable
+"gate, Q closed, T open",True,4,cdnod,values
+"gate, Q closed, T open",True,4,dci,relationship
+"gate, Q closed, T open",True,4,webb_rule,values
+"gate, mostly closed, mostly open",True,4,ours,region_unverifiable
+"gate, mostly closed, mostly open",True,4,cdnod,values
+"gate, mostly closed, mostly open",True,4,dci,no_relation_change
+"gate, mostly closed, mostly open",True,4,webb_rule,values
+"changed, same range, link appears",False,4,ours,relationship
+"changed, same range, link appears",False,4,cdnod,relation
+"changed, same range, link appears",False,4,dci,relationship
+"changed, same range, link appears",False,4,webb_rule,values
+"changed, same range, link vanishes",False,4,ours,none
+"changed, same range, link vanishes",False,4,cdnod,relation
+"changed, same range, link vanishes",False,4,dci,none
+"changed, same range, link vanishes",False,4,webb_rule,values
+"changed, some overlap, link appears",False,4,ours,relationship
+"changed, some overlap, link appears",False,4,cdnod,values
+"changed, some overlap, link appears",False,4,dci,relationship
+"changed, some overlap, link appears",False,4,webb_rule,relation
+same table,True,4,ours,same
+same table,True,4,cdnod,same
+same table,True,4,dci,no_relation_change
+same table,True,4,webb_rule,same

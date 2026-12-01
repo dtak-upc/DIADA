@@ -1,0 +1,44 @@
+jannis seed 0: 
+drive_diagnosis seed 0: 
+drive_diagnosis seed 4: 
+drive_diagnosis seed 1: 
+drive_diagnosis seed 2: 
+mice_protein seed 0: T3_level=same T3_slope=same T3_flip=same T3_weak=same T4_blend=same T4_add=same T5=same T2_T4=region T2_T3=region T2_T5=region
+mice_protein seed 1: T1_small=none T3_slope=same T3_weak=same T4_blend=same T4_add=same T2_T4=region T2_T3=region
+mice_protein seed 2: T1_small=none T3_level=same T3_slope=same T3_weak=same T4_blend=same T4_add=same T2_T4=region T2_T3=region
+mice_protein seed 3: T3_level=same T3_slope=same T3_flip=same T3_weak=same T4_blend=same T4_add=same T5=same T2_T4=region T2_T3=region T2_T5=region
+jannis seed 1: 
+jannis seed 3: 
+mice_protein seed 4: T3_level=same T3_slope=same T3_flip=same T3_weak=same T4_blend=same T4_add=same T5=same T2_T4=region T2_T3=region T2_T5=region
+jannis seed 4: 
+jannis seed 2: T2_T5=variation
+miniboone seed 1: T3_slope=region_unverifiable T4_add=region_unverifiable
+miniboone seed 0: T3_slope=region_unverifiable T4_add=region_unverifiable
+miniboone seed 3: T3_slope=region_unverifiable T4_add=region_unverifiable
+miniboone seed 2: T3_slope=region_unverifiable T4_add=region_unverifiable
+miniboone seed 4: T3_slope=region_unverifiable T4_add=region_unverifiable
+students seed 0: T3_level=region
+students seed 1: 
+students seed 2: T2=variation T3_level=region T2_T4=variation
+students seed 3: T3_level=region
+students seed 4: 
+label      none  region  region_unverifiable  relationship  same  variation
+candidate                                                                  
+T1            0       0                    0             0    24          0
+T1_small      2       0                    0             0    22          0
+T2            0      23                    0             0     0          1
+T2_nolap      0       0                   24             0     0          0
+T3_flip       0       0                    0             0     3         21
+T3_level      0       3                    0             0     4         17
+T3_slope      0       0                    5             0     5         14
+T3_weak       0       0                    0             0     5         19
+T4_add        0       0                    5            14     5          0
+T4_blend      0       0                    0            19     5          0
+T5           21       0                    0             0     3          0
+label        none  region  region_unverifiable  relationship  variation
+candidate                                                              
+T2_T3           0       5                    0             0         19
+T2_T4           0       5                    0            18          1
+T2_T5          20       3                    0             0          1
+T2_nolap_T4     0       0                   24             0          0
+main accuracy 0.8257575757575758 hard accuracy 0.84375 median s 3.23

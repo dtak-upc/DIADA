@@ -1,0 +1,30 @@
+{
+ "offline_s": 0.572681690000536,
+ "params": {
+  "join_paths_df_path": "/q/credit/jp_arda.csv",
+  "query_table_path": "/q/credit/credit.csv",
+  "base_node_id": "credit.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "class",
+  "features": [
+   "employment",
+   "residence_since",
+   "num_dependents"
+  ],
+  "data_lake_path": "/lakes/credit",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": false
+ },
+ "online_s": 48.81245300899991,
+ "materialize_s": 0.12431961099991895,
+ "wall_s": 9.168464821999805,
+ "plan": [
+  "age"
+ ],
+ "n_added": 1,
+ "added_columns": [
+  "age"
+ ]
+}

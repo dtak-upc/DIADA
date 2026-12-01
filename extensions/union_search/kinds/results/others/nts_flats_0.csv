@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,flats,0,T1,same,6.33,,size,price,year,score,0.0016003131623210023
+nts,flats,0,T1_small,same,0.08,,size,price,year,score,0.10487207388628568
+nts,flats,0,T2,region,0.15,,size,price,year,score,0.788273206249542
+nts,flats,0,T2_nolap,region_unverifiable,0.16,,size,price,year,score,1.2068659877992058
+nts,flats,0,T3_level,variation,0.14,,size,price,year,score,0.004122208802725106
+nts,flats,0,T3_slope,variation,0.14,,size,price,year,score,0.005520290248698376
+nts,flats,0,T3_flip,variation,0.14,,size,price,year,score,0.0012199188577207338
+nts,flats,0,T3_weak,variation,0.14,,size,price,year,score,0.0015627123922088654
+nts,flats,0,T4_blend,relationship,0.15,,size,price,year,score,0.0012797045332128734
+nts,flats,0,T4_add,relationship,0.14,,size,price,year,score,0.00467329613590115
+nts,flats,0,T5,none,0.14,,size,price,year,score,0.0010756282003597816
+nts,flats,0,T_mix,mix,0.14,,size,price,year,score,0.024576606954683368
+nts,flats,0,T4_swap,relationship,0.14,,size,price,year,score,0.001346527018739653
+nts,flats,0,T_saturate,region,0.15,,size,price,year,score,0.8817733210421812
+nts,flats,0,T_form,variation,0.11,,size,price,year,score,0.008658639736366686
+nts,flats,0,U_unit,unit,0.14,,size,price,year,score,0.9911700851298014

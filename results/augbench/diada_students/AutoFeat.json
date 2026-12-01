@@ -1,0 +1,51 @@
+{
+ "offline_s": 2.0206235949999893,
+ "params": {
+  "join_paths_df_path": "/q/diada_students/jp_autofeat.csv",
+  "base_node_id": "diada_students.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "Target",
+  "features": [],
+  "data_lake_path": "/lakes/diada_students",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "multiclass"
+ },
+ "online_s": 6.762586556000315,
+ "materialize_s": 0.18764832600209047,
+ "wall_s": 6.953681882001547,
+ "plan": [
+  "Curricular units 2nd sem (approved)",
+  "Debtor",
+  "Curricular units 1st sem (grade)",
+  "Curricular units 1st sem (enrolled)",
+  "Curricular units 1st sem (approved)",
+  "Curricular units 2nd sem (grade)",
+  "Gender",
+  "Tuition fees up to date",
+  "Age at enrollment",
+  "Curricular units 2nd sem (enrolled)",
+  "Admission grade",
+  "Application mode",
+  "Scholarship holder",
+  "Previous qualification"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "Curricular units 2nd sem (approved)",
+  "Debtor",
+  "Curricular units 1st sem (grade)",
+  "Curricular units 1st sem (enrolled)",
+  "Curricular units 1st sem (approved)",
+  "Curricular units 2nd sem (grade)",
+  "Gender",
+  "Tuition fees up to date",
+  "Age at enrollment",
+  "Curricular units 2nd sem (enrolled)",
+  "Admission grade",
+  "Application mode",
+  "Scholarship holder",
+  "Previous qualification"
+ ]
+}

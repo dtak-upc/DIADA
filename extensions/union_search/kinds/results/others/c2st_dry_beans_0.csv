@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,auc
+c2st,dry_beans,0,T1,same,1.7,,ShapeFactor2,Compactness,Solidity,same,0.4912255555555556
+c2st,dry_beans,0,T1_small,same,1.52,,ShapeFactor2,Compactness,Solidity,same,0.4934861111111111
+c2st,dry_beans,0,T2,region,2.18,ShapeFactor2,ShapeFactor2,Compactness,Solidity,differs,0.9631616666666667
+c2st,dry_beans,0,T2_nolap,region_unverifiable,1.59,ShapeFactor2,ShapeFactor2,Compactness,Solidity,differs,0.9999933333333334
+c2st,dry_beans,0,T3_level,variation,2.06,Compactness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9999490555555556
+c2st,dry_beans,0,T3_slope,variation,2.27,ShapeFactor2+Compactness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9884959444444443
+c2st,dry_beans,0,T3_flip,variation,2.05,Compactness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9996163333333333
+c2st,dry_beans,0,T3_weak,variation,2.15,Compactness+Solidity+MinorAxisLength+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.7195257222222222
+c2st,dry_beans,0,T4_blend,relationship,2.2,Compactness+Solidity+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9894301111111111
+c2st,dry_beans,0,T4_add,relationship,2.36,Compactness+Solidity+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9918326111111111
+c2st,dry_beans,0,T5,none,2.38,ShapeFactor2+Compactness+Perimeter+MajorAxisLength+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9999427777777777
+c2st,dry_beans,0,T_mix,mix,2.07,ShapeFactor2+Compactness+roundness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.6750898888888889
+c2st,dry_beans,0,T4_swap,relationship,2.08,Compactness+Solidity+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9759352222222223
+c2st,dry_beans,0,T_saturate,region,1.88,ShapeFactor2,ShapeFactor2,Compactness,Solidity,differs,0.9587176666666667
+c2st,dry_beans,0,T_form,variation,1.97,ShapeFactor2+Compactness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.7197004444444444
+c2st,dry_beans,0,U_unit,unit,1.47,Compactness,ShapeFactor2,Compactness,Solidity,differs,1.0

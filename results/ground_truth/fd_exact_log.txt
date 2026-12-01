@@ -1,0 +1,9 @@
+C:\Projects\DIADA\explorations\v2_exact.py:117: RuntimeWarning: Mean of empty slice
+  se = np.sqrt((BLOCKS - 1) / BLOCKS * np.nansum((loo - np.nanmean(loo, 0)) ** 2, 0))
+ncvoter_1001r_19c: done in 3s
+C:\Projects\DIADA\explorations\v2_exact.py:117: RuntimeWarning: Mean of empty slice
+  se = np.sqrt((BLOCKS - 1) / BLOCKS * np.nansum((loo - np.nanmean(loo, 0)) ** 2, 0))
+plista_1k: done in 52s
+C:\Projects\DIADA\explorations\v2_exact.py:117: RuntimeWarning: Mean of empty slice
+  se = np.sqrt((BLOCKS - 1) / BLOCKS * np.nansum((loo - np.nanmean(loo, 0)) ** 2, 0))
+flight_1k: done in 272s

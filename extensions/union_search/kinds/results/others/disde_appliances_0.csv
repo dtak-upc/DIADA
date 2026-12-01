@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,appliances,0,T1,same,1.23,,T7,T9,rv2,raw,0.06661310764505113,0.12232137933438053
+disde,appliances,0,T1_small,same,0.89,,T7,T9,rv2,raw,0.16648906025765114,0.19521684725413868
+disde,appliances,0,T2,region,1.27,,T7,T9,rv2,raw,3.511094265094351,67.07005399044498
+disde,appliances,0,T2_nolap,region_unverifiable,0.63,,T7,T9,rv2,raw,101.30960700058209,2.1865779964079037e-14
+disde,appliances,0,T3_level,variation,1.13,,T7,T9,rv2,raw,9.57330312930949,0.16878995705827504
+disde,appliances,0,T3_slope,variation,1.16,,T7,T9,rv2,raw,9.145468750523364,0.4736009280397232
+disde,appliances,0,T3_flip,variation,1.19,,T7,T9,rv2,raw,190.01525710114515,0.5778587704790736
+disde,appliances,0,T3_weak,variation,1.06,,T7,T9,rv2,raw,32.68903605401385,0.32599230040929605
+disde,appliances,0,T4_blend,relationship,1.19,,T7,T9,rv2,raw,27.872892014270853,0.16245284489289288
+disde,appliances,0,T4_add,relationship,1.11,,T7,T9,rv2,raw,19.839386206233634,0.7937881290348979
+disde,appliances,0,T5,none,1.39,,T7,T9,rv2,raw,60.56257249301718,0.9798599823659964
+disde,appliances,0,T_mix,mix,1.21,,T7,T9,rv2,raw,0.20106236207103598,0.481421910331864
+disde,appliances,0,T4_swap,relationship,1.17,,T7,T9,rv2,raw,81.14443909741402,2.498159780214759
+disde,appliances,0,T_saturate,region,1.25,,T7,T9,rv2,raw,0.07536469926632354,0.23633291485310723
+disde,appliances,0,T_form,variation,1.19,,T7,T9,rv2,raw,0.33671832029744747,0.051224752573448454
+disde,appliances,0,U_unit,unit,1.24,,T7,T9,rv2,raw,708389.4076290259,3098.13195697867

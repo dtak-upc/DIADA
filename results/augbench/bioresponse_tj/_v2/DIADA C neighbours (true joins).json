@@ -1,0 +1,28 @@
+{
+ "offline_s": 0.0,
+ "discovery_s": 0.0,
+ "materialize_s": 1.3317403250002826,
+ "label_s": 1.1013234080000984,
+ "compose_s": 8.248446855000111,
+ "online_s": 10.681510588000492,
+ "edges": 20588,
+ "input_columns": 410,
+ "target_neighbours": [
+  "table_3_25.D76",
+  "table_3_30.D21",
+  "table_3_31.D19",
+  "table_3_37.D131",
+  "table_3_38.D66",
+  "table_3_39.D88"
+ ],
+ "freyja_joins": 40,
+ "n_added": 6,
+ "added_columns": [
+  "table_3_25.D76",
+  "table_3_30.D21",
+  "table_3_31.D19",
+  "table_3_37.D131",
+  "table_3_38.D66",
+  "table_3_39.D88"
+ ]
+}

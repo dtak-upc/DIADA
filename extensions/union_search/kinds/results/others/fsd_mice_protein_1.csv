@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,mice_protein,1,T1,same,15.03,,NR1_N,pNR1_N,SHH_N,same
+fsd,mice_protein,1,T1_small,same,15.0,,NR1_N,pNR1_N,SHH_N,same
+fsd,mice_protein,1,T2,region,14.98,NR1_N+pNR1_N+pAKT_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T2_nolap,region_unverifiable,15.94,NR1_N+pNR1_N+pAKT_N+SHH_N+ERBB4_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T3_level,variation,14.81,NR1_N+pNR1_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T3_slope,variation,14.98,NR1_N+pNR1_N+BRAF_N+pELK_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T3_flip,variation,15.17,NR1_N+pNR1_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T3_weak,variation,14.9,NR1_N+pNR1_N+BRAF_N+SHH_N+pELK_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T4_blend,relationship,14.88,NR1_N+pNR1_N+BRAF_N+SHH_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T4_add,relationship,14.91,NR1_N+pNR1_N+SHH_N+ERBB4_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T5,none,14.99,NR1_N+pNR1_N+pAKT_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T_mix,mix,15.09,NR1_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T4_swap,relationship,15.0,NR1_N+pNR1_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T_saturate,region,14.98,NR1_N+pNR1_N+pAKT_N,NR1_N,pNR1_N,SHH_N,differs
+fsd,mice_protein,1,T_form,variation,14.8,,NR1_N,pNR1_N,SHH_N,same
+fsd,mice_protein,1,U_unit,unit,14.92,NR1_N+pNR1_N+RRP1_N+pAKT_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N,NR1_N,pNR1_N,SHH_N,differs

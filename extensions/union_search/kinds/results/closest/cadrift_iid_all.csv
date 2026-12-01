@@ -1,0 +1,617 @@
+method,stream,drift,nodes,answer,columns,seconds,detail
+ours,cadrift_none_0,none,,same,,2.52,
+ks,cadrift_none_0,none,,same,,0.02,
+c2st,cadrift_none_0,none,,same,,1.89,
+cdnod,cadrift_none_0,none,,same,,1.53,
+dci,cadrift_none_0,none,,no_relation_change,,2.79,
+corr,cadrift_none_0,none,,same,,0.03,
+datadiff,cadrift_none_0,none,,same,,0.02,
+contrast,cadrift_none_0,none,,same,,0.05,
+cdm,cadrift_none_0,none,,same,,1.31,"0 columns, 0 pairs"
+salesforce,cadrift_none_0,none,,error,,1.7,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_0,none,,same,,0.04,{}
+ours,cadrift_none_1,none,,same,,2.25,
+ks,cadrift_none_1,none,,same,,0.02,
+c2st,cadrift_none_1,none,,same,,1.44,
+cdnod,cadrift_none_1,none,,same,,1.57,
+dci,cadrift_none_1,none,,no_relation_change,,0.24,
+corr,cadrift_none_1,none,,same,,0.02,
+datadiff,cadrift_none_1,none,,same,,0.01,
+contrast,cadrift_none_1,none,,same,,0.03,
+cdm,cadrift_none_1,none,,same,,1.34,"0 columns, 0 pairs"
+salesforce,cadrift_none_1,none,,error,,1.61,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_1,none,,same,,0.02,{}
+ours,cadrift_none_10,none,,same,,1.55,
+ks,cadrift_none_10,none,,same,,0.02,
+c2st,cadrift_none_10,none,,same,,1.52,
+cdnod,cadrift_none_10,none,,same,,0.22,
+dci,cadrift_none_10,none,,no_relation_change,,0.28,
+corr,cadrift_none_10,none,,variation,x5+x6,0.03,
+datadiff,cadrift_none_10,none,,same,,0.02,
+contrast,cadrift_none_10,none,,same,,0.05,
+cdm,cadrift_none_10,none,,same,,1.2,"0 columns, 0 pairs"
+salesforce,cadrift_none_10,none,,error,,1.91,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_10,none,,same,,0.01,{}
+ours,cadrift_none_11,none,,same,,1.85,
+ks,cadrift_none_11,none,,same,,0.01,
+c2st,cadrift_none_11,none,,same,,1.46,
+cdnod,cadrift_none_11,none,,same,,0.52,
+dci,cadrift_none_11,none,,no_relation_change,,0.32,
+corr,cadrift_none_11,none,,same,,0.03,
+datadiff,cadrift_none_11,none,,same,,0.01,
+contrast,cadrift_none_11,none,,same,,0.05,
+cdm,cadrift_none_11,none,,same,,1.29,"0 columns, 0 pairs"
+salesforce,cadrift_none_11,none,,error,,1.59,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_11,none,,same,,0.01,{}
+ours,cadrift_none_12,none,,same,,1.98,
+ks,cadrift_none_12,none,,same,,0.02,
+c2st,cadrift_none_12,none,,same,,1.44,
+cdnod,cadrift_none_12,none,,same,,0.13,
+dci,cadrift_none_12,none,,no_relation_change,,0.3,
+corr,cadrift_none_12,none,,same,,0.02,
+datadiff,cadrift_none_12,none,,same,,0.01,
+contrast,cadrift_none_12,none,,same,,0.03,
+cdm,cadrift_none_12,none,,same,,1.28,"0 columns, 0 pairs"
+salesforce,cadrift_none_12,none,,error,,2.11,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_12,none,,same,,0.02,{}
+ours,cadrift_none_13,none,,same,,1.19,
+ks,cadrift_none_13,none,,same,,0.02,
+c2st,cadrift_none_13,none,,same,,1.29,
+cdnod,cadrift_none_13,none,,same,,0.13,
+dci,cadrift_none_13,none,,no_relation_change,,0.27,
+corr,cadrift_none_13,none,,same,,0.02,
+datadiff,cadrift_none_13,none,,same,,0.01,
+contrast,cadrift_none_13,none,,same,,0.03,
+cdm,cadrift_none_13,none,,same,,1.12,"0 columns, 0 pairs"
+salesforce,cadrift_none_13,none,,error,,1.69,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_13,none,,same,,0.01,{}
+ours,cadrift_none_15,none,,same,,2.38,
+ks,cadrift_none_15,none,,same,,0.02,
+c2st,cadrift_none_15,none,,same,,1.44,
+cdnod,cadrift_none_15,none,,same,,0.29,
+dci,cadrift_none_15,none,,no_relation_change,,0.29,
+corr,cadrift_none_15,none,,same,,0.03,
+datadiff,cadrift_none_15,none,,same,,0.02,
+contrast,cadrift_none_15,none,,same,,0.05,
+cdm,cadrift_none_15,none,,same,,1.15,"0 columns, 0 pairs"
+salesforce,cadrift_none_15,none,,error,,2.15,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_15,none,,same,,0.02,{}
+ours,cadrift_none_16,none,,same,,1.87,
+ks,cadrift_none_16,none,,differs,x9,0.02,
+c2st,cadrift_none_16,none,,same,,1.47,
+cdnod,cadrift_none_16,none,,same,,0.24,
+dci,cadrift_none_16,none,,no_relation_change,,0.34,
+corr,cadrift_none_16,none,,same,,0.03,
+datadiff,cadrift_none_16,none,,unit,x9,0.03,
+contrast,cadrift_none_16,none,,same,,0.05,
+cdm,cadrift_none_16,none,,values,x8+x9,0.95,"2 columns, 0 pairs"
+salesforce,cadrift_none_16,none,,error,,2.33,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_16,none,,differs,x9,0.6,{'x9': 1.08}
+ours,cadrift_none_17,none,,same,,2.22,
+ks,cadrift_none_17,none,,same,,0.03,
+c2st,cadrift_none_17,none,,same,,1.53,
+cdnod,cadrift_none_17,none,,same,,0.26,
+dci,cadrift_none_17,none,,no_relation_change,,0.28,
+corr,cadrift_none_17,none,,same,,0.03,
+datadiff,cadrift_none_17,none,,same,,0.02,
+contrast,cadrift_none_17,none,,same,,0.03,
+cdm,cadrift_none_17,none,,same,,1.33,"0 columns, 0 pairs"
+salesforce,cadrift_none_17,none,,error,,1.7,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_17,none,,same,,0.02,{}
+ours,cadrift_none_19,none,,same,,1.38,
+ks,cadrift_none_19,none,,same,,0.02,
+c2st,cadrift_none_19,none,,same,,1.42,
+cdnod,cadrift_none_19,none,,same,,0.12,
+dci,cadrift_none_19,none,,no_relation_change,,0.28,
+corr,cadrift_none_19,none,,variation,x9+y,0.03,
+datadiff,cadrift_none_19,none,,same,,0.02,
+contrast,cadrift_none_19,none,,same,,0.04,
+cdm,cadrift_none_19,none,,same,,1.47,"0 columns, 0 pairs"
+salesforce,cadrift_none_19,none,,error,,1.64,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_19,none,,same,,0.02,{}
+ours,cadrift_none_3,none,,same,,2.34,
+ks,cadrift_none_3,none,,same,,0.02,
+c2st,cadrift_none_3,none,,same,,1.71,
+cdnod,cadrift_none_3,none,,same,,0.16,
+dci,cadrift_none_3,none,,no_relation_change,,0.36,
+corr,cadrift_none_3,none,,same,,0.03,
+datadiff,cadrift_none_3,none,,same,,0.02,
+contrast,cadrift_none_3,none,,same,,0.07,
+cdm,cadrift_none_3,none,,same,,1.63,"0 columns, 0 pairs"
+salesforce,cadrift_none_3,none,,error,,2.43,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_3,none,,same,,0.03,{}
+ours,cadrift_none_4,none,,same,,1.75,
+ks,cadrift_none_4,none,,same,,0.02,
+c2st,cadrift_none_4,none,,same,,1.41,
+cdnod,cadrift_none_4,none,,same,,0.92,
+dci,cadrift_none_4,none,,no_relation_change,,0.35,
+corr,cadrift_none_4,none,,same,,0.03,
+datadiff,cadrift_none_4,none,,same,,0.02,
+contrast,cadrift_none_4,none,,same,,0.05,
+cdm,cadrift_none_4,none,,same,,1.17,"0 columns, 0 pairs"
+salesforce,cadrift_none_4,none,,error,,2.36,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_4,none,,same,,0.01,{}
+ours,cadrift_none_5,none,,same,,2.08,
+ks,cadrift_none_5,none,,same,,0.02,
+c2st,cadrift_none_5,none,,same,,1.48,
+cdnod,cadrift_none_5,none,,same,,0.61,
+dci,cadrift_none_5,none,,no_relation_change,,0.22,
+corr,cadrift_none_5,none,,same,,0.03,
+datadiff,cadrift_none_5,none,,same,,0.02,
+contrast,cadrift_none_5,none,,same,,0.06,
+cdm,cadrift_none_5,none,,same,,1.42,"0 columns, 0 pairs"
+salesforce,cadrift_none_5,none,,error,,2.14,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_5,none,,same,,0.02,{}
+ours,cadrift_none_6,none,,same,,2.05,
+ks,cadrift_none_6,none,,same,,0.02,
+c2st,cadrift_none_6,none,,same,,1.47,
+cdnod,cadrift_none_6,none,,same,,0.07,
+dci,cadrift_none_6,none,,error,,0.01,LinAlgError('Matrix is singular to machine precision.')
+corr,cadrift_none_6,none,,same,,0.03,
+datadiff,cadrift_none_6,none,,same,,0.02,
+contrast,cadrift_none_6,none,,same,,0.03,
+cdm,cadrift_none_6,none,,same,,1.09,"0 columns, 0 pairs"
+salesforce,cadrift_none_6,none,,error,,2.08,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_none_6,none,,same,,0.02,{}
+ours,cadrift_real_0,real,x4,variation,x4+x5+x7+x8,3.54,
+ks,cadrift_real_0,real,x4,differs,x4+y,0.02,
+c2st,cadrift_real_0,real,x4,differs,x4+x8,1.5,
+cdnod,cadrift_real_0,real,x4,relation,x4+y,0.24,
+dci,cadrift_real_0,real,x4,relationship,x4+x5+x7+x8,1.2,
+corr,cadrift_real_0,real,x4,relationship,x1+x2+x4+x5+x7+x8+y,0.04,
+datadiff,cadrift_real_0,real,x4,differs,x4+y,0.03,
+contrast,cadrift_real_0,real,x4,region_or_mix,x4+y,0.04,
+cdm,cadrift_real_0,real,x4,relation,x1+x2+x4+x5+x7+x8+x9+y,2.02,"2 columns, 9 pairs"
+salesforce,cadrift_real_0,real,x4,error,,2.11,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_0,real,x4,differs,x4+y,1.44,"{'x4': 1386.59, 'y': 2.7}"
+ours,cadrift_real_1,real,x1,variation,x0+x1+x3+x4+x5+x6+x7+x8+x9+y,2.37,
+ks,cadrift_real_1,real,x1,differs,x1,0.02,
+c2st,cadrift_real_1,real,x1,differs,x1+x7,1.48,
+cdnod,cadrift_real_1,real,x1,relation,x1,2.79,
+dci,cadrift_real_1,real,x1,none,x1+x7,1.25,
+corr,cadrift_real_1,real,x1,none,x0+x1+x3+x4+x5+x6+x7+x9+y,0.02,
+datadiff,cadrift_real_1,real,x1,differs,x1,0.02,
+contrast,cadrift_real_1,real,x1,region_or_mix,x1,0.02,
+cdm,cadrift_real_1,real,x1,relation,x0+x1+x3+x4+x5+x6+x7+x8+x9+y,1.73,"1 columns, 9 pairs"
+salesforce,cadrift_real_1,real,x1,error,,2.23,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_1,real,x1,differs,x1,0.67,{'x1': 514.79}
+ours,cadrift_real_10,real,x4,variation,x0+x1+x2+x4+x5+x6+y,2.13,
+ks,cadrift_real_10,real,x4,differs,x4,0.02,
+c2st,cadrift_real_10,real,x4,differs,x1+x4+y,1.64,
+cdnod,cadrift_real_10,real,x4,relation,x4,0.25,
+dci,cadrift_real_10,real,x4,no_relation_change,,0.31,
+corr,cadrift_real_10,real,x4,relationship,x0+x1+x2+x4+x5+x6+y,0.03,
+datadiff,cadrift_real_10,real,x4,differs,x4,0.02,
+contrast,cadrift_real_10,real,x4,region_or_mix,x4,0.02,
+cdm,cadrift_real_10,real,x4,relation,x0+x1+x2+x4+x5+x6+x8+y,1.21,"1 columns, 7 pairs"
+salesforce,cadrift_real_10,real,x4,error,,2.14,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_10,real,x4,differs,x4,0.59,{'x4': 212.32}
+ours,cadrift_real_11,real,x1,relationship,x1+x2+x3+x4+x5+x6+x8+x9+y,3.91,
+ks,cadrift_real_11,real,x1,differs,x1+x8,0.02,
+c2st,cadrift_real_11,real,x1,differs,x1+x2,1.47,
+cdnod,cadrift_real_11,real,x1,relation,x1,0.43,
+dci,cadrift_real_11,real,x1,variation,x1+x2,1.69,
+corr,cadrift_real_11,real,x1,variation,x1+x2+x3+x4+x5+x6+x8+x9+y,0.05,
+datadiff,cadrift_real_11,real,x1,differs,x8,0.03,
+contrast,cadrift_real_11,real,x1,region_or_mix,x1+x8,0.03,
+cdm,cadrift_real_11,real,x1,relation,x0+x1+x2+x3+x4+x5+x6+x8+x9+y,2.1,"3 columns, 20 pairs"
+salesforce,cadrift_real_11,real,x1,error,,2.09,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_11,real,x1,differs,x1+x8,1.32,"{'x1': 76.09, 'x8': 2.74}"
+ours,cadrift_real_12,real,x6,variation,x4+x5+x6+y,2.27,
+ks,cadrift_real_12,real,x6,differs,x1+x6,0.01,
+c2st,cadrift_real_12,real,x6,differs,x6+y,1.65,
+cdnod,cadrift_real_12,real,x6,relation,x1+x6,0.15,
+dci,cadrift_real_12,real,x6,variation,x1+x6,1.28,
+corr,cadrift_real_12,real,x6,variation,x0+x1+x4+x5+x6+x8+x9+y,0.03,
+datadiff,cadrift_real_12,real,x6,differs,x1+x6,0.02,
+contrast,cadrift_real_12,real,x6,region_or_mix,x1+x6,0.02,
+cdm,cadrift_real_12,real,x6,relation,x0+x1+x2+x3+x4+x5+x6+x8+x9+y,2.09,"2 columns, 17 pairs"
+salesforce,cadrift_real_12,real,x6,error,,2.23,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_12,real,x6,differs,x6,1.37,"{'x1': 1.0, 'x6': 6.52}"
+ours,cadrift_real_13,real,x2,region_unverifiable,x2,1.33,
+ks,cadrift_real_13,real,x2,differs,x2,0.01,
+c2st,cadrift_real_13,real,x2,differs,x2,1.11,
+cdnod,cadrift_real_13,real,x2,relation,x2,0.12,
+dci,cadrift_real_13,real,x2,no_relation_change,,1.24,
+corr,cadrift_real_13,real,x2,variation,x2+x3+x6+x7+x9,0.02,
+datadiff,cadrift_real_13,real,x2,differs,x2,0.03,
+contrast,cadrift_real_13,real,x2,region_or_mix,x2,0.01,
+cdm,cadrift_real_13,real,x2,values,x2+x9,1.07,"2 columns, 0 pairs"
+salesforce,cadrift_real_13,real,x2,error,,2.33,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_13,real,x2,differs,x2,0.66,{'x2': 202.56}
+ours,cadrift_real_15,real,x1,variation,x0+x1+x4+x5+x7+x8+x9+y,3.08,
+ks,cadrift_real_15,real,x1,differs,x1+x9,0.02,
+c2st,cadrift_real_15,real,x1,differs,x1+x5,1.63,
+cdnod,cadrift_real_15,real,x1,relation,x1+x9,0.45,
+dci,cadrift_real_15,real,x1,variation,x1+x5,1.42,
+corr,cadrift_real_15,real,x1,variation,x0+x1+x4+x5+x6+x7+x8+x9+y,0.05,
+datadiff,cadrift_real_15,real,x1,differs,x1+x9,0.03,
+contrast,cadrift_real_15,real,x1,region_or_mix,x1+x9,0.03,
+cdm,cadrift_real_15,real,x1,relation,x0+x1+x2+x4+x5+x6+x7+x8+x9+y,1.64,"2 columns, 15 pairs"
+salesforce,cadrift_real_15,real,x1,error,,1.89,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_15,real,x1,differs,x1+x9,1.17,"{'x1': 69.77, 'x9': 2.48}"
+ours,cadrift_real_16,real,x4,relationship,x0+x1+x2+x4+x6+x7+x8+x9+y,2.46,
+ks,cadrift_real_16,real,x4,differs,x4,0.02,
+c2st,cadrift_real_16,real,x4,differs,x0+x1+x4+y,1.45,
+cdnod,cadrift_real_16,real,x4,relation,x4,0.48,
+dci,cadrift_real_16,real,x4,no_relation_change,,0.28,
+corr,cadrift_real_16,real,x4,same,,0.03,
+datadiff,cadrift_real_16,real,x4,differs,x4,0.02,
+contrast,cadrift_real_16,real,x4,region_or_mix,x4,0.02,
+cdm,cadrift_real_16,real,x4,relation,x0+x1+x2+x4+x6+x7+x8+x9+y,1.47,"1 columns, 8 pairs"
+salesforce,cadrift_real_16,real,x4,error,,1.85,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_16,real,x4,differs,x4,0.31,{'x4': 4139234846668.17}
+ours,cadrift_real_17,real,x9,variation,x1+x3+x6+x7+x9,1.98,
+ks,cadrift_real_17,real,x9,differs,x9,0.02,
+c2st,cadrift_real_17,real,x9,differs,x3+x9,1.44,
+cdnod,cadrift_real_17,real,x9,relation,x9,0.35,
+dci,cadrift_real_17,real,x9,none,x3+x9,1.19,
+corr,cadrift_real_17,real,x9,variation,x1+x3+x4+x6+x7+x9,0.02,
+datadiff,cadrift_real_17,real,x9,differs,x9,0.02,
+contrast,cadrift_real_17,real,x9,region_or_mix,x9,0.02,
+cdm,cadrift_real_17,real,x9,relation,x0+x1+x2+x3+x4+x5+x6+x7+x9+y,1.66,"1 columns, 9 pairs"
+salesforce,cadrift_real_17,real,x9,error,,1.95,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_17,real,x9,differs,x9,0.63,{'x9': 103.94}
+ours,cadrift_real_19,real,x8,region_unverifiable,x8,1.5,
+ks,cadrift_real_19,real,x8,differs,x8,0.02,
+c2st,cadrift_real_19,real,x8,differs,x8,1.0,
+cdnod,cadrift_real_19,real,x8,relation,x8,0.21,
+dci,cadrift_real_19,real,x8,none,x1+x8,1.47,
+corr,cadrift_real_19,real,x8,variation,x1+x3+x4+x5+x6+x7+x8+x9+y,0.02,
+datadiff,cadrift_real_19,real,x8,differs,x8,0.02,
+contrast,cadrift_real_19,real,x8,region_or_mix,x8,0.02,
+cdm,cadrift_real_19,real,x8,values,x8,1.54,"1 columns, 0 pairs"
+salesforce,cadrift_real_19,real,x8,error,,1.9,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_19,real,x8,differs,x8,0.69,{'x8': 963.24}
+ours,cadrift_real_3,real,x7,variation,x0+x1+x5+x6+x7+y,2.48,
+ks,cadrift_real_3,real,x7,differs,x7,0.02,
+c2st,cadrift_real_3,real,x7,differs,x1+y+x5+x6+x7,1.45,
+cdnod,cadrift_real_3,real,x7,relation,x7,0.14,
+dci,cadrift_real_3,real,x7,no_relation_change,,1.48,
+corr,cadrift_real_3,real,x7,none,x0+x1+x5+x6+x7+x8+y,0.02,
+datadiff,cadrift_real_3,real,x7,differs,x7,0.02,
+contrast,cadrift_real_3,real,x7,region_or_mix,x7,0.02,
+cdm,cadrift_real_3,real,x7,relation,x0+x1+x2+x4+x5+x6+x7+x8+x9+y,1.35,"1 columns, 9 pairs"
+salesforce,cadrift_real_3,real,x7,error,,1.92,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_3,real,x7,differs,x7,0.64,{'x7': 28.94}
+ours,cadrift_real_4,real,x7,variation,x2+x7,1.82,
+ks,cadrift_real_4,real,x7,differs,x7,0.02,
+c2st,cadrift_real_4,real,x7,differs,x2+x5+x7+x9,1.49,
+cdnod,cadrift_real_4,real,x7,relation,x7,0.84,
+dci,cadrift_real_4,real,x7,no_relation_change,,0.21,
+corr,cadrift_real_4,real,x7,variation,x2+x7,0.02,
+datadiff,cadrift_real_4,real,x7,differs,x7,0.02,
+contrast,cadrift_real_4,real,x7,region_or_mix,x7,0.02,
+cdm,cadrift_real_4,real,x7,relation,x2+x4+x6+x7+y,1.17,"2 columns, 4 pairs"
+salesforce,cadrift_real_4,real,x7,error,,2.03,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_4,real,x7,differs,x7,0.62,{'x7': 2.92}
+ours,cadrift_real_5,real,x6,variation,x3+x5+x6+x8,2.57,
+ks,cadrift_real_5,real,x6,differs,x6,0.01,
+c2st,cadrift_real_5,real,x6,differs,x6+x8,1.46,
+cdnod,cadrift_real_5,real,x6,relation,x6,1.11,
+dci,cadrift_real_5,real,x6,no_relation_change,,1.17,
+corr,cadrift_real_5,real,x6,relationship,x0+x3+x5+x6+x8,0.02,
+datadiff,cadrift_real_5,real,x6,differs,x6,0.02,
+contrast,cadrift_real_5,real,x6,region_or_mix,x6,0.02,
+cdm,cadrift_real_5,real,x6,relation,x3+x5+x6+x8,1.48,"1 columns, 3 pairs"
+salesforce,cadrift_real_5,real,x6,error,,2.05,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_5,real,x6,differs,x6,0.65,{'x6': 39.6}
+ours,cadrift_real_6,real,x2,region_unverifiable,x1+x2+x4,1.98,
+ks,cadrift_real_6,real,x2,differs,x1+x2,0.02,
+c2st,cadrift_real_6,real,x2,differs,x2,1.53,
+cdnod,cadrift_real_6,real,x2,relation,x2,0.15,
+dci,cadrift_real_6,real,x2,error,,0.01,LinAlgError('Matrix is singular to machine precision.')
+corr,cadrift_real_6,real,x2,variation,x1+x2+x4+x5+x6+x7+y,0.03,
+datadiff,cadrift_real_6,real,x2,differs,x1,0.02,
+contrast,cadrift_real_6,real,x2,region_or_mix,x1+x2,0.02,
+cdm,cadrift_real_6,real,x2,relation,x0+x1+x2+x3+x4+x5+x6+x7+x8+y,1.57,"2 columns, 13 pairs"
+salesforce,cadrift_real_6,real,x2,error,,1.93,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_real_6,real,x2,differs,x2,1.17,"{'x1': 0.78, 'x2': 278.25}"
+ours,cadrift_severe_0,severe,y,mix,y,3.07,
+ks,cadrift_severe_0,severe,y,differs,x5+y,0.02,
+c2st,cadrift_severe_0,severe,y,differs,x1+x4+x5+y+x9,1.61,
+cdnod,cadrift_severe_0,severe,y,relation,y,0.33,
+dci,cadrift_severe_0,severe,y,no_relation_change,,0.33,
+corr,cadrift_severe_0,severe,y,variation,x0+x1+x3+x4+x5+x7+x8+x9+y,0.04,
+datadiff,cadrift_severe_0,severe,y,differs,x5,0.03,
+contrast,cadrift_severe_0,severe,y,region_or_mix,y,0.03,
+cdm,cadrift_severe_0,severe,y,relation,x1+x3+x4+x5+x7+x8+x9+y,1.67,"1 columns, 7 pairs"
+salesforce,cadrift_severe_0,severe,y,error,,2.14,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_0,severe,y,differs,y,1.32,"{'x5': 1.06, 'y': 2.59}"
+ours,cadrift_severe_1,severe,y,same,,2.9,
+ks,cadrift_severe_1,severe,y,same,,0.02,
+c2st,cadrift_severe_1,severe,y,same,,1.65,
+cdnod,cadrift_severe_1,severe,y,same,,1.63,
+dci,cadrift_severe_1,severe,y,no_relation_change,,0.22,
+corr,cadrift_severe_1,severe,y,same,,0.04,
+datadiff,cadrift_severe_1,severe,y,same,,0.03,
+contrast,cadrift_severe_1,severe,y,same,,0.08,
+cdm,cadrift_severe_1,severe,y,values,x1+x7,1.42,"2 columns, 0 pairs"
+salesforce,cadrift_severe_1,severe,y,error,,2.42,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_1,severe,y,same,,0.02,{}
+ours,cadrift_severe_10,severe,y,same,,1.62,
+ks,cadrift_severe_10,severe,y,same,,0.01,
+c2st,cadrift_severe_10,severe,y,same,,1.58,
+cdnod,cadrift_severe_10,severe,y,relation,y,0.22,
+dci,cadrift_severe_10,severe,y,no_relation_change,,0.3,
+corr,cadrift_severe_10,severe,y,same,,0.03,
+datadiff,cadrift_severe_10,severe,y,same,,0.02,
+contrast,cadrift_severe_10,severe,y,same,,0.05,
+cdm,cadrift_severe_10,severe,y,values,x0+y,1.18,"2 columns, 0 pairs"
+salesforce,cadrift_severe_10,severe,y,error,,2.33,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_10,severe,y,same,,0.01,{}
+ours,cadrift_severe_11,severe,y,region,y,2.33,
+ks,cadrift_severe_11,severe,y,differs,y,0.01,
+c2st,cadrift_severe_11,severe,y,differs,y,1.58,
+cdnod,cadrift_severe_11,severe,y,relation,y,0.51,
+dci,cadrift_severe_11,severe,y,no_relation_change,,0.24,
+corr,cadrift_severe_11,severe,y,same,,0.02,
+datadiff,cadrift_severe_11,severe,y,differs,y,0.01,
+contrast,cadrift_severe_11,severe,y,region_or_mix,y,0.02,
+cdm,cadrift_severe_11,severe,y,values,y,1.25,"1 columns, 0 pairs"
+salesforce,cadrift_severe_11,severe,y,error,,1.98,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_11,severe,y,differs,y,0.6,{'y': 4.01}
+ours,cadrift_severe_12,severe,y,mix,y,3.67,
+ks,cadrift_severe_12,severe,y,differs,x0+x1+x4+x6+y+x8,0.02,
+c2st,cadrift_severe_12,severe,y,differs,x5+y,1.77,
+cdnod,cadrift_severe_12,severe,y,relation,x4+y,0.17,
+dci,cadrift_severe_12,severe,y,no_relation_change,,1.28,
+corr,cadrift_severe_12,severe,y,variation,x0+x1+x3+x4+x5+x6+x8+x9+y,0.04,
+datadiff,cadrift_severe_12,severe,y,differs,x0+x1+x8,0.03,
+contrast,cadrift_severe_12,severe,y,region_or_mix,x1+x4+x6+y,0.02,
+cdm,cadrift_severe_12,severe,y,relation,x0+x1+x2+x3+x4+x5+x6+x8+x9+y,1.94,"4 columns, 17 pairs"
+salesforce,cadrift_severe_12,severe,y,error,,1.98,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_12,severe,y,differs,y+x4,3.78,"{'x0': 0.75, 'x1': 1.04, 'x4': 1.99, 'x6': 0.99, 'y': 74.77, 'x8': 0.83}"
+ours,cadrift_severe_13,severe,y,same,,1.14,
+ks,cadrift_severe_13,severe,y,same,,0.02,
+c2st,cadrift_severe_13,severe,y,same,,1.53,
+cdnod,cadrift_severe_13,severe,y,same,,0.12,
+dci,cadrift_severe_13,severe,y,no_relation_change,,0.38,
+corr,cadrift_severe_13,severe,y,same,,0.03,
+datadiff,cadrift_severe_13,severe,y,same,,0.02,
+contrast,cadrift_severe_13,severe,y,same,,0.04,
+cdm,cadrift_severe_13,severe,y,relation,x8+x9+y,1.05,"1 columns, 1 pairs"
+salesforce,cadrift_severe_13,severe,y,error,,2.25,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_13,severe,y,same,,0.02,{}
+ours,cadrift_severe_15,severe,y,same,,1.75,
+ks,cadrift_severe_15,severe,y,same,,0.02,
+c2st,cadrift_severe_15,severe,y,same,,1.44,
+cdnod,cadrift_severe_15,severe,y,same,,0.33,
+dci,cadrift_severe_15,severe,y,no_relation_change,,0.35,
+corr,cadrift_severe_15,severe,y,same,,0.03,
+datadiff,cadrift_severe_15,severe,y,same,,0.02,
+contrast,cadrift_severe_15,severe,y,same,,0.05,
+cdm,cadrift_severe_15,severe,y,same,,1.18,"0 columns, 0 pairs"
+salesforce,cadrift_severe_15,severe,y,error,,1.97,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_15,severe,y,same,,0.01,{}
+ours,cadrift_severe_16,severe,y,mix,y,2.21,
+ks,cadrift_severe_16,severe,y,differs,y,0.02,
+c2st,cadrift_severe_16,severe,y,differs,y+x8,2.07,
+cdnod,cadrift_severe_16,severe,y,relation,y,0.23,
+dci,cadrift_severe_16,severe,y,relationship,x8+y,0.89,
+corr,cadrift_severe_16,severe,y,relationship,x0+x1+x2+x6+x7+x8+x9+y,0.02,
+datadiff,cadrift_severe_16,severe,y,differs,y,0.01,
+contrast,cadrift_severe_16,severe,y,region_or_mix,y,0.01,
+cdm,cadrift_severe_16,severe,y,relation,x0+x1+x2+x6+x7+x8+x9+y,1.06,"4 columns, 7 pairs"
+salesforce,cadrift_severe_16,severe,y,error,,2.42,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_16,severe,y,differs,y,0.55,{'y': 14.48}
+ours,cadrift_severe_17,severe,y,variation,x0+x2+x3+x4+x5+x6+x7+y,2.23,
+ks,cadrift_severe_17,severe,y,differs,x6+y,0.01,
+c2st,cadrift_severe_17,severe,y,differs,x0+y,1.33,
+cdnod,cadrift_severe_17,severe,y,relation,y,0.33,
+dci,cadrift_severe_17,severe,y,no_relation_change,,0.19,
+corr,cadrift_severe_17,severe,y,variation,x0+x2+x3+x4+x5+x6+x7+x9+y,0.02,
+datadiff,cadrift_severe_17,severe,y,differs,x6,0.02,
+contrast,cadrift_severe_17,severe,y,region_or_mix,y,0.01,
+cdm,cadrift_severe_17,severe,y,relation,x0+x1+x2+x3+x4+x5+x6+x7+x9+y,1.19,"2 columns, 11 pairs"
+salesforce,cadrift_severe_17,severe,y,error,,2.39,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_17,severe,y,differs,y+x6,0.99,"{'x6': 8.27, 'y': 78.26}"
+ours,cadrift_severe_19,severe,y,relationship,x1+x3+x4+x5+x6+x8+x9+y,1.86,
+ks,cadrift_severe_19,severe,y,differs,y+x1+x3+x8,0.01,
+c2st,cadrift_severe_19,severe,y,differs,y+x1+x3+x6+x9,1.28,
+cdnod,cadrift_severe_19,severe,y,same,,0.15,
+dci,cadrift_severe_19,severe,y,no_relation_change,,0.96,
+corr,cadrift_severe_19,severe,y,relationship,x1+x3+x4+x5+x6+x8+x9+y,0.03,
+datadiff,cadrift_severe_19,severe,y,differs,y+x1+x3+x8,0.03,
+contrast,cadrift_severe_19,severe,y,region_or_mix,y+x1+x8,0.01,
+cdm,cadrift_severe_19,severe,y,relation,x1+x3+x4+x5+x6+x8+x9+y,1.33,"4 columns, 13 pairs"
+salesforce,cadrift_severe_19,severe,y,error,,2.44,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_19,severe,y,differs,x1+y,1.95,"{'y': 2.06, 'x1': 18.59, 'x3': 0.97, 'x8': 1.48}"
+ours,cadrift_severe_3,severe,y,variation,x1+x7+y,2.13,
+ks,cadrift_severe_3,severe,y,differs,y+x7,0.01,
+c2st,cadrift_severe_3,severe,y,differs,x1+y,1.3,
+cdnod,cadrift_severe_3,severe,y,relation,y,0.16,
+dci,cadrift_severe_3,severe,y,no_relation_change,,0.24,
+corr,cadrift_severe_3,severe,y,variation,x1+x7+x8+y,0.03,
+datadiff,cadrift_severe_3,severe,y,differs,x7,0.02,
+contrast,cadrift_severe_3,severe,y,region_or_mix,y,0.02,
+cdm,cadrift_severe_3,severe,y,relation,x1+x7+y,1.2,"1 columns, 2 pairs"
+salesforce,cadrift_severe_3,severe,y,error,,2.13,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_3,severe,y,differs,y,1.07,"{'y': 48.07, 'x7': 1.15}"
+ours,cadrift_severe_4,severe,y,region,y,1.76,
+ks,cadrift_severe_4,severe,y,differs,x1+y,0.01,
+c2st,cadrift_severe_4,severe,y,differs,x1+y+x5+x9,1.33,
+cdnod,cadrift_severe_4,severe,y,relation,y,0.6,
+dci,cadrift_severe_4,severe,y,no_relation_change,,0.19,
+corr,cadrift_severe_4,severe,y,relationship,x1+x2+x7+y,0.02,
+datadiff,cadrift_severe_4,severe,y,differs,x1+y,0.02,
+contrast,cadrift_severe_4,severe,y,region_or_mix,x1,0.01,
+cdm,cadrift_severe_4,severe,y,relation,x0+x1+x5+x6+x8+x9+y,1.17,"2 columns, 7 pairs"
+salesforce,cadrift_severe_4,severe,y,error,,2.32,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_4,severe,y,differs,x1,1.09,"{'x1': 0.92, 'y': 1.12}"
+ours,cadrift_severe_5,severe,y,mix,y,2.13,
+ks,cadrift_severe_5,severe,y,differs,x1+y,0.01,
+c2st,cadrift_severe_5,severe,y,differs,x1+x3+x5+x7+x8+y,1.17,
+cdnod,cadrift_severe_5,severe,y,relation,y,0.54,
+dci,cadrift_severe_5,severe,y,no_relation_change,,0.84,
+corr,cadrift_severe_5,severe,y,variation,x1+y,0.02,
+datadiff,cadrift_severe_5,severe,y,differs,x1,0.02,
+contrast,cadrift_severe_5,severe,y,relation,x1+y,0.04,
+cdm,cadrift_severe_5,severe,y,relation,x5+x7+y,1.0,"1 columns, 1 pairs"
+salesforce,cadrift_severe_5,severe,y,error,,2.27,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_5,severe,y,differs,y,0.98,"{'x1': 0.97, 'y': 4.58}"
+ours,cadrift_severe_6,severe,y,region_unverifiable,x6+y,1.85,
+ks,cadrift_severe_6,severe,y,differs,x6+y,0.01,
+c2st,cadrift_severe_6,severe,y,differs,x3+x5+x6,1.2,
+cdnod,cadrift_severe_6,severe,y,same,,0.04,
+dci,cadrift_severe_6,severe,y,error,,0.01,LinAlgError('Matrix is singular to machine precision.')
+corr,cadrift_severe_6,severe,y,variation,x1+x2+x3+x5+x6+x7+y,0.02,
+datadiff,cadrift_severe_6,severe,y,differs,x6+y,0.02,
+contrast,cadrift_severe_6,severe,y,region_or_mix,x6+y,0.01,
+cdm,cadrift_severe_6,severe,y,relation,x1+x2+x3+x5+x6+x7+x8+y,1.07,"2 columns, 12 pairs"
+salesforce,cadrift_severe_6,severe,y,error,,3.93,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_severe_6,severe,y,differs,x6,0.76,"{'x6': 1.01, 'y': 1.01}"
+ours,cadrift_virtual_0,virtual,x2,region,x2,4.59,
+ks,cadrift_virtual_0,virtual,x2,differs,x2+x7,0.02,
+c2st,cadrift_virtual_0,virtual,x2,differs,x2+x5+x7,1.56,
+cdnod,cadrift_virtual_0,virtual,x2,values,x2,0.19,
+dci,cadrift_virtual_0,virtual,x2,no_relation_change,,1.33,
+corr,cadrift_virtual_0,virtual,x2,same,,0.03,
+datadiff,cadrift_virtual_0,virtual,x2,unit,x2+x7,0.03,
+contrast,cadrift_virtual_0,virtual,x2,region_or_mix,x2+x7,0.04,
+cdm,cadrift_virtual_0,virtual,x2,relation,x2+x4+x5+x7+x8+y,2.11,"2 columns, 6 pairs"
+salesforce,cadrift_virtual_0,virtual,x2,error,,2.83,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_0,virtual,x2,differs,x2,1.03,"{'x2': 0.94, 'x7': 0.94}"
+ours,cadrift_virtual_1,virtual,x8,mix,x8,3.74,
+ks,cadrift_virtual_1,virtual,x8,differs,x0+x1+y+x3+x4+x7+x8+x9,0.01,
+c2st,cadrift_virtual_1,virtual,x8,differs,x1+x5+x8,1.23,
+cdnod,cadrift_virtual_1,virtual,x8,values,x8,1.76,
+dci,cadrift_virtual_1,virtual,x8,variation,x8+x9,0.82,
+corr,cadrift_virtual_1,virtual,x8,relationship,x0+x1+x3+x4+x5+x6+x7+x8+x9+y,0.03,
+datadiff,cadrift_virtual_1,virtual,x8,differs,x3+x8+x9,0.03,
+contrast,cadrift_virtual_1,virtual,x8,region_or_mix,x0+x1+y+x3+x4+x7+x8+x9,0.02,
+cdm,cadrift_virtual_1,virtual,x8,relation,x0+x1+x3+x4+x5+x6+x7+x8+x9+y,1.7,"8 columns, 32 pairs"
+salesforce,cadrift_virtual_1,virtual,x8,error,,2.26,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_1,virtual,x8,differs,x0,4.03,"{'x0': 1.01, 'x1': 1.01, 'y': 0.78, 'x3': 1.09, 'x4': 0.41, 'x7': 0.95, 'x8': 0.82, 'x9': 1.05}"
+ours,cadrift_virtual_10,virtual,x5,variation,x8+y,2.03,
+ks,cadrift_virtual_10,virtual,x5,differs,x5+x6+x8+y,0.01,
+c2st,cadrift_virtual_10,virtual,x5,differs,x1+x5,1.2,
+cdnod,cadrift_virtual_10,virtual,x5,relation,x8,0.17,
+dci,cadrift_virtual_10,virtual,x5,no_relation_change,,0.82,
+corr,cadrift_virtual_10,virtual,x5,variation,x0+x4+x5+x6+x7+x8+y,0.02,
+datadiff,cadrift_virtual_10,virtual,x5,differs,x5,0.02,
+contrast,cadrift_virtual_10,virtual,x5,region_or_mix,x5+x6+x8+y,0.02,
+cdm,cadrift_virtual_10,virtual,x5,relation,x0+x1+x2+x4+x5+x6+x7+x8+y,1.09,"6 columns, 13 pairs"
+salesforce,cadrift_virtual_10,virtual,x5,error,,2.27,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_10,virtual,x5,differs,y,1.88,"{'x5': 1.42, 'x6': 0.58, 'x8': 0.94, 'y': 2.06}"
+ours,cadrift_virtual_11,virtual,x0,region,x0,3.25,
+ks,cadrift_virtual_11,virtual,x0,differs,x0+x4+x5+x6+y+x8+x9,0.01,
+c2st,cadrift_virtual_11,virtual,x0,differs,x0+x1,1.23,
+cdnod,cadrift_virtual_11,virtual,x0,relation,x0+x6,0.5,
+dci,cadrift_virtual_11,virtual,x0,no_relation_change,,0.86,
+corr,cadrift_virtual_11,virtual,x0,relationship,x0+x1+x2+x4+x5+x6+x8+x9+y,0.03,
+datadiff,cadrift_virtual_11,virtual,x0,differs,x0+x5+x6+x8,0.03,
+contrast,cadrift_virtual_11,virtual,x0,region_or_mix,x0+x4+x5+x6+y+x9,0.02,
+cdm,cadrift_virtual_11,virtual,x0,relation,x0+x1+x2+x3+x4+x5+x6+x8+x9+y,1.53,"7 columns, 19 pairs"
+salesforce,cadrift_virtual_11,virtual,x0,error,,1.99,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_11,virtual,x0,differs,x0,3.31,"{'x0': 1.23, 'x4': 1.49, 'x5': 1.05, 'x6': 0.99, 'y': 1.1, 'x8': 1.11, 'x9': 0.97}"
+ours,cadrift_virtual_12,virtual,x2,same,,1.89,
+ks,cadrift_virtual_12,virtual,x2,differs,x2,0.02,
+c2st,cadrift_virtual_12,virtual,x2,same,,1.7,
+cdnod,cadrift_virtual_12,virtual,x2,values,x2,0.16,
+dci,cadrift_virtual_12,virtual,x2,no_relation_change,,0.33,
+corr,cadrift_virtual_12,virtual,x2,same,,0.04,
+datadiff,cadrift_virtual_12,virtual,x2,unit,x2,0.03,
+contrast,cadrift_virtual_12,virtual,x2,same,,0.07,
+cdm,cadrift_virtual_12,virtual,x2,values,x2,1.59,"1 columns, 0 pairs"
+salesforce,cadrift_virtual_12,virtual,x2,error,,3.46,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_12,virtual,x2,differs,x2,0.8,{'x2': 1.14}
+ours,cadrift_virtual_13,virtual,x8,region,x8,2.16,
+ks,cadrift_virtual_13,virtual,x8,differs,y+x8,0.02,
+c2st,cadrift_virtual_13,virtual,x8,differs,x3+x8,1.62,
+cdnod,cadrift_virtual_13,virtual,x8,values,x8,0.17,
+dci,cadrift_virtual_13,virtual,x8,no_relation_change,,1.17,
+corr,cadrift_virtual_13,virtual,x8,variation,x0+x2+x3+x7+x8+y,0.02,
+datadiff,cadrift_virtual_13,virtual,x8,differs,x8,0.03,
+contrast,cadrift_virtual_13,virtual,x8,region_or_mix,y+x8,0.03,
+cdm,cadrift_virtual_13,virtual,x8,relation,x0+x2+x3+x7+x8+y,1.19,"2 columns, 4 pairs"
+salesforce,cadrift_virtual_13,virtual,x8,error,,2.36,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_13,virtual,x8,differs,y,1.2,"{'y': 1.49, 'x8': 1.37}"
+ours,cadrift_virtual_15,virtual,x5,region,x5,3.7,
+ks,cadrift_virtual_15,virtual,x5,differs,x0+x1+y+x4+x5+x7+x8+x9,0.01,
+c2st,cadrift_virtual_15,virtual,x5,differs,x5,1.58,
+cdnod,cadrift_virtual_15,virtual,x5,relation,x1+x5+x8,0.44,
+dci,cadrift_virtual_15,virtual,x5,no_relation_change,,1.07,
+corr,cadrift_virtual_15,virtual,x5,relationship,x0+x1+x2+x4+x5+x6+x7+x8+x9+y,0.04,
+datadiff,cadrift_virtual_15,virtual,x5,differs,x1+x5,0.04,
+contrast,cadrift_virtual_15,virtual,x5,region_or_mix,x0+x1+y+x4+x5+x7+x8+x9,0.03,
+cdm,cadrift_virtual_15,virtual,x5,relation,x0+x1+x2+x4+x5+x6+x7+x8+x9+y,2.24,"8 columns, 28 pairs"
+salesforce,cadrift_virtual_15,virtual,x5,error,,1.96,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_15,virtual,x5,differs,x5,4.72,"{'x0': 0.97, 'x1': 1.02, 'y': 1.0, 'x4': 0.94, 'x5': 2.49, 'x7': 1.0, 'x8': 0.99, 'x9': 0.97}"
+ours,cadrift_virtual_16,virtual,x8,region_unverifiable,x1+x3+x6+x7+y,2.01,
+ks,cadrift_virtual_16,virtual,x8,differs,x0+x1+x2+y+x6+x7+x8+x9,0.02,
+c2st,cadrift_virtual_16,virtual,x8,differs,x8+x9,1.58,
+cdnod,cadrift_virtual_16,virtual,x8,relation,x2+x6+x7,0.69,
+dci,cadrift_virtual_16,virtual,x8,relationship,x1+x2,1.13,
+corr,cadrift_virtual_16,virtual,x8,relationship,x0+x1+x2+x3+x6+x7+x8+x9+y,0.03,
+datadiff,cadrift_virtual_16,virtual,x8,differs,x8+x9,0.03,
+contrast,cadrift_virtual_16,virtual,x8,region_or_mix,x0+x1+x2+y+x6+x7+x8+x9,0.03,
+cdm,cadrift_virtual_16,virtual,x8,relation,x0+x1+x2+x3+x6+x7+x8+x9+y,2.63,"8 columns, 36 pairs"
+salesforce,cadrift_virtual_16,virtual,x8,error,,2.1,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_16,virtual,x8,differs,x1+x8+x9+x7+x0,4.76,"{'x0': 1.76, 'x1': 14.41, 'x2': 1.07, 'y': 0.02, 'x6': 1.41, 'x7': 2.38, 'x8': 9.57, 'x9': 5.33}"
+ours,cadrift_virtual_17,virtual,x7,variation,x0+x1+x2+x4+x5+x6+y,2.83,
+ks,cadrift_virtual_17,virtual,x7,differs,x1+x3+x4+x6+x7+x9,0.02,
+c2st,cadrift_virtual_17,virtual,x7,differs,x3+x7+x9,1.59,
+cdnod,cadrift_virtual_17,virtual,x7,values,x7+x9,0.39,
+dci,cadrift_virtual_17,virtual,x7,variation,x1+x7,1.48,
+corr,cadrift_virtual_17,virtual,x7,variation,x0+x1+x2+x3+x4+x5+x6+x7+x9,0.04,
+datadiff,cadrift_virtual_17,virtual,x7,differs,x3+x4+x6+x7+x9,0.04,
+contrast,cadrift_virtual_17,virtual,x7,region_or_mix,x1+x3+x4+x6+x7+x9,0.03,
+cdm,cadrift_virtual_17,virtual,x7,relation,x0+x1+x2+x3+x4+x5+x6+x7+x9+y,2.25,"6 columns, 35 pairs"
+salesforce,cadrift_virtual_17,virtual,x7,error,,2.43,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_17,virtual,x7,differs,x6,3.62,"{'x1': 0.95, 'x3': 1.33, 'x4': 0.93, 'x6': 1.52, 'x7': 1.21, 'x9': 1.01}"
+ours,cadrift_virtual_19,virtual,x9,variation,x4+x5+x8,2.6,
+ks,cadrift_virtual_19,virtual,x9,differs,y+x1+x3+x6+x8+x9,0.01,
+c2st,cadrift_virtual_19,virtual,x9,differs,x9,1.57,
+cdnod,cadrift_virtual_19,virtual,x9,values,x1+x9,0.19,
+dci,cadrift_virtual_19,virtual,x9,no_relation_change,,1.29,
+corr,cadrift_virtual_19,virtual,x9,relationship,x1+x3+x4+x5+x6+x8+x9+y,0.04,
+datadiff,cadrift_virtual_19,virtual,x9,differs,x9,0.04,
+contrast,cadrift_virtual_19,virtual,x9,region_or_mix,y+x1+x3+x6+x8+x9,0.03,
+cdm,cadrift_virtual_19,virtual,x9,relation,x1+x3+x4+x5+x6+x8+x9+y,2.05,"6 columns, 13 pairs"
+salesforce,cadrift_virtual_19,virtual,x9,error,,2.36,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_19,virtual,x9,differs,x9,3.74,"{'y': 0.64, 'x1': 1.06, 'x3': 1.02, 'x6': 0.87, 'x8': 0.95, 'x9': 2.97}"
+ours,cadrift_virtual_3,virtual,x4,region_unverifiable,x4,2.5,
+ks,cadrift_virtual_3,virtual,x4,differs,x4,0.02,
+c2st,cadrift_virtual_3,virtual,x4,differs,x4,1.23,
+cdnod,cadrift_virtual_3,virtual,x4,values,x4,0.11,
+dci,cadrift_virtual_3,virtual,x4,no_relation_change,,1.23,
+corr,cadrift_virtual_3,virtual,x4,same,,0.03,
+datadiff,cadrift_virtual_3,virtual,x4,unit,x4,0.03,
+contrast,cadrift_virtual_3,virtual,x4,region_or_mix,x4,0.03,
+cdm,cadrift_virtual_3,virtual,x4,values,x4,1.4,"1 columns, 0 pairs"
+salesforce,cadrift_virtual_3,virtual,x4,error,,2.13,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_3,virtual,x4,differs,x4,0.74,{'x4': 113.28}
+ours,cadrift_virtual_4,virtual,x2,region,x2,2.9,
+ks,cadrift_virtual_4,virtual,x2,differs,x0+x1+x2+y+x6+x7,0.01,
+c2st,cadrift_virtual_4,virtual,x2,differs,x0+x2,1.61,
+cdnod,cadrift_virtual_4,virtual,x2,relation,x2,1.16,
+dci,cadrift_virtual_4,virtual,x2,no_relation_change,,0.32,
+corr,cadrift_virtual_4,virtual,x2,relationship,x0+x1+x2+x4+x5+x7+x8+x9+y,0.03,
+datadiff,cadrift_virtual_4,virtual,x2,differs,x0+x2,0.04,
+contrast,cadrift_virtual_4,virtual,x2,region_or_mix,x0+x2+x6+x7,0.02,
+cdm,cadrift_virtual_4,virtual,x2,relation,x0+x1+x2+x4+x5+x6+x7+x8+x9+y,2.14,"8 columns, 30 pairs"
+salesforce,cadrift_virtual_4,virtual,x2,error,,2.04,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_4,virtual,x2,differs,x2,3.82,"{'x0': 0.95, 'x1': 1.13, 'x2': 1.8, 'y': 0.76, 'x6': 0.82, 'x7': 1.16}"
+ours,cadrift_virtual_5,virtual,x7,variation,x7+y,3.74,
+ks,cadrift_virtual_5,virtual,x7,differs,x0+x1+x3+x5+x7+y,0.02,
+c2st,cadrift_virtual_5,virtual,x7,differs,x7,1.59,
+cdnod,cadrift_virtual_5,virtual,x7,relation,x0+x3+x7+y,0.98,
+dci,cadrift_virtual_5,virtual,x7,variation,x1+x7+y,1.37,
+corr,cadrift_virtual_5,virtual,x7,relationship,x0+x1+x2+x3+x4+x5+x6+x7+x8+y,0.04,
+datadiff,cadrift_virtual_5,virtual,x7,differs,x3+x7,0.03,
+contrast,cadrift_virtual_5,virtual,x7,region_or_mix,x0+x1+x7+y,0.02,
+cdm,cadrift_virtual_5,virtual,x7,relation,x0+x1+x2+x3+x4+x5+x6+x7+x8+y,2.15,"7 columns, 22 pairs"
+salesforce,cadrift_virtual_5,virtual,x7,error,,2.34,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_5,virtual,x7,differs,x7,4.36,"{'x0': 0.84, 'x1': 0.91, 'x3': 0.95, 'x5': 1.17, 'x7': 2.73, 'y': 1.42}"
+ours,cadrift_virtual_6,virtual,x5,region,x5,2.74,
+ks,cadrift_virtual_6,virtual,x5,differs,x1+x2+x5+x6+x7+y,0.02,
+c2st,cadrift_virtual_6,virtual,x5,differs,x5,1.51,
+cdnod,cadrift_virtual_6,virtual,x5,relation,x2+x5,0.1,
+dci,cadrift_virtual_6,virtual,x5,no_relation_change,,1.23,
+corr,cadrift_virtual_6,virtual,x5,variation,x1+x2+x4+x5,0.03,
+datadiff,cadrift_virtual_6,virtual,x5,differs,x1+x2+x5,0.04,
+contrast,cadrift_virtual_6,virtual,x5,region_or_mix,x1+x2+x5+x6+x7+y,0.04,
+cdm,cadrift_virtual_6,virtual,x5,relation,x0+x1+x2+x3+x4+x5+x6+x7+x8+y,1.74,"6 columns, 13 pairs"
+salesforce,cadrift_virtual_6,virtual,x5,error,,2.42,"AttributeError(""Can't get local object 'cadrift.<locals>.<lambda>'"")"
+stablerca,cadrift_virtual_6,virtual,x5,differs,x5,2.38,"{'x1': 0.94, 'x2': 1.15, 'x5': 2.15, 'x6': 0.22, 'x7': 0.0, 'y': 0.21}"

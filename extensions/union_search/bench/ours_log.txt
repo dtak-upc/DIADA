@@ -1,0 +1,30 @@
+
+##### bank: Q edges [('Class', 'duration'), ('age', 'marital'), ('education', 'job')]
+redundant  expected redundant [] | verdict redundant [] | direct [] hidden [] | weaker [] stronger [] range [] | graph +1/-0 | 1.0 s
+small      expected redundant [] | verdict redundant [] | direct [] hidden [] | weaker [] stronger [] range [] | graph +0/-2 | 0.7 s
+coverage   expected values ['age'] | verdict values ['age'] | direct ['age'] hidden [] | weaker [] stronger [] range ['Class|age', 'age|job', 'age|marital', 'education|job'] | graph +2/-1 | 1.4 s
+natural    expected None None | verdict values ['Class', 'age', 'duration', 'education', 'housing', 'job', 'marital'] | direct ['Class', 'age', 'duration', 'education', 'housing', 'job', 'marital'] hidden [] | weaker [] stronger [] range ['education|job', 'job|marital'] | graph +2/-2 | 1.4 s
+level      expected values ['balance'] | verdict values ['balance'] | direct ['balance'] hidden [] | weaker [] stronger [] range [] | graph +2/-1 | 1.1 s
+rule       expected relations [] | verdict relations [] | direct [] hidden ['Class', 'campaign', 'duration', 'education', 'housing', 'marital'] | weaker ['Class|duration'] stronger ['Class|campaign'] range [] | graph +2/-1 | 1.2 s
+noise      expected broken [] | verdict broken [] | direct [] hidden ['Class', 'age', 'campaign', 'duration', 'education', 'housing', 'job', 'marital'] | weaker ['Class|duration', 'age|marital', 'education|job'] stronger [] range [] | graph +0/-3 | 1.2 s
+wrong      expected wrong_match ['campaign'] | verdict relations ['campaign'] | direct ['campaign'] hidden [] | weaker [] stronger ['campaign|housing'] range [] | graph +2/-0 | 1.2 s
+
+##### diamonds: Q edges [('carat', 'cut'), ('carat', 'price'), ('carat', 'x'), ('clarity', 'x'), ('cut', 'table'), ('cut', 'x'), ('price', 'x')]
+redundant  expected redundant [] | verdict redundant [] | direct [] hidden [] | weaker [] stronger [] range [] | graph +0/-3 | 1.1 s
+small      expected redundant [] | verdict redundant [] | direct [] hidden ['table'] | weaker [] stronger [] range [] | graph +0/-3 | 0.8 s
+coverage   expected values ['carat'] | verdict values ['carat'] | direct ['carat'] hidden [] | weaker [] stronger [] range ['carat|price', 'carat|x', 'clarity|price', 'cut|table', 'price|x'] | graph +2/-2 | 1.5 s
+natural    expected None None | verdict values ['clarity', 'price'] | direct ['clarity', 'price'] hidden [] | weaker [] stronger [] range [] | graph +2/-2 | 1.2 s
+level      expected values ['x'] | verdict values ['x'] | direct ['x'] hidden [] | weaker [] stronger [] range [] | graph +0/-3 | 1.1 s
+rule       expected relations [] | verdict relations [] | direct [] hidden ['carat', 'clarity', 'cut', 'price', 'table', 'x'] | weaker ['carat|price', 'price|x'] stronger ['cut|price', 'price|table'] range [] | graph +2/-4 | 1.6 s
+noise      expected broken [] | verdict broken [] | direct [] hidden ['carat', 'clarity', 'cut', 'price', 'table', 'x'] | weaker ['carat|cut', 'carat|price', 'carat|x', 'clarity|x', 'cut|table', 'cut|x', 'price|x'] stronger [] range [] | graph +0/-7 | 1.6 s
+wrong      expected wrong_match ['table'] | verdict wrong_match ['table'] | direct ['table'] hidden [] | weaker ['cut|table'] stronger [] range [] | graph +1/-1 | 1.2 s
+
+##### house_sales: Q edges [('bathrooms', 'bedrooms'), ('bathrooms', 'grade'), ('bathrooms', 'price'), ('bathrooms', 'sqft_living'), ('bathrooms', 'yr_built'), ('bedrooms', 'grade'), ('bedrooms', 'price'), ('bedrooms', 'sqft_living'), ('grade', 'price'), ('grade', 'sqft_living'), ('grade', 'yr_built'), ('lat', 'long'), ('lat', 'price'), ('lat', 'yr_built'), ('long', 'yr_built'), ('price', 'sqft_living'), ('sqft_living', 'yr_built')]
+redundant  expected redundant [] | verdict redundant [] | direct [] hidden [] | weaker [] stronger [] range [] | graph +2/-1 | 2.5 s
+small      expected redundant [] | verdict redundant [] | direct [] hidden [] | weaker [] stronger [] range [] | graph +0/-12 | 1.7 s
+coverage   expected values ['lat'] | verdict values ['lat'] | direct ['lat'] hidden [] | weaker [] stronger [] range ['bathrooms|yr_built', 'bedrooms|grade', 'bedrooms|price', 'grade|sqft_living', 'long|yr_built'] | graph +0/-1 | 2.8 s
+natural    expected None None | verdict redundant [] | direct [] hidden ['long'] | weaker [] stronger [] range [] | graph +0/-2 | 2.3 s
+level      expected values ['sqft_living'] | verdict values ['sqft_living'] | direct ['sqft_living'] hidden [] | weaker [] stronger [] range [] | graph +1/-1 | 2.1 s
+rule       expected relations [] | verdict relations [] | direct [] hidden ['bathrooms', 'bedrooms', 'grade', 'lat', 'long', 'price', 'sqft_living', 'yr_built'] | weaker ['bedrooms|price', 'grade|price', 'lat|price', 'price|sqft_living'] stronger ['price|yr_built'] range [] | graph +2/-2 | 3.3 s
+noise      expected broken [] | verdict broken [] | direct [] hidden ['bathrooms', 'bedrooms', 'grade', 'lat', 'long', 'price', 'sqft_living', 'yr_built'] | weaker ['bathrooms|bedrooms', 'bathrooms|grade', 'bathrooms|price', 'bathrooms|sqft_living', 'bathrooms|yr_built', 'bedrooms|grade', 'bedrooms|price', 'bedrooms|sqft_living', 'grade|price', 'grade|sqft_living', 'grade|yr_built', 'lat|long', 'lat|price', 'lat|yr_built', 'long|yr_built', 'price|sqft_living', 'sqft_living|yr_built'] stronger [] range [] | graph +0/-17 | 5.1 s
+wrong      expected wrong_match ['sqft_living'] | verdict relations ['sqft_living'] | direct ['sqft_living'] hidden [] | weaker ['bathrooms|sqft_living', 'bedrooms|sqft_living', 'grade|sqft_living', 'price|sqft_living'] stronger ['lat|sqft_living'] range [] | graph +3/-5 | 4.1 s

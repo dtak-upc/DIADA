@@ -1,0 +1,113 @@
+method,base,seed,candidate,truth,y,x,w,seconds,answer,columns,detail
+dowhy,cadrift_none,0,t,none,y,x1,,91.39,same,,attribution of the change in mean of y: largest x9 = 0.0399
+transport,cadrift_none,0,t,none,y,x1,,0.79,same,,x9 moves on average -0.27 (share of movement 16%); x2 moves on average +0.466 (share of movement 16%)
+dowhy,cadrift_none,1,t,none,y,x6,,9.31,same,,attribution of the change in mean of y: largest x8 = 0.0489
+transport,cadrift_none,1,t,none,y,x6,,0.8,same,,x5 moves on average +0.00456 (share of movement 19%); x9 moves on average +0.0133 (share of movement 16%)
+dowhy,cadrift_none,10,t,none,y,x2,,8.45,same,,attribution of the change in mean of y: largest y = 1.33
+transport,cadrift_none,10,t,none,y,x2,,0.83,same,,x3 moves on average -0.011 (share of movement 17%); x6 moves on average +0.484 (share of movement 15%)
+dowhy,cadrift_none,11,t,none,y,x0,,36.98,same,,attribution of the change in mean of y: largest x1 = 0.021
+transport,cadrift_none,11,t,none,y,x0,,0.89,same,,y moves on average -0.078 (share of movement 14%); x4 moves on average -0.016 (share of movement 13%)
+dowhy,cadrift_none,12,t,none,y,x2,,8.28,same,,attribution of the change in mean of y: largest y = 2.35
+transport,cadrift_none,12,t,none,y,x2,,0.96,same,,x2 moves on average -0.341 (share of movement 21%); x1 moves on average +0.00168 (share of movement 14%)
+dowhy,cadrift_none,13,t,none,y,x6,,40.56,same,,attribution of the change in mean of y: largest x7 = 0.0413
+transport,cadrift_none,13,t,none,y,x6,,0.87,same,,x2 moves on average +0.00773 (share of movement 18%); x9 moves on average -0.032 (share of movement 17%)
+dowhy,cadrift_none,15,t,none,y,x2,,16.75,same,,attribution of the change in mean of y: largest x2 = 0
+transport,cadrift_none,15,t,none,y,x2,,0.89,same,,x6 moves on average +0.000904 (share of movement 18%); x1 moves on average -0.00666 (share of movement 17%)
+dowhy,cadrift_none,16,t,none,y,x3,,8.21,relation,y,attribution of the change in mean of y: largest y = 0.452
+transport,cadrift_none,16,t,none,y,x3,,0.99,same,,x3 moves on average +0.00227 (share of movement 15%); x7 moves on average +0.0154 (share of movement 14%)
+dowhy,cadrift_none,17,t,none,y,x0,,8.22,same,,attribution of the change in mean of y: largest x0 = 3.57
+transport,cadrift_none,17,t,none,y,x0,,0.82,same,,x1 moves on average +0.048 (share of movement 35%); y moves on average +0.06 (share of movement 15%)
+dowhy,cadrift_none,19,t,none,y,x5,,8.31,same,,attribution of the change in mean of y: largest x9 = 1.51
+transport,cadrift_none,19,t,none,y,x5,,0.81,same,,x7 moves on average -0.00682 (share of movement 19%); x9 moves on average -0.000898 (share of movement 16%)
+dowhy,cadrift_none,3,t,none,y,x1,,8.24,same,,attribution of the change in mean of y: largest y = 2.12
+transport,cadrift_none,3,t,none,y,x1,,0.73,same,,x4 moves on average +0.109 (share of movement 14%); x8 moves on average -0.00813 (share of movement 14%)
+dowhy,cadrift_none,4,t,none,y,x2,,35.51,same,,attribution of the change in mean of y: largest x5 = 0.0582
+transport,cadrift_none,4,t,none,y,x2,,0.59,same,,x6 moves on average -0.08 (share of movement 27%); x8 moves on average -0.156 (share of movement 14%)
+dowhy,cadrift_none,5,t,none,y,x2,,8.42,same,,attribution of the change in mean of y: largest y = 1.59
+transport,cadrift_none,5,t,none,y,x2,,1.02,same,,x1 moves on average -0.0116 (share of movement 13%); x6 moves on average +0.12 (share of movement 13%)
+dowhy,cadrift_none,6,t,none,y,x3,,17.01,same,,attribution of the change in mean of y: largest x5 = 0.0765
+transport,cadrift_none,6,t,none,y,x3,,0.95,same,,x7 moves on average -0.056 (share of movement 22%); x3 moves on average +0.239 (share of movement 14%)
+dowhy,cadrift_real,0,t,real,y,x1,,35.95,relation,x4,attribution of the change in mean of y: largest x4 = 0.0949
+transport,cadrift_real,0,t,real,y,x1,,0.65,differs,x4+y,x4 moves on average +2.91 (share of movement 47%); y moves on average +1.45 (share of movement 18%)
+dowhy,cadrift_real,1,t,real,y,x6,,7.95,same,,attribution of the change in mean of y: largest x6 = 0.0149
+transport,cadrift_real,1,t,real,y,x6,,0.64,differs,x1+x5,x1 moves on average -2.62 (share of movement 74%); x5 moves on average +0.00697 (share of movement 5%)
+dowhy,cadrift_real,10,t,real,y,x2,,7.4,same,,attribution of the change in mean of y: largest x5 = 1.96
+transport,cadrift_real,10,t,real,y,x2,,0.65,differs,x4+x6,x4 moves on average +0.166 (share of movement 38%); x6 moves on average +0.812 (share of movement 11%)
+dowhy,cadrift_real,11,t,real,y,x0,,38.4,relation,x1,attribution of the change in mean of y: largest x5 = 0.0377
+transport,cadrift_real,11,t,real,y,x0,,0.58,differs,x1+x8,x1 moves on average +0.417 (share of movement 40%); x8 moves on average +0.403 (share of movement 19%)
+dowhy,cadrift_real,12,t,real,y,x2,,7.35,same,,attribution of the change in mean of y: largest x5 = 1.67
+transport,cadrift_real,12,t,real,y,x2,,0.65,differs,x6+x1,x6 moves on average +0.316 (share of movement 37%); x1 moves on average -0.209 (share of movement 32%)
+dowhy,cadrift_real,13,t,real,y,x6,,44.84,relation,x2,attribution of the change in mean of y: largest x9 = 0.0801
+transport,cadrift_real,13,t,real,y,x6,,0.88,differs,x2+x9,x2 moves on average +1.4 (share of movement 79%); x9 moves on average +0.064 (share of movement 8%)
+dowhy,cadrift_real,15,t,real,y,x2,,17.64,same,,attribution of the change in mean of y: largest x2 = 0
+transport,cadrift_real,15,t,real,y,x2,,0.91,differs,x1+x2,x1 moves on average +0.497 (share of movement 78%); x2 moves on average -0.374 (share of movement 5%)
+dowhy,cadrift_real,16,t,real,y,x3,,8.4,same,,attribution of the change in mean of y: largest x8 = -0.142
+transport,cadrift_real,16,t,real,y,x3,,0.76,differs,x4+x3,x4 moves on average -1.4 (share of movement 69%); x3 moves on average -0.0399 (share of movement 5%)
+dowhy,cadrift_real,17,t,real,y,x0,,8.35,same,,attribution of the change in mean of y: largest y = 1.68
+transport,cadrift_real,17,t,real,y,x0,,0.6,differs,x9+x1,x9 moves on average +0.847 (share of movement 81%); x1 moves on average +0.044 (share of movement 6%)
+dowhy,cadrift_real,19,t,real,y,x5,,8.66,same,,attribution of the change in mean of y: largest x9 = 1.77
+transport,cadrift_real,19,t,real,y,x5,,0.98,differs,x8+x1,x8 moves on average +3.93 (share of movement 72%); x1 moves on average +0.042 (share of movement 14%)
+dowhy,cadrift_real,3,t,real,y,x1,,8.74,values,x1,attribution of the change in mean of y: largest x1 = 1.89
+transport,cadrift_real,3,t,real,y,x1,,1.11,differs,x7+x4,x7 moves on average -0.156 (share of movement 37%); x4 moves on average +0.0642 (share of movement 10%)
+dowhy,cadrift_real,4,t,real,y,x2,,36.87,same,,attribution of the change in mean of y: largest x2 = 0.126
+transport,cadrift_real,4,t,real,y,x2,,0.84,same,,x4 moves on average +0.024 (share of movement 22%); x7 moves on average +0.0295 (share of movement 16%)
+dowhy,cadrift_real,5,t,real,y,x2,,8.68,relation,y,attribution of the change in mean of y: largest y = 0.723
+transport,cadrift_real,5,t,real,y,x2,,0.62,differs,x6+x1,x6 moves on average +0.82 (share of movement 35%); x1 moves on average +0.00225 (share of movement 10%)
+dowhy,cadrift_real,6,t,real,y,x3,,14.05,relation,x2,attribution of the change in mean of y: largest y = 0.105
+transport,cadrift_real,6,t,real,y,x3,,0.66,differs,x2+x1,x2 moves on average +1.52 (share of movement 62%); x1 moves on average -0.0866 (share of movement 11%)
+dowhy,cadrift_severe,0,t,severe,y,x1,,31.34,relation,y,attribution of the change in mean of y: largest y = 0.157
+transport,cadrift_severe,0,t,severe,y,x1,,0.59,same,,x2 moves on average +0.248 (share of movement 16%); x1 moves on average -0.123 (share of movement 15%)
+dowhy,cadrift_severe,1,t,severe,y,x6,,7.39,same,,attribution of the change in mean of y: largest x8 = 0.0647
+transport,cadrift_severe,1,t,severe,y,x6,,0.6,same,,x5 moves on average +0.00563 (share of movement 17%); x9 moves on average +0.0261 (share of movement 15%)
+dowhy,cadrift_severe,10,t,severe,y,x2,,6.99,same,,attribution of the change in mean of y: largest y = 1.29
+transport,cadrift_severe,10,t,severe,y,x2,,0.58,same,,x3 moves on average +0.0106 (share of movement 15%); x7 moves on average +0.036 (share of movement 15%)
+dowhy,cadrift_severe,11,t,severe,y,x0,,30.52,relation,y,attribution of the change in mean of y: largest y = 0.0597
+transport,cadrift_severe,11,t,severe,y,x0,,0.54,differs,y+x4,y moves on average +0.386 (share of movement 27%); x4 moves on average -0.164 (share of movement 15%)
+dowhy,cadrift_severe,12,t,severe,y,x2,,7.1,relation,y,attribution of the change in mean of y: largest y = 5.04
+transport,cadrift_severe,12,t,severe,y,x2,,0.61,differs,y+x4,y moves on average +0.522 (share of movement 27%); x4 moves on average -1.29 (share of movement 19%)
+dowhy,cadrift_severe,13,t,severe,y,x6,,32.57,same,,attribution of the change in mean of y: largest x9 = 0.0601
+transport,cadrift_severe,13,t,severe,y,x6,,0.54,same,,y moves on average -0.092 (share of movement 19%); x6 moves on average +0.0424 (share of movement 14%)
+dowhy,cadrift_severe,15,t,severe,y,x2,,13.67,same,,attribution of the change in mean of y: largest x2 = 0
+transport,cadrift_severe,15,t,severe,y,x2,,0.53,same,,x2 moves on average -0.109 (share of movement 15%); x6 moves on average -0.00813 (share of movement 15%)
+dowhy,cadrift_severe,16,t,severe,y,x3,,6.43,relation,x8+y,attribution of the change in mean of y: largest y = 0.85
+transport,cadrift_severe,16,t,severe,y,x3,,0.56,differs,y+x3,y moves on average -0.692 (share of movement 39%); x3 moves on average +0.06 (share of movement 9%)
+dowhy,cadrift_severe,17,t,severe,y,x0,,6.46,relation,y,attribution of the change in mean of y: largest y = 2.6
+transport,cadrift_severe,17,t,severe,y,x0,,0.51,differs,y+x9,y moves on average +0.346 (share of movement 48%); x9 moves on average -0.0188 (share of movement 8%)
+dowhy,cadrift_severe,19,t,severe,y,x5,,6.46,relation,y,attribution of the change in mean of y: largest y = 1.89
+transport,cadrift_severe,19,t,severe,y,x5,,0.53,differs,x1+x3,x1 moves on average +0.192 (share of movement 30%); x3 moves on average +0.185 (share of movement 19%)
+dowhy,cadrift_severe,3,t,severe,y,x1,,6.44,relation,y,attribution of the change in mean of y: largest y = 0.718
+transport,cadrift_severe,3,t,severe,y,x1,,0.59,differs,y+x4,y moves on average +0.06 (share of movement 16%); x4 moves on average +0.137 (share of movement 13%)
+dowhy,cadrift_severe,4,t,severe,y,x2,,26.72,relation,y,attribution of the change in mean of y: largest y = 0.153
+transport,cadrift_severe,4,t,severe,y,x2,,0.47,same,,y moves on average +0.248 (share of movement 29%); x1 moves on average -0.15 (share of movement 16%)
+dowhy,cadrift_severe,5,t,severe,y,x2,,6.42,relation,y,attribution of the change in mean of y: largest y = 0.564
+transport,cadrift_severe,5,t,severe,y,x2,,0.55,same,,x1 moves on average +0.0137 (share of movement 15%); y moves on average +0.198 (share of movement 14%)
+dowhy,cadrift_severe,6,t,severe,y,x3,,13.29,relation,y,attribution of the change in mean of y: largest y = 1.07
+transport,cadrift_severe,6,t,severe,y,x3,,0.57,differs,y+x6,y moves on average +0.658 (share of movement 38%); x6 moves on average +0.658 (share of movement 38%)
+dowhy,cadrift_virtual,0,t,virtual,y,x1,,29.42,values,x2,attribution of the change in mean of y: largest x9 = -0.00617
+transport,cadrift_virtual,0,t,virtual,y,x1,,0.57,differs,x2+x9,x2 moves on average +1.59 (share of movement 26%); x9 moves on average -0.0515 (share of movement 16%)
+dowhy,cadrift_virtual,1,t,virtual,y,x6,,6.95,values,x8,attribution of the change in mean of y: largest x8 = 0.352
+transport,cadrift_virtual,1,t,virtual,y,x6,,0.53,differs,x8+x0,x8 moves on average -1.6 (share of movement 27%); x0 moves on average +0.537 (share of movement 17%)
+dowhy,cadrift_virtual,10,t,virtual,y,x2,,6.39,values,x5,attribution of the change in mean of y: largest y = 2.23
+transport,cadrift_virtual,10,t,virtual,y,x2,,0.54,differs,x6+y,x6 moves on average -2.11 (share of movement 23%); y moves on average -0.662 (share of movement 20%)
+dowhy,cadrift_virtual,11,t,virtual,y,x0,,28.59,values,x0,attribution of the change in mean of y: largest x0 = 0.0495
+transport,cadrift_virtual,11,t,virtual,y,x0,,0.5,differs,x0+x6,x0 moves on average +1.56 (share of movement 22%); x6 moves on average +0.6 (share of movement 18%)
+dowhy,cadrift_virtual,12,t,virtual,y,x2,,6.47,same,,attribution of the change in mean of y: largest x5 = 0.931
+transport,cadrift_virtual,12,t,virtual,y,x2,,0.56,differs,x4+x2,x4 moves on average +0.402 (share of movement 17%); x2 moves on average +0.237 (share of movement 14%)
+dowhy,cadrift_virtual,13,t,virtual,y,x6,,29.98,values,x8,attribution of the change in mean of y: largest x8 = 0.234
+transport,cadrift_virtual,13,t,virtual,y,x6,,0.59,differs,x8+y,x8 moves on average -3.51 (share of movement 47%); y moves on average +0.608 (share of movement 37%)
+dowhy,cadrift_virtual,15,t,virtual,y,x2,,13.09,relation,x4+x5,attribution of the change in mean of y: largest x2 = 0
+transport,cadrift_virtual,15,t,virtual,y,x2,,0.53,differs,x5+x1,x5 moves on average +1.16 (share of movement 19%); x1 moves on average -0.102 (share of movement 17%)
+dowhy,cadrift_virtual,16,t,virtual,y,x3,,6.48,values,x8,attribution of the change in mean of y: largest x8 = 3.39
+transport,cadrift_virtual,16,t,virtual,y,x3,,0.54,differs,x2+x0,x2 moves on average +0.954 (share of movement 16%); x0 moves on average +1.35 (share of movement 15%)
+dowhy,cadrift_virtual,17,t,virtual,y,x0,,6.42,same,,attribution of the change in mean of y: largest x0 = 3.42
+transport,cadrift_virtual,17,t,virtual,y,x0,,0.5,differs,x1+x7,x1 moves on average +0.464 (share of movement 22%); x7 moves on average -7.11 (share of movement 20%)
+dowhy,cadrift_virtual,19,t,virtual,y,x5,,6.44,values,x9,attribution of the change in mean of y: largest x9 = 3.58
+transport,cadrift_virtual,19,t,virtual,y,x5,,0.52,differs,x1+x8,x1 moves on average +0.996 (share of movement 34%); x8 moves on average -1.16 (share of movement 18%)
+dowhy,cadrift_virtual,3,t,virtual,y,x1,,6.35,same,,attribution of the change in mean of y: largest x1 = 3.01
+transport,cadrift_virtual,3,t,virtual,y,x1,,0.56,differs,x4+x8,x4 moves on average +11 (share of movement 72%); x8 moves on average +0.0143 (share of movement 5%)
+dowhy,cadrift_virtual,4,t,virtual,y,x2,,27.09,values,x2,attribution of the change in mean of y: largest x0 = 0.0726
+transport,cadrift_virtual,4,t,virtual,y,x2,,0.46,same,,x6 moves on average -0.114 (share of movement 27%); x2 moves on average +0.39 (share of movement 14%)
+dowhy,cadrift_virtual,5,t,virtual,y,x2,,6.5,relation,x7+y,attribution of the change in mean of y: largest x7 = 1.78
+transport,cadrift_virtual,5,t,virtual,y,x2,,0.55,differs,x7+y,x7 moves on average -0.958 (share of movement 43%); y moves on average -0.642 (share of movement 12%)
+dowhy,cadrift_virtual,6,t,virtual,y,x3,,13.15,relation,x5+y,attribution of the change in mean of y: largest y = 4.2
+transport,cadrift_virtual,6,t,virtual,y,x3,,0.61,differs,x7+y,x7 moves on average -0.156 (share of movement 21%); y moves on average -0.174 (share of movement 18%)

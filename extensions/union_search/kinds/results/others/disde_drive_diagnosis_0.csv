@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,drive_diagnosis,0,T1,same,0.99,,NUM14,NUM17,NUM11,raw,0.10285240009670475,0.08007072026188587
+disde,drive_diagnosis,0,T1_small,same,0.6,,NUM14,NUM17,NUM11,raw,0.09545829986292466,0.2276657481631923
+disde,drive_diagnosis,0,T2,region,0.87,,NUM14,NUM17,NUM11,raw,0.8641461104385924,17.646560019337755
+disde,drive_diagnosis,0,T2_nolap,region_unverifiable,0.78,,NUM14,NUM17,NUM11,raw,17.470711060386027,6.651876574381988
+disde,drive_diagnosis,0,T3_level,variation,0.96,,NUM14,NUM17,NUM11,raw,4.9944113369078975,0.17133849083270358
+disde,drive_diagnosis,0,T3_slope,variation,0.91,,NUM14,NUM17,NUM11,raw,3.0350907232879107,0.1032092597993251
+disde,drive_diagnosis,0,T3_flip,variation,0.9,,NUM14,NUM17,NUM11,raw,34.6530695064712,0.6878394248357084
+disde,drive_diagnosis,0,T3_weak,variation,0.84,,NUM14,NUM17,NUM11,raw,15.616784559719541,0.8073734467195057
+disde,drive_diagnosis,0,T4_blend,relationship,0.9,,NUM14,NUM17,NUM11,raw,5.839995034577148,0.30503383454352223
+disde,drive_diagnosis,0,T4_add,relationship,0.88,,NUM14,NUM17,NUM11,raw,87.85428793529819,3.4660484923291257
+disde,drive_diagnosis,0,T5,none,0.98,,NUM14,NUM17,NUM11,raw,12.939417623655297,2.6445260226792278
+disde,drive_diagnosis,0,T_mix,mix,0.93,,NUM14,NUM17,NUM11,raw,0.1875257417462762,0.5925206858555324
+disde,drive_diagnosis,0,T4_swap,relationship,0.9,,NUM14,NUM17,NUM11,raw,20.83152769546105,0.10880868388253005
+disde,drive_diagnosis,0,T_saturate,region,0.86,,NUM14,NUM17,NUM11,raw,0.17136246243640518,0.20443981615964232
+disde,drive_diagnosis,0,T_form,variation,0.93,,NUM14,NUM17,NUM11,raw,0.36755908150901195,0.052255251367842974
+disde,drive_diagnosis,0,U_unit,unit,0.98,,NUM14,NUM17,NUM11,raw,4124.6818677268475,107.50560820880317

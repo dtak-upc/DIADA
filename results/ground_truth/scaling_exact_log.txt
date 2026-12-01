@@ -1,0 +1,14 @@
+child 20000: data ready in 0s
+C:\Users\marc.maynou\miniconda3\Lib\site-packages\pgmpy\estimators\__init__.py:4: FutureWarning: `pgmpy.estimators.StructureScore` is deprecated and will be removed in v1.3.0. Use `pgmpy.structure_score` instead.
+  from .StructureScore import (
+{'network': 'child', 'rows': 20000, 'method': 'DIADA V2 exact', 'seconds': 1.435, 'edges': 57, 'dep_precision': 1.0, 'link_precision': 0.386, 'link_recall': 0.88, 'link_f1': 0.537}
+insurance 20000: data ready in 0s
+{'network': 'insurance', 'rows': 20000, 'method': 'DIADA V2 exact', 'seconds': 4.008, 'edges': 105, 'dep_precision': 1.0, 'link_precision': 0.324, 'link_recall': 0.654, 'link_f1': 0.433}
+hailfinder 20000: data ready in 0s
+{'network': 'hailfinder', 'rows': 20000, 'method': 'DIADA V2 exact', 'seconds': 2.879, 'edges': 59, 'dep_precision': 1.0, 'link_precision': 0.559, 'link_recall': 0.5, 'link_f1': 0.528}
+win95pts 20000: data ready in 0s
+{'network': 'win95pts', 'rows': 20000, 'method': 'DIADA V2 exact', 'seconds': 54.351, 'edges': 642, 'dep_precision': 0.564, 'link_precision': 0.156, 'link_recall': 0.893, 'link_f1': 0.265}
+andes 20000: data ready in 0s
+{'network': 'andes', 'rows': 20000, 'method': 'DIADA V2 exact', 'seconds': '>900'}
+pigs 20000: data ready in 0s
+{'network': 'pigs', 'rows': 20000, 'method': 'DIADA V2 exact', 'seconds': '>900'}

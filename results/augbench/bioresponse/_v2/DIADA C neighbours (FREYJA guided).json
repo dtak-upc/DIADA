@@ -1,0 +1,14 @@
+{
+ "offline_s": 2.931826583000202,
+ "discovery_s": 8.45628411299731,
+ "materialize_s": 1.1268417770006636,
+ "label_s": 1.1596543880004901,
+ "compose_s": 2.186253102999217,
+ "online_s": 12.92903338099768,
+ "edges": 2789,
+ "input_columns": 448,
+ "target_neighbours": [],
+ "freyja_joins": 40,
+ "n_added": 0,
+ "added_columns": []
+}

@@ -1,0 +1,12 @@
+C:\Users\marc.maynou\miniconda3\Lib\site-packages\pgmpy\estimators\__init__.py:4: FutureWarning: `pgmpy.estimators.StructureScore` is deprecated and will be removed in v1.3.0. Use `pgmpy.structure_score` instead.
+  from .StructureScore import (
+asia: done in 4s
+sachs: done in 3s
+child: done in 8s
+C:\Projects\DIADA\explorations\v2_exact.py:117: RuntimeWarning: Mean of empty slice
+  se = np.sqrt((BLOCKS - 1) / BLOCKS * np.nansum((loo - np.nanmean(loo, 0)) ** 2, 0))
+insurance: done in 23s
+alarm: done in 46s
+C:\Projects\DIADA\explorations\v2_exact.py:117: RuntimeWarning: Mean of empty slice
+  se = np.sqrt((BLOCKS - 1) / BLOCKS * np.nansum((loo - np.nanmean(loo, 0)) ** 2, 0))
+hailfinder: done in 21s

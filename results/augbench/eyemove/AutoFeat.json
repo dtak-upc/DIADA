@@ -1,0 +1,45 @@
+{
+ "offline_s": 1.1504757060001793,
+ "params": {
+  "join_paths_df_path": "/q/eyemove/jp_autofeat.csv",
+  "base_node_id": "eyemove.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "label",
+  "features": [
+   "meanFixDur",
+   "timePrtctg",
+   "firstfixDur"
+  ],
+  "data_lake_path": "/lakes/eyemove",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 43.22745476599812,
+ "materialize_s": 0.5073652559985931,
+ "wall_s": 44.14267435999864,
+ "plan": [
+  "P2stFixation",
+  "landingPos",
+  "firstSaccLen",
+  "nextWordRegress",
+  "prevFixPos",
+  "titleNo",
+  "regressDur",
+  "wordNo"
+ ],
+ "n_added": 10,
+ "added_columns": [
+  "Key_1_1",
+  "P2stFixation",
+  "landingPos",
+  "firstSaccLen",
+  "Key_1_1_right",
+  "nextWordRegress",
+  "prevFixPos",
+  "titleNo",
+  "regressDur",
+  "wordNo"
+ ]
+}

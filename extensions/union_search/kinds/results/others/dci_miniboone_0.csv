@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+dci,miniboone,0,T1,same,0.24,,ParticleID_16,ParticleID_15,ParticleID_10,no_relation_change
+dci,miniboone,0,T1_small,same,0.65,ParticleID_15+ParticleID_2,ParticleID_16,ParticleID_15,ParticleID_10,variation
+dci,miniboone,0,T2,region,1.16,ParticleID_1+ParticleID_10+ParticleID_16+ParticleID_19+ParticleID_3+ParticleID_36,ParticleID_16,ParticleID_15,ParticleID_10,relationship
+dci,miniboone,0,T2_nolap,region_unverifiable,1.12,ParticleID_1+ParticleID_10+ParticleID_16+ParticleID_19+ParticleID_3+ParticleID_36,ParticleID_16,ParticleID_15,ParticleID_10,relationship
+dci,miniboone,0,T3_level,variation,1.05,,ParticleID_16,ParticleID_15,ParticleID_10,no_relation_change
+dci,miniboone,0,T3_slope,variation,1.11,,ParticleID_16,ParticleID_15,ParticleID_10,no_relation_change
+dci,miniboone,0,T3_flip,variation,1.23,ParticleID_1+ParticleID_15+ParticleID_2+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,variation
+dci,miniboone,0,T3_weak,variation,1.11,ParticleID_15+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,none
+dci,miniboone,0,T4_blend,relationship,0.23,,ParticleID_16,ParticleID_15,ParticleID_10,no_relation_change
+dci,miniboone,0,T4_add,relationship,1.22,ParticleID_1+ParticleID_15+ParticleID_36,ParticleID_16,ParticleID_15,ParticleID_10,variation
+dci,miniboone,0,T5,none,0.23,,ParticleID_16,ParticleID_15,ParticleID_10,no_relation_change
+dci,miniboone,0,T_mix,mix,1.1,ParticleID_1+ParticleID_16+ParticleID_3,ParticleID_16,ParticleID_15,ParticleID_10,variation
+dci,miniboone,0,T4_swap,relationship,0.23,,ParticleID_16,ParticleID_15,ParticleID_10,no_relation_change
+dci,miniboone,0,T_saturate,region,1.23,ParticleID_1+ParticleID_10+ParticleID_16+ParticleID_19+ParticleID_3+ParticleID_36,ParticleID_16,ParticleID_15,ParticleID_10,relationship
+dci,miniboone,0,T_form,variation,0.22,,ParticleID_16,ParticleID_15,ParticleID_10,no_relation_change
+dci,miniboone,0,U_unit,unit,1.11,ParticleID_1+ParticleID_15+ParticleID_19+ParticleID_2+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,variation

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,auc
+c2st,dry_beans,1,T1,same,2.16,,ShapeFactor2,Compactness,Solidity,same,0.4929031666666667
+c2st,dry_beans,1,T1_small,same,1.67,,ShapeFactor2,Compactness,Solidity,same,0.4876855555555556
+c2st,dry_beans,1,T2,region,1.81,ShapeFactor2,ShapeFactor2,Compactness,Solidity,differs,0.960282388888889
+c2st,dry_beans,1,T2_nolap,region_unverifiable,1.63,ShapeFactor2,ShapeFactor2,Compactness,Solidity,differs,0.9999943333333333
+c2st,dry_beans,1,T3_level,variation,2.25,Compactness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9999743333333332
+c2st,dry_beans,1,T3_slope,variation,2.28,ShapeFactor2+Compactness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.985720111111111
+c2st,dry_beans,1,T3_flip,variation,2.26,Compactness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9996553333333332
+c2st,dry_beans,1,T3_weak,variation,2.16,Compactness+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.7060168333333334
+c2st,dry_beans,1,T4_blend,relationship,2.23,Compactness+Solidity+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9915035555555556
+c2st,dry_beans,1,T4_add,relationship,2.24,Compactness+Solidity+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9900616666666667
+c2st,dry_beans,1,T5,none,2.34,ShapeFactor2+Compactness+Perimeter+MajorAxisLength+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9999773333333334
+c2st,dry_beans,1,T_mix,mix,2.03,ShapeFactor2+MajorAxisLength+Solidity+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.6712207777777778
+c2st,dry_beans,1,T4_swap,relationship,2.31,Compactness+Solidity+AspectRation,ShapeFactor2,Compactness,Solidity,differs,0.9768306666666666
+c2st,dry_beans,1,T_saturate,region,1.66,ShapeFactor2,ShapeFactor2,Compactness,Solidity,differs,0.9609687777777778
+c2st,dry_beans,1,T_form,variation,1.84,ShapeFactor2+Compactness,ShapeFactor2,Compactness,Solidity,differs,0.719364611111111
+c2st,dry_beans,1,U_unit,unit,1.19,Compactness,ShapeFactor2,Compactness,Solidity,differs,1.0

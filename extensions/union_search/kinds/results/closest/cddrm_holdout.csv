@@ -1,0 +1,76 @@
+base,seed,candidate,truth,target,y,x,w,nodes,seconds,p,drift,type1,type2,type3,type4
+drive_diagnosis,0,T1,same,NUM17,NUM17,NUM14,NUM11,,2.74,0.0,True,NUM14+NUM36+NUM11,NUM2+NUM23,6,False
+drive_diagnosis,0,T1_small,same,NUM17,NUM17,NUM14,NUM11,,3.62,0.0,True,NUM20+NUM23+NUM11,NUM44+NUM22,7,False
+drive_diagnosis,0,T2,region,NUM17,NUM17,NUM14,NUM11,,3.2,0.0,True,NUM14+NUM4+NUM2+NUM22+NUM11,NUM23,9,False
+drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,NUM17,NUM14,NUM11,,2.98,0.0,True,NUM44,NUM23+NUM22,4,False
+drive_diagnosis,0,T3_level,variation,NUM17,NUM17,NUM14,NUM11,,2.63,0.0,True,NUM20+NUM36+NUM22,NUM4+NUM2+NUM11,7,False
+drive_diagnosis,0,T3_slope,variation,NUM17,NUM17,NUM14,NUM11,,2.97,0.0001,True,NUM14,NUM23,6,False
+drive_diagnosis,0,T3_flip,variation,NUM17,NUM17,NUM14,NUM11,,3.25,0.0008,True,NUM44,NUM20,5,False
+drive_diagnosis,0,T3_weak,variation,NUM17,NUM17,NUM14,NUM11,,3.05,0.001,True,NUM23+NUM11,NUM44,2,False
+drive_diagnosis,0,T4_blend,relationship,NUM17,NUM17,NUM14,NUM11,,3.27,0.0006,True,NUM14+NUM20+NUM11,,9,False
+drive_diagnosis,0,T4_add,relationship,NUM17,NUM17,NUM14,NUM11,,2.94,0.0,True,NUM44+NUM11,NUM4+NUM2+NUM23,8,False
+drive_diagnosis,0,T5,none,NUM17,NUM17,NUM14,NUM11,,1.55,1.0,False,,,0,True
+drive_diagnosis,0,T_mix,mix,NUM17,NUM17,NUM14,NUM11,,3.19,0.0001,True,NUM11,NUM20,5,False
+drive_diagnosis,0,T4_swap,relationship,NUM17,NUM17,NUM14,NUM11,,2.86,0.0001,True,,NUM4+NUM36,8,False
+drive_diagnosis,0,T_saturate,region,NUM17,NUM17,NUM14,NUM11,,2.68,0.0,True,NUM14+NUM20+NUM44,NUM22,9,False
+drive_diagnosis,0,T_form,variation,NUM17,NUM17,NUM14,NUM11,,3.43,0.0012,True,NUM20+NUM23,NUM4+NUM2,6,False
+jannis,0,T1,same,V25,V25,V17,V4,,2.71,0.0009,True,,V17+V4,7,False
+jannis,0,T1_small,same,V25,V25,V17,V4,,2.89,0.0,True,V17+V10,V11,7,False
+jannis,0,T2,region,V25,V25,V17,V4,,3.1,0.2261,False,V17,,8,False
+jannis,0,T2_nolap,region_unverifiable,V25,V25,V17,V4,,2.7,0.0,True,V17+V10+V30,V19+V24,9,False
+jannis,0,T3_level,variation,V25,V25,V17,V4,,2.08,0.179,False,V11+V19+V10+V24+V30+V38,,6,False
+jannis,0,T3_slope,variation,V25,V25,V17,V4,,2.47,0.0002,True,V40+V11+V24+V30+V38,,8,False
+jannis,0,T3_flip,variation,V25,V25,V17,V4,,2.75,0.2261,False,V17,,8,False
+jannis,0,T3_weak,variation,V25,V25,V17,V4,,2.83,0.0,True,V10+V30,V11+V19,8,False
+jannis,0,T4_blend,relationship,V25,V25,V17,V4,,2.69,0.0,True,V17,V24+V4,9,False
+jannis,0,T4_add,relationship,V25,V25,V17,V4,,3.09,0.0,True,V17+V30,V40+V11+V4,8,False
+jannis,0,T5,none,V25,V25,V17,V4,,1.14,0.2261,False,V17,,8,False
+jannis,0,T_mix,mix,V25,V25,V17,V4,,2.43,0.0,True,V30,V19+V38,4,False
+jannis,0,T4_swap,relationship,V25,V25,V17,V4,,2.46,0.0044,True,,V11+V19,7,False
+jannis,0,T_saturate,region,V25,V25,V17,V4,,2.99,0.0626,False,V17+V38,,8,False
+jannis,0,T_form,variation,V25,V25,V17,V4,,3.04,0.0023,True,V40,V17+V11+V38,7,False
+mice_protein,0,T1,same,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.2,0.0001,True,pAKT_N+BRAF_N,SHH_N,6,False
+mice_protein,0,T1_small,same,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.25,0.0,True,RRP1_N+BRAF_N,SHH_N+ERBB4_N+Ubiquitin_N,6,False
+mice_protein,0,T2,region,pNR1_N,pNR1_N,NR1_N,pELK_N,,3.97,0.0721,False,RRP1_N+pAKT_N+SHH_N+AMPKA_N,,7,False
+mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,pNR1_N,NR1_N,pELK_N,,5.0,0.0001,True,RRP1_N+pELK_N,AMPKA_N,7,False
+mice_protein,0,T3_level,variation,pNR1_N,pNR1_N,NR1_N,pELK_N,,3.63,0.1157,False,BRAF_N+AMPKA_N,,4,False
+mice_protein,0,T3_slope,variation,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.67,0.0,True,pELK_N,SHH_N+Ubiquitin_N+AMPKA_N,4,False
+mice_protein,0,T3_flip,variation,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.94,0.0004,True,RRP1_N,NR1_N+pAKT_N+pELK_N+Ubiquitin_N,9,False
+mice_protein,0,T3_weak,variation,pNR1_N,pNR1_N,NR1_N,pELK_N,,3.76,0.0002,True,pELK_N,NR1_N+Ubiquitin_N,7,False
+mice_protein,0,T4_blend,relationship,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.22,0.0011,True,BRAF_N,RRP1_N+SHH_N+Ubiquitin_N,6,False
+mice_protein,0,T4_add,relationship,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.45,0.931,False,,Ubiquitin_N,2,False
+mice_protein,0,T5,none,pNR1_N,pNR1_N,NR1_N,pELK_N,,2.86,0.0,True,BRAF_N+pELK_N+AMPKA_N,pAKT_N+SHH_N,6,False
+mice_protein,0,T_mix,mix,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.33,0.0,True,BRAF_N+SHH_N+AMPKA_N,ERBB4_N,5,False
+mice_protein,0,T4_swap,relationship,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.34,0.0,True,Ubiquitin_N+AMPKA_N,NR1_N+BRAF_N,9,False
+mice_protein,0,T_saturate,region,pNR1_N,pNR1_N,NR1_N,pELK_N,,4.15,0.0,True,pELK_N+AMPKA_N,NR1_N+SHH_N+ERBB4_N,9,False
+mice_protein,0,T_form,variation,pNR1_N,pNR1_N,NR1_N,pELK_N,,3.86,1.0,False,,,0,True
+miniboone,0,T1,same,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,13.82,0.0001,True,,ParticleID_23+ParticleID_36+ParticleID_1,9,False
+miniboone,0,T1_small,same,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,8.82,0.0,True,ParticleID_16+ParticleID_36+ParticleID_22,ParticleID_10+ParticleID_19,8,False
+miniboone,0,T2,region,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,4.16,0.0,True,ParticleID_16+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_2+ParticleID_19,ParticleID_23+ParticleID_22,9,False
+miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,3.83,0.0,True,ParticleID_16+ParticleID_23+ParticleID_10+ParticleID_3,ParticleID_36,9,False
+miniboone,0,T3_level,variation,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,12.72,0.0456,True,ParticleID_2+ParticleID_22,,2,False
+miniboone,0,T3_slope,variation,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,16.34,0.0,True,,ParticleID_16+ParticleID_10+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,8,False
+miniboone,0,T3_flip,variation,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,13.79,0.073,False,ParticleID_1,ParticleID_23+ParticleID_36,8,False
+miniboone,0,T3_weak,variation,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,8.41,0.085,False,ParticleID_1+ParticleID_22,,3,False
+miniboone,0,T4_blend,relationship,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,13.11,0.0002,True,ParticleID_36,ParticleID_16+ParticleID_10+ParticleID_3,9,False
+miniboone,0,T4_add,relationship,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,11.55,0.0,True,ParticleID_2,ParticleID_16+ParticleID_10+ParticleID_3,9,False
+miniboone,0,T5,none,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,5.68,0.0857,False,ParticleID_3+ParticleID_2,,5,False
+miniboone,0,T_mix,mix,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,4.31,0.0001,True,ParticleID_1+ParticleID_22,ParticleID_10,8,False
+miniboone,0,T4_swap,relationship,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,11.79,0.0,True,ParticleID_2,ParticleID_16+ParticleID_23+ParticleID_10+ParticleID_3+ParticleID_1,9,False
+miniboone,0,T_saturate,region,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,3.77,0.0937,False,ParticleID_16+ParticleID_36+ParticleID_3+ParticleID_22,,9,False
+miniboone,0,T_form,variation,ParticleID_15,ParticleID_15,ParticleID_16,ParticleID_10,,12.66,0.0,True,ParticleID_36+ParticleID_22,ParticleID_23+ParticleID_10,6,False
+students,0,T1,same,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.75,0.0,True,Curricular units 2nd sem (credited)+Father's occupation+GDP+Previous qualification,Application mode,7,False
+students,0,T1_small,same,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.57,0.0,True,Course,Curricular units 1st sem (grade)+GDP,7,False
+students,0,T2,region,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.69,0.0008,True,Curricular units 1st sem (grade)+Curricular units 2nd sem (credited),,9,False
+students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.65,0.0,True,Curricular units 1st sem (grade)+Course,Admission grade+Inflation rate,8,False
+students,0,T3_level,variation,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.95,0.3335,False,Curricular units 2nd sem (credited),,5,False
+students,0,T3_slope,variation,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.18,0.034,True,Curricular units 2nd sem (credited)+Application mode,,5,False
+students,0,T3_flip,variation,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.4,0.0,True,Curricular units 1st sem (grade)+Course,Application mode,9,False
+students,0,T3_weak,variation,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.58,0.0,True,Curricular units 1st sem (grade),Father's occupation+GDP+Application mode+Previous qualification,8,False
+students,0,T4_blend,relationship,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.84,0.1345,False,,Father's occupation,4,False
+students,0,T4_add,relationship,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.59,0.0,True,Course+Father's occupation+Admission grade+Previous qualification,Curricular units 1st sem (grade)+GDP,8,False
+students,0,T5,none,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,1.47,0.0626,False,Curricular units 1st sem (grade)+Curricular units 2nd sem (credited),,9,False
+students,0,T_mix,mix,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.52,0.0042,True,Application mode,Admission grade,3,False
+students,0,T4_swap,relationship,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.53,0.0731,False,Curricular units 1st sem (grade)+Admission grade+GDP+Application mode+Previous qualification,,9,False
+students,0,T_saturate,region,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.62,0.0,True,Curricular units 1st sem (grade)+Father's occupation,Curricular units 2nd sem (credited)+Course+Admission grade+Application mode,9,False
+students,0,T_form,variation,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,,2.49,0.0,True,Curricular units 1st sem (grade)+Previous qualification,Course+Admission grade,8,False

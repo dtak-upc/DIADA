@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,house_sales,1,T1,same,0.66,,sqft_lot,sqft_lot15,sqft_basement,score,1.2592410509872398
+nts,house_sales,1,T1_small,same,0.37,,sqft_lot,sqft_lot15,sqft_basement,score,3.199040355550811
+nts,house_sales,1,T2,region,0.65,,sqft_lot,sqft_lot15,sqft_basement,score,2.0727954404780173
+nts,house_sales,1,T2_nolap,region_unverifiable,0.7,,sqft_lot,sqft_lot15,sqft_basement,score,2.4036287414172812
+nts,house_sales,1,T3_level,variation,0.67,,sqft_lot,sqft_lot15,sqft_basement,score,1.5120060822373462
+nts,house_sales,1,T3_slope,variation,0.71,,sqft_lot,sqft_lot15,sqft_basement,score,1.476754978006988
+nts,house_sales,1,T3_flip,variation,0.77,,sqft_lot,sqft_lot15,sqft_basement,score,1.2794085822791053
+nts,house_sales,1,T3_weak,variation,0.67,,sqft_lot,sqft_lot15,sqft_basement,score,1.2655005866829339
+nts,house_sales,1,T4_blend,relationship,0.71,,sqft_lot,sqft_lot15,sqft_basement,score,1.2710842762563856
+nts,house_sales,1,T4_add,relationship,0.63,,sqft_lot,sqft_lot15,sqft_basement,score,1.5489981616330921
+nts,house_sales,1,T5,none,0.79,,sqft_lot,sqft_lot15,sqft_basement,score,1.2663073336424904
+nts,house_sales,1,T_mix,mix,0.7,,sqft_lot,sqft_lot15,sqft_basement,score,1.3877450978064527
+nts,house_sales,1,T4_swap,relationship,0.67,,sqft_lot,sqft_lot15,sqft_basement,score,1.2531970667681867
+nts,house_sales,1,T_saturate,region,0.64,,sqft_lot,sqft_lot15,sqft_basement,score,1.646252764199609
+nts,house_sales,1,T_form,variation,0.65,,sqft_lot,sqft_lot15,sqft_basement,score,1.1790648530055567
+nts,house_sales,1,U_unit,unit,0.65,,sqft_lot,sqft_lot15,sqft_basement,score,1.8371721633123292

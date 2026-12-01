@@ -1,0 +1,26 @@
+{
+ "offline_s": 34.127354829999604,
+ "online_s": 34.28830925700095,
+ "runtime_s": 32.94549553499928,
+ "plan": [
+  "nasa.csv.sensor11_min",
+  "nasa.csv.sensor13_min",
+  "nasa.csv.sensor17_min",
+  "nasa.csv.sensor2_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  }
+ },
+ "n_added": 4,
+ "added_columns": [
+  "nasa.csv.sensor11_min",
+  "nasa.csv.sensor13_min",
+  "nasa.csv.sensor17_min",
+  "nasa.csv.sensor2_min"
+ ]
+}

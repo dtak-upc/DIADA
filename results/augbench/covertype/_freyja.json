@@ -1,0 +1,139 @@
+{
+ "lake": "covertype",
+ "profile_s": 6.545582878003188,
+ "online_s": 1.2855962099783937,
+ "queries": 44,
+ "tables": 12,
+ "reached": 12,
+ "joins": [
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_6",
+   "right_column": "Key_1_1",
+   "rank": 1,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_4",
+   "right_column": "Key_1_1",
+   "rank": 2,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_7",
+   "right_column": "Key_1_2",
+   "rank": 3,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_3",
+   "right_column": "Key_0_0",
+   "rank": 4,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_9",
+   "right_column": "Key_1_2",
+   "rank": 6,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_12",
+   "right_column": "Key_1_3",
+   "rank": 7,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_8",
+   "right_column": "Key_1_2",
+   "rank": 8,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_5",
+   "right_column": "Key_1_1",
+   "rank": 9,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_covertype",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_1",
+   "right_column": "Key_0_0",
+   "rank": 10,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_2_6",
+   "left_column": "Soil_Type21",
+   "right_table": "table_1_2",
+   "right_column": "Soil_Type27",
+   "rank": 2,
+   "score": 0.22079459482517644,
+   "right_unique": false
+  },
+  {
+   "hop": 2,
+   "left_table": "table_2_6",
+   "left_column": "Soil_Type21",
+   "right_table": "table_2_10",
+   "right_column": "Wilderness_Area2",
+   "rank": 6,
+   "score": 0.17840597670972574,
+   "right_unique": false
+  },
+  {
+   "hop": 2,
+   "left_table": "table_2_6",
+   "left_column": "Soil_Type24",
+   "right_table": "table_2_11",
+   "right_column": "Soil_Type22",
+   "rank": 4,
+   "score": 0.11205789823185465,
+   "right_unique": false
+  }
+ ],
+ "config": {
+  "top_k": 10,
+  "hops": 4,
+  "workers": 4,
+  "varchar_only": false,
+  "query_table": "key only",
+  "query_columns": "non-float, not the join column",
+  "model": "gradient_boosting_ne100_lr0.05_md3_ss0.8_msl10.pkl"
+ }
+}

@@ -1,0 +1,11 @@
+table,candidate,truth,setup,target,y,seconds,changed,y_flagged,top,top_kl,kl_of_y,nodes_seen,detail
+jannis,T1,same,right,V25,V25,161.8,,False,V17,0.02969829086824019,0.004286934070830174,7.0,
+jannis,T1,same,reversed,V17,V25,72.8,error,,,,,,"UFuncTypeError(<ufunc 'add'>, 'same_kind', dtype('float64'), dtype('int64'), 2)"
+jannis,T1,same,other_target,V24,V25,52.7,,False,V10,0.0,,5.0,
+jannis,T2,region,right,V25,V25,77.0,V17+V25+V4,True,V25,0.9590108228712378,0.9590108228712378,7.0,
+jannis,T2,region,reversed,V17,V25,75.0,V10+V11+V17+V25,True,V17,1.4938878320057558,0.5787453292665751,6.0,
+jannis,T2,region,other_target,V24,V25,62.0,V17,False,V17,0.11521746818946393,,5.0,
+jannis,T3_level,variation,right,V25,V25,71.8,V25,True,V25,0.2774010574635645,0.2774010574635645,7.0,
+jannis,T3_level,variation,reversed,V17,V25,70.0,V10+V17+V19+V25,True,V17,0.02776595364715635,-0.017250420508983323,6.0,
+jannis,T3_level,variation,other_target,V24,V25,54.0,,False,V19,0.0631510058776019,,5.0,
+jannis,T3_flip,variation,right,V25,V25,72.2,error,,,,,,"UFuncTypeError(<ufunc 'add'>, 'same_kind', dtype('float64'), dtype('int64'), 2)"

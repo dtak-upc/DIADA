@@ -1,0 +1,73 @@
+table,candidate,truth,test,rows,p_alone,p_given_x,answer,columns
+students,T1,same,gsq,2122,0.757338833091877,0.9793263939066853,,
+students,T1,same,kci,500,0.7602861707245272,0.695846147278824,,
+students,T1,same,ours_500,500,,,same,
+students,T2,region,gsq,2122,6.0453740779500645e-142,0.7948256864681593,,
+students,T2,region,kci,500,0.0,0.7479955266944431,,
+students,T2,region,ours_500,500,,,region,Curricular units 1st sem (grade)
+students,T3_level,variation,gsq,2122,0.0,0.0,,
+students,T3_level,variation,kci,500,0.0,0.0,,
+students,T3_level,variation,ours_500,500,,,region,Curricular units 2nd sem (grade)
+students,T3_flip,variation,gsq,2122,0.9273087162147752,3.721343554988681e-183,,
+students,T3_flip,variation,kci,500,0.9744454680890949,0.0,,
+students,T3_flip,variation,ours_500,500,,,variation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+students,T3_weak,variation,gsq,2122,0.9283734738380924,1.7881412134232251e-10,,
+students,T3_weak,variation,kci,500,0.6161645582659283,1.861202425512687e-08,,
+students,T3_weak,variation,ours_500,500,,,variation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+students,T4_blend,relationship,gsq,2122,0.7220660125811142,0.0002461474556347059,,
+students,T4_blend,relationship,kci,500,0.745835034160093,4.203282846226841e-07,,
+students,T4_blend,relationship,ours_500,500,,,relationship,Curricular units 2nd sem (grade)+Father's occupation
+students,T4_swap,relationship,gsq,2122,0.6929658340457499,1.9677614531054594e-38,,
+students,T4_swap,relationship,kci,500,0.5500556526022606,1.944000516118649e-13,,
+students,T4_swap,relationship,ours_500,500,,,relationship,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation
+students,T5,none,gsq,2122,0.9300894764390913,1.2500143335201298e-36,,
+students,T5,none,kci,500,0.26355033438670605,3.3306690738754696e-16,,
+students,T5,none,ours_500,500,,,none,
+jannis,T1,same,gsq,6000,0.3054130460439665,0.3874941454346583,,
+jannis,T1,same,kci,500,0.5423913939834334,0.7507390335604371,,
+jannis,T1,same,ours_500,500,,,same,
+jannis,T2,region,gsq,6000,0.0,9.767377392601963e-19,,
+jannis,T2,region,kci,500,0.0,0.623928903051381,,
+jannis,T2,region,ours_500,500,,,region,V17
+jannis,T3_level,variation,gsq,6000,1.280876852538937e-188,0.0,,
+jannis,T3_level,variation,kci,500,8.534143103311465e-08,0.0,,
+jannis,T3_level,variation,ours_500,500,,,variation,V17+V25
+jannis,T3_flip,variation,gsq,6000,0.16760285216540896,0.0,,
+jannis,T3_flip,variation,kci,500,0.5401906680745707,8.466240452031926e-05,,
+jannis,T3_flip,variation,ours_500,500,,,variation,V17+V25
+jannis,T3_weak,variation,gsq,6000,0.22256069393790726,5.679494910628382e-168,,
+jannis,T3_weak,variation,kci,500,0.4265302636812789,0.04121574244464221,,
+jannis,T3_weak,variation,ours_500,500,,,same,
+jannis,T4_blend,relationship,gsq,6000,0.8835472787351407,1.1002932604097045e-206,,
+jannis,T4_blend,relationship,kci,500,0.7480308548363827,0.14407770530230424,,
+jannis,T4_blend,relationship,ours_500,500,,,variation,V17+V25
+jannis,T4_swap,relationship,gsq,6000,0.8533931462675135,0.0,,
+jannis,T4_swap,relationship,kci,500,0.6200170603387339,0.01380687915355372,,
+jannis,T4_swap,relationship,ours_500,500,,,relationship,V17+V25+V4
+jannis,T5,none,gsq,6000,0.27975003166786305,0.0,,
+jannis,T5,none,kci,500,0.6683155711182341,0.0010886428488818822,,
+jannis,T5,none,ours_500,500,,,none,
+drive_diagnosis,T1,same,gsq,6000,0.5825521071676143,0.09531268262237859,,
+drive_diagnosis,T1,same,kci,500,0.8436555110840419,0.44032945881227326,,
+drive_diagnosis,T1,same,ours_500,500,,,same,
+drive_diagnosis,T2,region,gsq,6000,0.0,1.3356115879068085e-25,,
+drive_diagnosis,T2,region,kci,500,0.0,0.9352850846717979,,
+drive_diagnosis,T2,region,ours_500,500,,,region,NUM14
+drive_diagnosis,T3_level,variation,gsq,6000,0.0,0.0,,
+drive_diagnosis,T3_level,variation,kci,500,0.0,0.0,,
+drive_diagnosis,T3_level,variation,ours_500,500,,,variation,NUM14+NUM17+NUM20+NUM22+NUM23
+drive_diagnosis,T3_flip,variation,gsq,6000,0.6161799000938655,0.0,,
+drive_diagnosis,T3_flip,variation,kci,500,0.7993727529546155,0.0,,
+drive_diagnosis,T3_flip,variation,ours_500,500,,,variation,NUM14+NUM17+NUM20+NUM22+NUM23+NUM36+NUM44
+drive_diagnosis,T3_weak,variation,gsq,6000,0.03975749094041347,1.9544128608496337e-173,,
+drive_diagnosis,T3_weak,variation,kci,500,0.7308105711679789,3.224377491672925e-07,,
+drive_diagnosis,T3_weak,variation,ours_500,500,,,same,
+drive_diagnosis,T4_blend,relationship,gsq,6000,0.9674013254280763,7.506146154016151e-190,,
+drive_diagnosis,T4_blend,relationship,kci,500,0.8857887008636909,0.00022032074118294442,,
+drive_diagnosis,T4_blend,relationship,ours_500,500,,,relationship,NUM11+NUM14+NUM17+NUM20+NUM22+NUM23
+drive_diagnosis,T4_swap,relationship,gsq,6000,0.65776189824093,0.0,,
+drive_diagnosis,T4_swap,relationship,kci,500,0.43084566891640075,0.0,,
+drive_diagnosis,T4_swap,relationship,ours_500,500,,,relationship,NUM11+NUM14+NUM17+NUM20+NUM22+NUM23
+drive_diagnosis,T5,none,gsq,6000,0.8579538828194336,0.0,,
+drive_diagnosis,T5,none,kci,500,0.24615295832298645,0.0,,
+drive_diagnosis,T5,none,ours_500,500,,,none,

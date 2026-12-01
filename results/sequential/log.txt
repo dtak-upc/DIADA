@@ -1,0 +1,21 @@
+A: independent done
+A: pair_isolated done
+A: chain done
+A: common_cause done
+A: hub_join done
+A: direct_triangle done
+A: sum_collider done
+A: xor done
+A: interaction done
+B: diamonds seed 42 done
+B: diamonds seed 0 done
+B: diamonds seed 1 done
+B: bank seed 42 done
+B: bank seed 0 done
+B: bank seed 1 done
+B: house_sales seed 42 done
+B: house_sales seed 0 done
+B: house_sales seed 1 done
+B: bank_mn seed 42 done
+B: bank_mn seed 0 done
+B: bank_mn seed 1 done

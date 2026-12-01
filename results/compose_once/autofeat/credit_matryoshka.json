@@ -1,0 +1,32 @@
+{
+ "index_rows": 9077,
+ "index_tables": 6,
+ "index_size": "10.4 MiB",
+ "augment_seconds": 15.246271762000106,
+ "plan": [
+  "table_1_2.csv.otherpaymentplans_bank_share",
+  "table_2_3.csv.propertymagnitude_realestate_share",
+  "table_1_1.csv.housing_forfree_share",
+  "table_1_1.csv.housing_rent_share__1_0_5",
+  "table_1_2.csv.otherpaymentplans_stores_share",
+  "table_2_5.csv.purpose_usedcar_share",
+  "table_2_3.csv.propertymagnitude_lifeinsurance_share",
+  "table_1_1.csv.otherparties_guarantor_share",
+  "table_1_1.csv.otherparties_guarantor_share__1_0_0",
+  "table_1_1.csv.job_unskilledresident_share",
+  "table_2_5.csv.checkingstatus_0_share",
+  "table_1_1.csv.housing_rent_share",
+  "table_1_1.csv.otherparties_coapplicant_share",
+  "table_2_4.csv.age_min",
+  "table_2_5.csv.purpose_business_share",
+  "table_2_5.csv.purpose_retraining_share",
+  "table_1_2.csv.owntelephone_yes_share",
+  "table_2_5.csv.savingsstatus_100x500_share",
+  "table_2_5.csv.checkingstatus_200_share",
+  "table_1_1.csv.job_highqualifselfempmgmt_share",
+  "table_2_5.csv.purpose_other_share",
+  "table_1_2.csv.existingcredits_min",
+  "table_2_4.csv.credithistory_allpaid_share",
+  "table_2_3.csv.foreignworker_no_share"
+ ]
+}

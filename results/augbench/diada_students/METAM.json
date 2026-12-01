@@ -1,0 +1,37 @@
+{
+ "offline_s": 2.0206235949999893,
+ "online_s": 300.37377825899966,
+ "materialize_s": 0.0,
+ "plan": [
+  "Curricular units 2nd sem (grade)",
+  "Tuition fees up to date",
+  "noise_numeric_2",
+  "GDP",
+  "Course",
+  "Unemployment rate",
+  "Curricular units 1st sem (enrolled)",
+  "Curricular units 1st sem (approved)",
+  "Mother's occupation",
+  "Curricular units 2nd sem (approved)"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.35750530946709036,
+  "join_paths": 1
+ },
+ "n_added": 10,
+ "added_columns": [
+  "Curricular units 2nd sem (grade)",
+  "Tuition fees up to date",
+  "noise_numeric_2",
+  "GDP",
+  "Course",
+  "Unemployment rate",
+  "Curricular units 1st sem (enrolled)",
+  "Curricular units 1st sem (approved)",
+  "Mother's occupation",
+  "Curricular units 2nd sem (approved)"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "lake": "jannis",
+ "profile_s": 2.130610313000034,
+ "online_s": 0.07529081700022289,
+ "queries": 3,
+ "tables": 12,
+ "reached": 9,
+ "joins": [
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_4",
+   "right_column": "Key_1_1",
+   "rank": 1,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_6",
+   "right_column": "Key_1_1",
+   "rank": 2,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_3",
+   "right_column": "Key_1_3",
+   "rank": 3,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_7",
+   "right_column": "Key_1_2",
+   "rank": 4,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_5",
+   "right_column": "Key_1_1",
+   "rank": 6,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_8",
+   "right_column": "Key_1_2",
+   "rank": 7,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_9",
+   "right_column": "Key_1_2",
+   "rank": 8,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_12",
+   "right_column": "Key_1_3",
+   "rank": 9,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_jannis",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_2",
+   "right_column": "Key_0_0",
+   "rank": 10,
+   "score": 0.661145495268229,
+   "right_unique": true
+  }
+ ],
+ "config": {
+  "top_k": 10,
+  "hops": 4,
+  "workers": 4,
+  "varchar_only": false,
+  "query_table": "key only",
+  "query_columns": "non-float, not the join column",
+  "model": "gradient_boosting_ne100_lr0.05_md3_ss0.8_msl10.pkl"
+ }
+}

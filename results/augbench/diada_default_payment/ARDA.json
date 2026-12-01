@@ -1,0 +1,30 @@
+{
+ "offline_s": 4.799414073999742,
+ "params": {
+  "join_paths_df_path": "/q/diada_default_payment/jp_arda.csv",
+  "query_table_path": "/q/diada_default_payment/diada_default_payment.csv",
+  "base_node_id": "diada_default_payment.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "default",
+  "features": [],
+  "data_lake_path": "/lakes/diada_default_payment",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": false
+ },
+ "online_s": 131.33404364800026,
+ "materialize_s": 0.20245707799995216,
+ "wall_s": 93.93153620700014,
+ "plan": [
+  "PAY_2",
+  "PAY_4",
+  "PAY_0"
+ ],
+ "n_added": 3,
+ "added_columns": [
+  "PAY_2",
+  "PAY_4",
+  "PAY_0"
+ ]
+}

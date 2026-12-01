@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+cdnod,appliances,1,T1,same,1.14,,T7,T9,rv2,same
+cdnod,appliances,1,T1_small,same,0.99,,T7,T9,rv2,same
+cdnod,appliances,1,T2,region,2.71,T7+Press_mm_hg+T5+T1+T3,T7,T9,rv2,relation
+cdnod,appliances,1,T2_nolap,region_unverifiable,2.65,T7+T9+Press_mm_hg+T2+T5+RH_5+T1+T3,T7,T9,rv2,values
+cdnod,appliances,1,T3_level,variation,1.62,T9,T7,T9,rv2,relation
+cdnod,appliances,1,T3_slope,variation,1.52,T9,T7,T9,rv2,relation
+cdnod,appliances,1,T3_flip,variation,1.13,,T7,T9,rv2,same
+cdnod,appliances,1,T3_weak,variation,1.17,,T7,T9,rv2,same
+cdnod,appliances,1,T4_blend,relationship,1.16,,T7,T9,rv2,same
+cdnod,appliances,1,T4_add,relationship,1.62,T9,T7,T9,rv2,relation
+cdnod,appliances,1,T5,none,1.51,,T7,T9,rv2,same
+cdnod,appliances,1,T_mix,mix,1.69,T7,T7,T9,rv2,values
+cdnod,appliances,1,T4_swap,relationship,1.26,,T7,T9,rv2,same
+cdnod,appliances,1,T_saturate,region,1.52,T7+T9+Press_mm_hg+T1+T3,T7,T9,rv2,relation
+cdnod,appliances,1,T_form,variation,1.1,T9,T7,T9,rv2,relation
+cdnod,appliances,1,U_unit,unit,1.59,T9,T7,T9,rv2,relation

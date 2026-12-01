@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,avocado_sales,0,T1,same,15.59,,Total Volume,4225,day,same
+fsd,avocado_sales,0,T1_small,same,15.53,,Total Volume,4225,day,same
+fsd,avocado_sales,0,T2,region,15.38,Total Volume+4225+Small Bags+XLarge Bags+type+4770+AveragePrice+Total Bags+Large Bags+day,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T2_nolap,region_unverifiable,15.43,Total Volume+4225+Small Bags+XLarge Bags+type+4770+AveragePrice+Total Bags+Large Bags+day,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T3_level,variation,15.49,Total Volume+4225+Small Bags+Total Bags,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T3_slope,variation,15.41,Total Volume+4225+Small Bags+Total Bags,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T3_flip,variation,15.31,Total Volume+4225+Small Bags+type+AveragePrice+Total Bags,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T3_weak,variation,15.51,Total Volume+4225+Small Bags+AveragePrice+Total Bags,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T4_blend,relationship,15.89,Total Volume+4225+Small Bags+AveragePrice+Total Bags+day,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T4_add,relationship,15.74,Total Volume+4225+Small Bags+AveragePrice+Total Bags+day,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T5,none,15.3,Total Volume+4225+Small Bags+XLarge Bags+type+4770+AveragePrice+Total Bags+Large Bags,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T_mix,mix,15.59,Total Volume+4225+Small Bags+XLarge Bags+type+4770+AveragePrice+Total Bags+Large Bags,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T4_swap,relationship,15.49,Total Volume+4225+Small Bags+type+AveragePrice+Total Bags+day,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T_saturate,region,15.64,Total Volume+4225+Small Bags+XLarge Bags+type+4770+AveragePrice+Total Bags+Large Bags+day,Total Volume,4225,day,differs
+fsd,avocado_sales,0,T_form,variation,15.44,Total Volume+4225+type,Total Volume,4225,day,differs
+fsd,avocado_sales,0,U_unit,unit,15.59,Total Volume+4225+Small Bags+XLarge Bags+type+4770+AveragePrice+Total Bags+Large Bags,Total Volume,4225,day,differs

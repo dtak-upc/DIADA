@@ -1,0 +1,11 @@
+lake,max_level,method,n_features,accuracy,sd,columns
+eyemove,1,base only,3,0.5148532315721236,0.007981139863494736,meanFixDur timePrtctg firstfixDur
+eyemove,1,base + every lake column,13,0.5997182963118474,0.012035991948746674,meanFixDur timePrtctg firstfixDur totalFixDur prevFixDur nextFixDur firstPassFixDur lineNo assgNo lineNo_dup1 pupilDiamMax P1stFixation leavingPos
+eyemove,1,base + Matryoshka,10,0.5692233968995316,0.011641333309744347,meanFixDur timePrtctg firstfixDur leavingPos pupilDiamMax nextFixDur P1stFixation firstPassFixDur assgNo prevFixDur
+eyemove,1,base + DIADA C neighbours,3,0.5148532315721236,0.007981139863494736,meanFixDur timePrtctg firstfixDur
+eyemove,1,base + DIADA C component,3,0.5148532315721236,0.007981139863494736,meanFixDur timePrtctg firstfixDur
+eyemove,1,base + G-test neighbours,3,0.5148532315721236,0.007981139863494736,meanFixDur timePrtctg firstfixDur
+eyemove,1,base + DIADA D neighbours,4,0.5083698710101217,0.012877110606158091,meanFixDur timePrtctg firstfixDur leavingPos
+eyemove,1,base + DIADA D component,13,0.5879763901092113,0.011022959017184869,meanFixDur timePrtctg firstfixDur P1stFixation assgNo firstPassFixDur leavingPos lineNo lineNo_dup1 nextFixDur prevFixDur pupilDiamMax totalFixDur
+eyemove,1,base + DIADA E neighbours,4,0.5083698710101217,0.012877110606158091,meanFixDur timePrtctg firstfixDur leavingPos
+eyemove,1,base + DIADA E component,13,0.5879763901092113,0.011022959017184869,meanFixDur timePrtctg firstfixDur P1stFixation assgNo firstPassFixDur leavingPos lineNo lineNo_dup1 nextFixDur prevFixDur pupilDiamMax totalFixDur

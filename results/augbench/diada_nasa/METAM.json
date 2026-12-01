@@ -1,0 +1,19 @@
+{
+ "offline_s": 6.907858648000911,
+ "online_s": 309.79102442600015,
+ "materialize_s": 0.0,
+ "plan": [
+  "sensor_14"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.6720864499762387,
+  "join_paths": 1
+ },
+ "n_added": 1,
+ "added_columns": [
+  "sensor_14"
+ ]
+}

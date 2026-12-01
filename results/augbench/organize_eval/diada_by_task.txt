@@ -1,0 +1,63 @@
+
+== classification (10 lakes: bank, covertype, default_payment, drive_diagnosis, dry_beans, jannis, mice_protein, miniboone, pendigits, students)
+                                lakes  score  vs_whole  features  injected  noise_share  close  once_s  per_target_s
+config                                                                                                              
+whole                              10  0.895     0.000    107.80     73.20        0.684     10   0.000         0.000
+ours: direct links                 10  0.897     0.002     25.10      0.00        0.000      9  11.116         0.000
+ours: 1-hop                        10  0.900     0.005     46.00     14.50        0.111     10  11.155         0.000
+ours: component                    10  0.900     0.005     52.30     20.60        0.131     10  11.116         0.000
+ours: broken triangles, top-20     10  0.894    -0.000     13.30      0.00        0.000      8  17.017         0.000
+system: AutoFeat                   10  0.869    -0.026     12.70      0.40        0.029      4  14.231        12.873
+system: Kitana                     10  0.891    -0.003     68.30     45.80        0.679      7  14.231       124.159
+system: Matryoshka                  4  0.866    -0.004     10.25      0.00        0.000      3  29.944        37.696
+system: QCR                        10  0.851    -0.043     20.00      8.70        0.435      2  11.819         7.938
+system: ARDA                       10  0.878    -0.017     17.20      0.10        0.002      5  14.231        78.101
+system: METAM                       8  0.690    -0.213      3.25      0.25        0.054      2   6.500       205.575
+system: COCOA                      10  0.421    -0.474      0.00      0.00        0.000      0   7.159         1.735
+
+== regression (7 lakes: appliances, avocado_sales, diamonds, house_sales, nasa, pol, superconductivity)
+                                lakes  score  vs_whole  features  injected  noise_share  close  once_s  per_target_s  mse_ratio
+config                                                                                                                         
+whole                               7  0.814     0.000    86.286    58.857        0.689      7   0.000         0.000      1.000
+ours: direct links                  7  0.815     0.001    23.429     0.429        0.031      5   8.811         0.000      1.956
+ours: 1-hop                         7  0.833     0.019    27.286     2.286        0.091      7   8.823         0.000      0.905
+ours: component                     7  0.834     0.019    28.857     3.571        0.122      7   8.811         0.000      0.907
+ours: broken triangles, top-20      7  0.798    -0.016    10.286     0.429        0.039      3  15.259         0.000      2.095
+system: AutoFeat                    7  0.814    -0.000    14.000     1.143        0.082      4   5.270         7.933      1.210
+system: Kitana                      7  0.776    -0.038    59.857    38.571        0.667      4   5.270        78.727      2.001
+system: Matryoshka                  5  0.584    -0.177     4.400     0.000        0.000      0  39.829        40.864      3.409
+system: QCR                         7  0.632    -0.182    20.000     8.143        0.407      2   6.878         5.711     12.712
+system: ARDA                        6  0.733    -0.066    11.000     2.500        0.089      4   3.998        92.977      1.155
+system: METAM                       7  0.518    -0.297     2.714     0.714        0.143      0   5.270       290.683     13.568
+system: COCOA                       7 -0.000    -0.814     0.000     0.000        0.000      0   2.439         1.665     23.577
+
+== regression, MSE per lake (R^2 below)
+                                appliances  avocado_sales  diamonds  house_sales  nasa   pol  superconductivity
+config                                                                                                         
+whole                                 6277        0.01536 2.934e+05      0.02923  1690 23.15              112.8
+ours: direct links                    5365        0.01223 1.812e+06      0.02894  1675 70.35              94.76
+ours: 1-hop                           5290        0.01223 2.829e+05      0.02917  1673  20.2               98.4
+ours: component                       5290        0.01223 2.829e+05       0.0287  1673  20.9               98.4
+ours: broken triangles, top-20        5475        0.01737 1.915e+06      0.02933  1940 70.04              107.4
+system: AutoFeat                      5557        0.02362 2.876e+05       0.0304  1690 45.45              119.9
+system: Kitana                        6336        0.04167 1.843e+06      0.02911  1697 23.48              110.8
+system: Matryoshka                    7294        0.09066 1.842e+06      0.07317  2001   NaN                NaN
+system: QCR                           7003        0.02762 1.843e+06      0.04265  1687  1764              105.5
+system: ARDA                     1.017e+04        0.01515 2.979e+05      0.03118  1703 28.46                NaN
+system: METAM                         8277        0.03276 2.008e+06      0.05081  3887  1815              234.5
+system: COCOA                    1.017e+04         0.1613  1.58e+07        0.282  4740  1758               1170
+
+                                appliances  avocado_sales  diamonds  house_sales   nasa    pol  superconductivity
+config                                                                                                           
+whole                                0.383          0.905     0.981        0.896  0.643  0.987              0.904
+ours: direct links                   0.473          0.924     0.885        0.897  0.647  0.960              0.919
+ours: 1-hop                          0.480          0.924     0.982        0.896  0.647  0.989              0.916
+ours: component                      0.480          0.924     0.982        0.898  0.647  0.988              0.916
+ours: broken triangles, top-20       0.462          0.892     0.879        0.896  0.591  0.960              0.908
+system: AutoFeat                     0.454          0.853     0.982        0.892  0.643  0.974              0.897
+system: Kitana                       0.377          0.741     0.883        0.897  0.642  0.987              0.905
+system: Matryoshka                   0.283          0.438     0.883        0.740  0.578    NaN                NaN
+system: QCR                          0.312          0.829     0.883        0.849  0.644 -0.004              0.910
+system: ARDA                        -0.000          0.906     0.981        0.889  0.641  0.984                NaN
+system: METAM                        0.187          0.797     0.873        0.820  0.180 -0.032              0.799
+system: COCOA                       -0.000         -0.000    -0.000       -0.001 -0.000 -0.000             -0.000

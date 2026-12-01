@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,drive_diagnosis,1,T1,same,0.4,,NUM14,NUM17,NUM11,values,0.021997154494811395
+proxy,drive_diagnosis,1,T1_small,same,0.01,,NUM14,NUM17,NUM11,values,0.006408027173639382
+proxy,drive_diagnosis,1,T2,region,0.02,,NUM14,NUM17,NUM11,values,0.007651827137937624
+proxy,drive_diagnosis,1,T2_nolap,region_unverifiable,0.02,,NUM14,NUM17,NUM11,relation,-0.06756662591999762
+proxy,drive_diagnosis,1,T3_level,variation,0.02,,NUM14,NUM17,NUM11,relation,-0.15671469350046127
+proxy,drive_diagnosis,1,T3_slope,variation,0.02,,NUM14,NUM17,NUM11,relation,-0.043003842334176125
+proxy,drive_diagnosis,1,T3_flip,variation,0.02,,NUM14,NUM17,NUM11,relation,-0.9828557086327291
+proxy,drive_diagnosis,1,T3_weak,variation,0.02,,NUM14,NUM17,NUM11,relation,-0.04012574055561502
+proxy,drive_diagnosis,1,T4_blend,relationship,0.02,,NUM14,NUM17,NUM11,relation,-0.10356347879782331
+proxy,drive_diagnosis,1,T4_add,relationship,0.02,,NUM14,NUM17,NUM11,relation,-2.022454445734039
+proxy,drive_diagnosis,1,T5,none,0.02,,NUM14,NUM17,NUM11,relation,-0.20828346509081486
+proxy,drive_diagnosis,1,T_mix,mix,0.02,,NUM14,NUM17,NUM11,values,0.022795538908976048
+proxy,drive_diagnosis,1,T4_swap,relationship,0.02,,NUM14,NUM17,NUM11,relation,-0.39854557860959305
+proxy,drive_diagnosis,1,T_saturate,region,0.02,,NUM14,NUM17,NUM11,relation,-0.21970568274913546
+proxy,drive_diagnosis,1,T_form,variation,0.02,,NUM14,NUM17,NUM11,relation,-0.029511663131908932
+proxy,drive_diagnosis,1,U_unit,unit,0.02,,NUM14,NUM17,NUM11,relation,-100.07408729789005

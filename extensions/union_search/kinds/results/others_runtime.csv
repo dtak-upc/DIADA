@@ -1,0 +1,15 @@
+method,median,max,runs_to_cover_all_targets
+c2st,1.61,2.38,1
+cdnod,0.95,22.02,1
+contrast,0.04,0.25,1
+corr,0.03,0.05,1
+datadiff,0.02,0.08,1
+dci,0.74,3.7,1
+disde,0.91,1.39,columns
+fsd,15.52,17.81,1
+icp,0.21,0.25,columns
+ks,0.02,0.03,1
+mmd,12.25,15.13,1
+nts,0.66,11.14,1
+ours,2.09,10.28,1
+proxy,0.02,0.48,columns

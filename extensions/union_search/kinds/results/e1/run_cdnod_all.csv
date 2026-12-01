@@ -1,0 +1,277 @@
+method,setting,source,case,base,seed,candidate,truth,y,nodes,seconds,answer,columns
+cdnod,gsq:0.05,bnlearn,bn_alarm_mix_0,bn_alarm,0,t,mix,INTUBATION,INTUBATION,2.14,values,INTUBATION
+cdnod,gsq:0.05,bnlearn,bn_alarm_mix_1,bn_alarm,1,t,mix,LVFAILURE,LVFAILURE,0.2,values,LVFAILURE
+cdnod,gsq:0.05,bnlearn,bn_alarm_none_0,bn_alarm,0,t,none,VENTLUNG,VENTLUNG,1.87,same,
+cdnod,gsq:0.05,bnlearn,bn_alarm_none_1,bn_alarm,1,t,none,INTUBATION,INTUBATION,0.92,same,
+cdnod,gsq:0.05,bnlearn,bn_alarm_region_0,bn_alarm,0,t,region,INTUBATION,INTUBATION,0.34,relation,INTUBATION
+cdnod,gsq:0.05,bnlearn,bn_alarm_region_1,bn_alarm,1,t,region,LVFAILURE,LVFAILURE,0.25,values,LVFAILURE
+cdnod,gsq:0.05,bnlearn,bn_alarm_relationship_0,bn_alarm,0,t,relationship,VENTLUNG,EXPCO2+VENTLUNG,0.29,relation,EXPCO2
+cdnod,gsq:0.05,bnlearn,bn_alarm_relationship_1,bn_alarm,1,t,relationship,VENTLUNG,VENTALV+VENTLUNG,0.36,relation,VENTALV
+cdnod,gsq:0.05,bnlearn,bn_alarm_same_0,bn_alarm,0,t,same,VENTLUNG,VENTLUNG,0.37,same,
+cdnod,gsq:0.05,bnlearn,bn_alarm_same_1,bn_alarm,1,t,same,INTUBATION,INTUBATION,0.26,same,
+cdnod,gsq:0.05,bnlearn,bn_alarm_variation_0,bn_alarm,0,t,variation,VENTLUNG,VENTLUNG,0.44,relation,VENTLUNG+MINVOL
+cdnod,gsq:0.05,bnlearn,bn_alarm_variation_1,bn_alarm,1,t,variation,CATECHOL,CATECHOL,0.19,relation,CATECHOL
+cdnod,gsq:0.05,bnlearn,bn_asia_mix_0,bn_asia,0,t,mix,smoke,smoke,0.1,values,smoke
+cdnod,gsq:0.05,bnlearn,bn_asia_mix_1,bn_asia,1,t,mix,asia,asia,0.1,values,asia
+cdnod,gsq:0.05,bnlearn,bn_asia_none_0,bn_asia,0,t,none,either,either,0.13,same,
+cdnod,gsq:0.05,bnlearn,bn_asia_none_1,bn_asia,1,t,none,tub,tub,0.14,relation,dysp
+cdnod,gsq:0.05,bnlearn,bn_asia_region_0,bn_asia,0,t,region,smoke,smoke,0.11,values,smoke
+cdnod,gsq:0.05,bnlearn,bn_asia_region_1,bn_asia,1,t,region,asia,asia,0.08,values,asia
+cdnod,gsq:0.05,bnlearn,bn_asia_relationship_0,bn_asia,0,t,relationship,either,xray+either,0.09,values,xray
+cdnod,gsq:0.05,bnlearn,bn_asia_relationship_1,bn_asia,1,t,relationship,tub,either+tub,0.11,relation,either
+cdnod,gsq:0.05,bnlearn,bn_asia_same_0,bn_asia,0,t,same,either,either,0.08,same,
+cdnod,gsq:0.05,bnlearn,bn_asia_same_1,bn_asia,1,t,same,tub,tub,0.09,same,
+cdnod,gsq:0.05,bnlearn,bn_asia_variation_0,bn_asia,0,t,variation,either,either,0.13,relation,either
+cdnod,gsq:0.05,bnlearn,bn_asia_variation_1,bn_asia,1,t,variation,tub,tub,0.11,relation,tub
+cdnod,gsq:0.05,bnlearn,bn_child_mix_0,bn_child,0,t,mix,BirthAsphyxia,BirthAsphyxia,1.89,values,BirthAsphyxia
+cdnod,gsq:0.05,bnlearn,bn_child_mix_1,bn_child,1,t,mix,BirthAsphyxia,BirthAsphyxia,2.14,values,BirthAsphyxia
+cdnod,gsq:0.05,bnlearn,bn_child_none_0,bn_child,0,t,none,Disease,Disease,1.15,same,
+cdnod,gsq:0.05,bnlearn,bn_child_none_1,bn_child,1,t,none,LungParench,LungParench,0.75,relation,LungParench+Grunting+XrayReport
+cdnod,gsq:0.05,bnlearn,bn_child_region_0,bn_child,0,t,region,BirthAsphyxia,BirthAsphyxia,0.79,values,BirthAsphyxia
+cdnod,gsq:0.05,bnlearn,bn_child_region_1,bn_child,1,t,region,BirthAsphyxia,BirthAsphyxia,0.92,values,BirthAsphyxia
+cdnod,gsq:0.05,bnlearn,bn_child_relationship_0,bn_child,0,t,relationship,ChestXray,XrayReport+ChestXray,0.36,relation,XrayReport
+cdnod,gsq:0.05,bnlearn,bn_child_relationship_1,bn_child,1,t,relationship,Disease,CardiacMixing+Disease,0.88,relation,CardiacMixing
+cdnod,gsq:0.05,bnlearn,bn_child_same_0,bn_child,0,t,same,Disease,Disease,1.23,same,
+cdnod,gsq:0.05,bnlearn,bn_child_same_1,bn_child,1,t,same,LungParench,LungParench,0.35,same,
+cdnod,gsq:0.05,bnlearn,bn_child_variation_0,bn_child,0,t,variation,Disease,Disease,2.13,relation,Disease+CardiacMixing+DuctFlow+LungFlow
+cdnod,gsq:0.05,bnlearn,bn_child_variation_1,bn_child,1,t,variation,LungParench,LungParench,0.53,relation,LungParench
+cdnod,gsq:0.05,bnlearn,bn_insurance_mix_0,bn_insurance,0,t,mix,Age,Age,0.6,values,Age
+cdnod,gsq:0.05,bnlearn,bn_insurance_mix_1,bn_insurance,1,t,mix,Mileage,Mileage,0.27,relation,Mileage
+cdnod,gsq:0.05,bnlearn,bn_insurance_none_0,bn_insurance,0,t,none,RiskAversion,RiskAversion,1.13,same,
+cdnod,gsq:0.05,bnlearn,bn_insurance_none_1,bn_insurance,1,t,none,SocioEcon,SocioEcon,0.64,same,
+cdnod,gsq:0.05,bnlearn,bn_insurance_region_0,bn_insurance,0,t,region,Age,Age,0.41,relation,Age
+cdnod,gsq:0.05,bnlearn,bn_insurance_region_1,bn_insurance,1,t,region,Mileage,Mileage,0.23,relation,Mileage
+cdnod,gsq:0.05,bnlearn,bn_insurance_relationship_0,bn_insurance,0,t,relationship,Accident,ThisCarDam+Accident,0.35,relation,ThisCarDam
+cdnod,gsq:0.05,bnlearn,bn_insurance_relationship_1,bn_insurance,1,t,relationship,MakeModel,CarValue+MakeModel,0.34,relation,CarValue
+cdnod,gsq:0.05,bnlearn,bn_insurance_same_0,bn_insurance,0,t,same,RiskAversion,RiskAversion,0.49,same,
+cdnod,gsq:0.05,bnlearn,bn_insurance_same_1,bn_insurance,1,t,same,SocioEcon,SocioEcon,0.56,same,
+cdnod,gsq:0.05,bnlearn,bn_insurance_variation_0,bn_insurance,0,t,variation,RiskAversion,RiskAversion,0.78,relation,RiskAversion
+cdnod,gsq:0.05,bnlearn,bn_insurance_variation_1,bn_insurance,1,t,variation,SocioEcon,SocioEcon,1.38,relation,SocioEcon
+cdnod,gsq:0.05,bnlearn,bn_sachs_mix_0,bn_sachs,0,t,mix,PKC,PKC,0.51,values,PKC
+cdnod,gsq:0.05,bnlearn,bn_sachs_mix_1,bn_sachs,1,t,mix,Plcg,Plcg,0.02,values,Plcg
+cdnod,gsq:0.05,bnlearn,bn_sachs_none_0,bn_sachs,0,t,none,PKA,PKA,0.91,same,
+cdnod,gsq:0.05,bnlearn,bn_sachs_none_1,bn_sachs,1,t,none,PKC,PKC,0.87,same,
+cdnod,gsq:0.05,bnlearn,bn_sachs_region_0,bn_sachs,0,t,region,PKC,PKC,0.57,values,PKC
+cdnod,gsq:0.05,bnlearn,bn_sachs_region_1,bn_sachs,1,t,region,Plcg,Plcg,0.01,relation,Plcg
+cdnod,gsq:0.05,bnlearn,bn_sachs_relationship_0,bn_sachs,0,t,relationship,Plcg,PIP2+Plcg,0.01,relation,PIP2
+cdnod,gsq:0.05,bnlearn,bn_sachs_relationship_1,bn_sachs,1,t,relationship,Erk,Akt+Erk,0.43,relation,Akt
+cdnod,gsq:0.05,bnlearn,bn_sachs_same_0,bn_sachs,0,t,same,PKA,PKA,0.47,same,
+cdnod,gsq:0.05,bnlearn,bn_sachs_same_1,bn_sachs,1,t,same,PKC,PKC,0.47,same,
+cdnod,gsq:0.05,bnlearn,bn_sachs_variation_0,bn_sachs,0,t,variation,PKA,PKA,0.74,relation,PKA
+cdnod,gsq:0.05,bnlearn,bn_sachs_variation_1,bn_sachs,1,t,variation,Mek,Mek,0.52,relation,Mek
+cdnod,gsq:0.05,cadrift,cadrift_none_0,cadrift_none,0,t,none,y,,0.23,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_1,cadrift_none,1,t,none,y,,2.63,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_10,cadrift_none,10,t,none,y,,0.29,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_11,cadrift_none,11,t,none,y,,0.9,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_12,cadrift_none,12,t,none,y,,0.15,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_13,cadrift_none,13,t,none,y,,0.19,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_15,cadrift_none,15,t,none,y,,0.41,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_16,cadrift_none,16,t,none,y,,0.31,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_17,cadrift_none,17,t,none,y,,0.41,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_19,cadrift_none,19,t,none,y,,0.2,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_3,cadrift_none,3,t,none,y,,0.19,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_4,cadrift_none,4,t,none,y,,1.1,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_5,cadrift_none,5,t,none,y,,2.01,same,
+cdnod,gsq:0.05,cadrift,cadrift_none_6,cadrift_none,6,t,none,y,,0.09,same,
+cdnod,gsq:0.05,cadrift,cadrift_real_0,cadrift_real,0,t,real,y,x4,0.37,relation,x4+y
+cdnod,gsq:0.05,cadrift,cadrift_real_1,cadrift_real,1,t,real,y,x1,3.72,relation,x1
+cdnod,gsq:0.05,cadrift,cadrift_real_10,cadrift_real,10,t,real,y,x4,0.25,relation,x4
+cdnod,gsq:0.05,cadrift,cadrift_real_11,cadrift_real,11,t,real,y,x1,1.01,relation,x1
+cdnod,gsq:0.05,cadrift,cadrift_real_12,cadrift_real,12,t,real,y,x6,0.16,relation,x1+x6
+cdnod,gsq:0.05,cadrift,cadrift_real_13,cadrift_real,13,t,real,y,x2,0.15,relation,x2
+cdnod,gsq:0.05,cadrift,cadrift_real_15,cadrift_real,15,t,real,y,x1,0.6,relation,x1+x9
+cdnod,gsq:0.05,cadrift,cadrift_real_16,cadrift_real,16,t,real,y,x4,0.65,relation,x4
+cdnod,gsq:0.05,cadrift,cadrift_real_17,cadrift_real,17,t,real,y,x9,0.62,relation,x9
+cdnod,gsq:0.05,cadrift,cadrift_real_19,cadrift_real,19,t,real,y,x8,0.17,relation,x8
+cdnod,gsq:0.05,cadrift,cadrift_real_3,cadrift_real,3,t,real,y,x7,0.22,relation,x7
+cdnod,gsq:0.05,cadrift,cadrift_real_4,cadrift_real,4,t,real,y,x7,1.3,relation,x7
+cdnod,gsq:0.05,cadrift,cadrift_real_5,cadrift_real,5,t,real,y,x6,1.84,relation,x6
+cdnod,gsq:0.05,cadrift,cadrift_real_6,cadrift_real,6,t,real,y,x2,0.11,relation,x2
+cdnod,gsq:0.05,cadrift,cadrift_severe_0,cadrift_severe,0,t,severe,y,y,0.43,relation,y
+cdnod,gsq:0.05,cadrift,cadrift_severe_1,cadrift_severe,1,t,severe,y,y,2.29,same,
+cdnod,gsq:0.05,cadrift,cadrift_severe_10,cadrift_severe,10,t,severe,y,y,0.45,relation,y
+cdnod,gsq:0.05,cadrift,cadrift_severe_11,cadrift_severe,11,t,severe,y,y,0.8,relation,y
+cdnod,gsq:0.05,cadrift,cadrift_severe_12,cadrift_severe,12,t,severe,y,y,0.14,relation,x4+y
+cdnod,gsq:0.05,cadrift,cadrift_severe_13,cadrift_severe,13,t,severe,y,y,0.12,same,
+cdnod,gsq:0.05,cadrift,cadrift_severe_15,cadrift_severe,15,t,severe,y,y,0.43,same,
+cdnod,gsq:0.05,cadrift,cadrift_severe_16,cadrift_severe,16,t,severe,y,y,0.36,relation,y
+cdnod,gsq:0.05,cadrift,cadrift_severe_17,cadrift_severe,17,t,severe,y,y,0.41,relation,y
+cdnod,gsq:0.05,cadrift,cadrift_severe_19,cadrift_severe,19,t,severe,y,y,0.16,relation,x6
+cdnod,gsq:0.05,cadrift,cadrift_severe_3,cadrift_severe,3,t,severe,y,y,0.19,relation,y
+cdnod,gsq:0.05,cadrift,cadrift_severe_4,cadrift_severe,4,t,severe,y,y,0.84,relation,y
+cdnod,gsq:0.05,cadrift,cadrift_severe_5,cadrift_severe,5,t,severe,y,y,3.46,relation,y
+cdnod,gsq:0.05,cadrift,cadrift_severe_6,cadrift_severe,6,t,severe,y,y,0.07,same,
+cdnod,gsq:0.05,cadrift,cadrift_virtual_0,cadrift_virtual,0,t,virtual,y,x2,0.23,values,x2
+cdnod,gsq:0.05,cadrift,cadrift_virtual_1,cadrift_virtual,1,t,virtual,y,x8,3.6,values,x8
+cdnod,gsq:0.05,cadrift,cadrift_virtual_10,cadrift_virtual,10,t,virtual,y,x5,0.32,relation,x6+x8
+cdnod,gsq:0.05,cadrift,cadrift_virtual_11,cadrift_virtual,11,t,virtual,y,x0,1.25,relation,x0+x6
+cdnod,gsq:0.05,cadrift,cadrift_virtual_12,cadrift_virtual,12,t,virtual,y,x2,0.15,values,x2
+cdnod,gsq:0.05,cadrift,cadrift_virtual_13,cadrift_virtual,13,t,virtual,y,x8,0.2,values,x8
+cdnod,gsq:0.05,cadrift,cadrift_virtual_15,cadrift_virtual,15,t,virtual,y,x5,0.65,relation,x1+x5+x8
+cdnod,gsq:0.05,cadrift,cadrift_virtual_16,cadrift_virtual,16,t,virtual,y,x8,1.0,relation,x2+x6+x7
+cdnod,gsq:0.05,cadrift,cadrift_virtual_17,cadrift_virtual,17,t,virtual,y,x7,0.69,relation,x3+x6+x7+x9
+cdnod,gsq:0.05,cadrift,cadrift_virtual_19,cadrift_virtual,19,t,virtual,y,x9,0.25,values,x1+x9
+cdnod,gsq:0.05,cadrift,cadrift_virtual_3,cadrift_virtual,3,t,virtual,y,x4,0.13,values,x4
+cdnod,gsq:0.05,cadrift,cadrift_virtual_4,cadrift_virtual,4,t,virtual,y,x2,1.52,relation,x2
+cdnod,gsq:0.05,cadrift,cadrift_virtual_5,cadrift_virtual,5,t,virtual,y,x7,2.4,relation,x0+x3+x7+y
+cdnod,gsq:0.05,cadrift,cadrift_virtual_6,cadrift_virtual,6,t,virtual,y,x5,0.12,relation,x2+x5
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T1,same,NUM17,,1.14,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T1_small,same,NUM17,,1.04,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T2,region,NUM17,,1.66,relation,NUM14+NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,,2.02,relation,NUM14+NUM4
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T3_level,variation,NUM17,,1.39,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T3_slope,variation,NUM17,,1.07,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T3_flip,variation,NUM17,,1.17,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T3_weak,variation,NUM17,,1.1,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T4_blend,relationship,NUM17,,0.87,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T4_add,relationship,NUM17,,1.67,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T5,none,NUM17,,20.81,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T_mix,mix,NUM17,,1.9,relation,NUM14
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T4_swap,relationship,NUM17,,1.76,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T_saturate,region,NUM17,,1.59,relation,NUM14+NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,T_form,variation,NUM17,,0.73,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_0,drive_diagnosis,0,U_unit,unit,NUM17,,1.27,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T1,same,NUM17,,0.94,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T1_small,same,NUM17,,0.5,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T2,region,NUM17,,1.61,relation,NUM14+NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T2_nolap,region_unverifiable,NUM17,,1.29,values,NUM14
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T3_level,variation,NUM17,,1.06,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T3_slope,variation,NUM17,,1.71,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T3_flip,variation,NUM17,,1.17,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T3_weak,variation,NUM17,,2.07,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T4_blend,relationship,NUM17,,1.96,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T4_add,relationship,NUM17,,1.09,relation,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T5,none,NUM17,,7.0,relation,NUM14+NUM2
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T_mix,mix,NUM17,,2.98,relation,NUM14
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T4_swap,relationship,NUM17,,0.95,same,
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T_saturate,region,NUM17,,1.25,relation,NUM14+NUM17+NUM36
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,T_form,variation,NUM17,,0.36,values,NUM17
+cdnod,gsq:0.05,holdout,drive_diagnosis_1,drive_diagnosis,1,U_unit,unit,NUM17,,0.82,relation,NUM17
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T1,same,V25,,0.18,same,
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T1_small,same,V25,,0.11,same,
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T2,region,V25,,0.3,relation,V17+V25
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T2_nolap,region_unverifiable,V25,,0.4,relation,V17+V25
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T3_level,variation,V25,,0.37,relation,V25
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T3_slope,variation,V25,,0.23,relation,V25
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T3_flip,variation,V25,,0.21,same,
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T3_weak,variation,V25,,0.21,same,
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T4_blend,relationship,V25,,0.25,same,
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T4_add,relationship,V25,,0.22,relation,V25
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T5,none,V25,,0.16,same,
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T_mix,mix,V25,,0.2,relation,V17+V25
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T4_swap,relationship,V25,,0.17,values,V40
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T_saturate,region,V25,,0.21,values,V17
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,T_form,variation,V25,,0.18,relation,V25
+cdnod,gsq:0.05,holdout,jannis_0,jannis,0,U_unit,unit,V25,,0.23,relation,V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T1,same,V25,,0.25,values,V40
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T1_small,same,V25,,0.14,same,
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T2,region,V25,,0.37,relation,V17+V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T2_nolap,region_unverifiable,V25,,0.42,relation,V17+V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T3_level,variation,V25,,0.24,relation,V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T3_slope,variation,V25,,0.24,relation,V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T3_flip,variation,V25,,0.27,same,
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T3_weak,variation,V25,,0.36,same,
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T4_blend,relationship,V25,,0.32,same,
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T4_add,relationship,V25,,0.32,relation,V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T5,none,V25,,0.24,same,
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T_mix,mix,V25,,0.32,relation,V17+V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T4_swap,relationship,V25,,0.33,relation,V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T_saturate,region,V25,,0.24,values,V17
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,T_form,variation,V25,,0.2,relation,V25
+cdnod,gsq:0.05,holdout,jannis_1,jannis,1,U_unit,unit,V25,,0.2,relation,V25
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T1,same,pNR1_N,,0.66,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T1_small,same,pNR1_N,,0.21,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T2,region,pNR1_N,,0.4,relation,NR1_N
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,,0.55,relation,NR1_N
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T3_level,variation,pNR1_N,,0.57,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T3_slope,variation,pNR1_N,,0.48,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T3_flip,variation,pNR1_N,,0.58,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T3_weak,variation,pNR1_N,,0.35,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T4_blend,relationship,pNR1_N,,1.05,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T4_add,relationship,pNR1_N,,0.67,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T5,none,pNR1_N,,0.1,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T_mix,mix,pNR1_N,,1.09,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T4_swap,relationship,pNR1_N,,0.54,same,
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T_saturate,region,pNR1_N,,0.29,values,NR1_N
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,T_form,variation,pNR1_N,,0.65,values,pNR1_N
+cdnod,gsq:0.05,holdout,mice_protein_0,mice_protein,0,U_unit,unit,pNR1_N,,0.81,relation,pNR1_N
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T1,same,pNR1_N,,0.7,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T1_small,same,pNR1_N,,0.2,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T2,region,pNR1_N,,0.48,values,NR1_N
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T2_nolap,region_unverifiable,pNR1_N,,0.44,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T3_level,variation,pNR1_N,,1.11,relation,pNR1_N
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T3_slope,variation,pNR1_N,,0.73,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T3_flip,variation,pNR1_N,,0.55,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T3_weak,variation,pNR1_N,,0.63,relation,pELK_N
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T4_blend,relationship,pNR1_N,,0.76,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T4_add,relationship,pNR1_N,,0.33,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T5,none,pNR1_N,,0.1,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T_mix,mix,pNR1_N,,0.96,relation,pNR1_N
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T4_swap,relationship,pNR1_N,,1.18,same,
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T_saturate,region,pNR1_N,,0.54,relation,NR1_N
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,T_form,variation,pNR1_N,,0.59,values,pNR1_N
+cdnod,gsq:0.05,holdout,mice_protein_1,mice_protein,1,U_unit,unit,pNR1_N,,0.9,relation,pNR1_N
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T1,same,ParticleID_15,,19.33,same,
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T1_small,same,ParticleID_15,,8.7,same,
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T2,region,ParticleID_15,,25.06,relation,ParticleID_16+ParticleID_15+ParticleID_1
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,,18.23,relation,ParticleID_16+ParticleID_15+ParticleID_1
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T3_level,variation,ParticleID_15,,24.32,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T3_slope,variation,ParticleID_15,,23.68,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T3_flip,variation,ParticleID_15,,20.48,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T3_weak,variation,ParticleID_15,,19.22,same,
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T4_blend,relationship,ParticleID_15,,23.13,same,
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T4_add,relationship,ParticleID_15,,25.72,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T5,none,ParticleID_15,,1.37,same,
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T_mix,mix,ParticleID_15,,24.3,values,ParticleID_16
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T4_swap,relationship,ParticleID_15,,25.15,same,
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T_saturate,region,ParticleID_15,,8.98,relation,ParticleID_16+ParticleID_1
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,T_form,variation,ParticleID_15,,12.65,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_0,miniboone,0,U_unit,unit,ParticleID_15,,23.89,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T1,same,ParticleID_15,,15.65,same,
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T1_small,same,ParticleID_15,,10.6,same,
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T2,region,ParticleID_15,,34.21,relation,ParticleID_16+ParticleID_15+ParticleID_1
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T2_nolap,region_unverifiable,ParticleID_15,,34.48,relation,ParticleID_15+ParticleID_1
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T3_level,variation,ParticleID_15,,24.22,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T3_slope,variation,ParticleID_15,,25.03,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T3_flip,variation,ParticleID_15,,22.46,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T3_weak,variation,ParticleID_15,,18.21,same,
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T4_blend,relationship,ParticleID_15,,26.59,same,
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T4_add,relationship,ParticleID_15,,36.86,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T5,none,ParticleID_15,,1.46,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T_mix,mix,ParticleID_15,,23.39,values,ParticleID_16
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T4_swap,relationship,ParticleID_15,,22.71,same,
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T_saturate,region,ParticleID_15,,12.56,relation,ParticleID_16+ParticleID_1
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,T_form,variation,ParticleID_15,,7.97,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,miniboone_1,miniboone,1,U_unit,unit,ParticleID_15,,19.68,relation,ParticleID_15
+cdnod,gsq:0.05,holdout,students_0,students,0,T1,same,Curricular units 2nd sem (grade),,0.19,same,
+cdnod,gsq:0.05,holdout,students_0,students,0,T1_small,same,Curricular units 2nd sem (grade),,0.1,same,
+cdnod,gsq:0.05,holdout,students_0,students,0,T2,region,Curricular units 2nd sem (grade),,0.3,relation,Curricular units 1st sem (grade)
+cdnod,gsq:0.05,holdout,students_0,students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),,0.25,values,Curricular units 1st sem (grade)
+cdnod,gsq:0.05,holdout,students_0,students,0,T3_level,variation,Curricular units 2nd sem (grade),,0.17,relation,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_0,students,0,T3_slope,variation,Curricular units 2nd sem (grade),,0.22,relation,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_0,students,0,T3_flip,variation,Curricular units 2nd sem (grade),,0.19,same,
+cdnod,gsq:0.05,holdout,students_0,students,0,T3_weak,variation,Curricular units 2nd sem (grade),,0.16,same,
+cdnod,gsq:0.05,holdout,students_0,students,0,T4_blend,relationship,Curricular units 2nd sem (grade),,0.18,same,
+cdnod,gsq:0.05,holdout,students_0,students,0,T4_add,relationship,Curricular units 2nd sem (grade),,0.16,relation,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_0,students,0,T5,none,Curricular units 2nd sem (grade),,0.07,values,Father's occupation
+cdnod,gsq:0.05,holdout,students_0,students,0,T_mix,mix,Curricular units 2nd sem (grade),,0.19,values,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_0,students,0,T4_swap,relationship,Curricular units 2nd sem (grade),,0.22,same,
+cdnod,gsq:0.05,holdout,students_0,students,0,T_saturate,region,Curricular units 2nd sem (grade),,0.35,relation,Curricular units 1st sem (grade)
+cdnod,gsq:0.05,holdout,students_0,students,0,T_form,variation,Curricular units 2nd sem (grade),,0.14,values,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_0,students,0,U_unit,unit,Curricular units 2nd sem (grade),,0.21,relation,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,T1,same,Curricular units 2nd sem (grade),,0.18,same,
+cdnod,gsq:0.05,holdout,students_1,students,1,T1_small,same,Curricular units 2nd sem (grade),,0.1,same,
+cdnod,gsq:0.05,holdout,students_1,students,1,T2,region,Curricular units 2nd sem (grade),,0.22,values,Curricular units 1st sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),,0.2,relation,Curricular units 1st sem (grade)+Inflation rate
+cdnod,gsq:0.05,holdout,students_1,students,1,T3_level,variation,Curricular units 2nd sem (grade),,0.12,relation,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,T3_slope,variation,Curricular units 2nd sem (grade),,0.15,relation,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,T3_flip,variation,Curricular units 2nd sem (grade),,0.13,values,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,T3_weak,variation,Curricular units 2nd sem (grade),,0.24,same,
+cdnod,gsq:0.05,holdout,students_1,students,1,T4_blend,relationship,Curricular units 2nd sem (grade),,0.35,same,
+cdnod,gsq:0.05,holdout,students_1,students,1,T4_add,relationship,Curricular units 2nd sem (grade),,0.26,relation,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,T5,none,Curricular units 2nd sem (grade),,0.1,same,
+cdnod,gsq:0.05,holdout,students_1,students,1,T_mix,mix,Curricular units 2nd sem (grade),,0.32,values,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,T4_swap,relationship,Curricular units 2nd sem (grade),,0.22,same,
+cdnod,gsq:0.05,holdout,students_1,students,1,T_saturate,region,Curricular units 2nd sem (grade),,0.23,relation,Curricular units 1st sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,T_form,variation,Curricular units 2nd sem (grade),,0.14,relation,Curricular units 2nd sem (grade)
+cdnod,gsq:0.05,holdout,students_1,students,1,U_unit,unit,Curricular units 2nd sem (grade),,0.19,relation,Curricular units 2nd sem (grade)

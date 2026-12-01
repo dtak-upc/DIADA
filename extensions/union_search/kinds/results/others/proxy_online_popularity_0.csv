@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,online_popularity,0,T1,same,0.01,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,values,0.0005664129874406824
+proxy,online_popularity,0,T1_small,same,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,values,0.00011525321657120576
+proxy,online_popularity,0,T2,region,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,values,-0.0021675844885807503
+proxy,online_popularity,0,T2_nolap,region_unverifiable,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,values,-0.002658977217549522
+proxy,online_popularity,0,T3_level,variation,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.019670810476729694
+proxy,online_popularity,0,T3_slope,variation,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.06721690811985175
+proxy,online_popularity,0,T3_flip,variation,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.7279223982224181
+proxy,online_popularity,0,T3_weak,variation,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.08724143967782301
+proxy,online_popularity,0,T4_blend,relationship,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.22675262416924039
+proxy,online_popularity,0,T4_add,relationship,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.7447328331381927
+proxy,online_popularity,0,T5,none,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.19809643388750287
+proxy,online_popularity,0,T_mix,mix,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,values,-0.00025823971902401893
+proxy,online_popularity,0,T4_swap,relationship,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.42318890849882207
+proxy,online_popularity,0,T_saturate,region,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,values,-0.004318635157979774
+proxy,online_popularity,0,T_form,variation,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-0.019714573351857112
+proxy,online_popularity,0,U_unit,unit,0.02,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relation,-472.67330271278314

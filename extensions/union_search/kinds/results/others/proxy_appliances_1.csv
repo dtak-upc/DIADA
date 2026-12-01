@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,appliances,1,T1,same,0.02,,T7,T9,rv2,values,0.0007630789174801015
+proxy,appliances,1,T1_small,same,0.02,,T7,T9,rv2,values,0.0002075744697876969
+proxy,appliances,1,T2,region,0.02,,T7,T9,rv2,relation,-0.010725192602739594
+proxy,appliances,1,T2_nolap,region_unverifiable,0.01,,T7,T9,rv2,relation,-0.01795056774838037
+proxy,appliances,1,T3_level,variation,0.02,,T7,T9,rv2,relation,-0.08703366448260592
+proxy,appliances,1,T3_slope,variation,0.02,,T7,T9,rv2,relation,-0.09919551865982885
+proxy,appliances,1,T3_flip,variation,0.02,,T7,T9,rv2,relation,-1.2103251357974854
+proxy,appliances,1,T3_weak,variation,0.02,,T7,T9,rv2,relation,-0.08215916051292405
+proxy,appliances,1,T4_blend,relationship,0.02,,T7,T9,rv2,relation,-0.2375096576681042
+proxy,appliances,1,T4_add,relationship,0.02,,T7,T9,rv2,relation,-0.21681669832890157
+proxy,appliances,1,T5,none,0.02,,T7,T9,rv2,relation,-0.16019189819902044
+proxy,appliances,1,T_mix,mix,0.02,,T7,T9,rv2,values,-0.00554220044545554
+proxy,appliances,1,T4_swap,relationship,0.02,,T7,T9,rv2,relation,-0.605561451510135
+proxy,appliances,1,T_saturate,region,0.02,,T7,T9,rv2,relation,-0.26244242983222915
+proxy,appliances,1,T_form,variation,0.02,,T7,T9,rv2,relation,-0.02564394411846301
+proxy,appliances,1,U_unit,unit,0.02,,T7,T9,rv2,relation,-7358.239262453771

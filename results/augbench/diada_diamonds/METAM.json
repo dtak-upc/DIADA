@@ -1,0 +1,19 @@
+{
+ "offline_s": 3.1465829539997685,
+ "online_s": 218.33703821900008,
+ "materialize_s": 0.0,
+ "plan": [
+  "carat"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.8226176230557075,
+  "join_paths": 1
+ },
+ "n_added": 1,
+ "added_columns": [
+  "carat"
+ ]
+}

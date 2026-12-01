@@ -1,0 +1,25 @@
+{
+ "offline_s": 4.799414073999742,
+ "online_s": 301.35377616899996,
+ "materialize_s": 0.0,
+ "plan": [
+  "PAY_3",
+  "PAY_0",
+  "PAY_4",
+  "PAY_6"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.238703788224555,
+  "join_paths": 1
+ },
+ "n_added": 4,
+ "added_columns": [
+  "PAY_3",
+  "PAY_0",
+  "PAY_4",
+  "PAY_6"
+ ]
+}

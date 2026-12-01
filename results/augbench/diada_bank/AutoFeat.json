@@ -1,0 +1,51 @@
+{
+ "offline_s": 4.134713207000459,
+ "params": {
+  "join_paths_df_path": "/q/diada_bank/jp_autofeat.csv",
+  "base_node_id": "diada_bank.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "Class",
+  "features": [],
+  "data_lake_path": "/lakes/diada_bank",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 10.568823552999675,
+ "materialize_s": 1.6782515710001462,
+ "wall_s": 12.484706963998178,
+ "plan": [
+  "V3",
+  "V10",
+  "V9",
+  "V11",
+  "V15",
+  "V2",
+  "V8",
+  "V12",
+  "V14",
+  "V16",
+  "V6",
+  "V13",
+  "V7",
+  "V4"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "V3",
+  "V10",
+  "V9",
+  "V11",
+  "V15",
+  "V2",
+  "V8",
+  "V12",
+  "V14",
+  "V16",
+  "V6",
+  "V13",
+  "V7",
+  "V4"
+ ]
+}

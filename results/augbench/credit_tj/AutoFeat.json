@@ -1,0 +1,35 @@
+{
+ "offline_s": 0.6839673220019904,
+ "params": {
+  "join_paths_df_path": "/q/credit_tj/jp_autofeat.csv",
+  "base_node_id": "credit.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "class",
+  "features": [
+   "employment",
+   "residence_since",
+   "num_dependents"
+  ],
+  "data_lake_path": "/lakes/credit_tj",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 16.42484966200209,
+ "materialize_s": 0.04383760899872868,
+ "wall_s": 16.97248153500186,
+ "plan": [
+  "savings_status",
+  "duration",
+  "credit_amount",
+  "checking_status"
+ ],
+ "n_added": 4,
+ "added_columns": [
+  "savings_status",
+  "duration",
+  "credit_amount",
+  "checking_status"
+ ]
+}

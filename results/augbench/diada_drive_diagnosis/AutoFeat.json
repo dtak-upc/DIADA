@@ -1,0 +1,51 @@
+{
+ "offline_s": 28.836123267999938,
+ "params": {
+  "join_paths_df_path": "/q/diada_drive_diagnosis/jp_autofeat.csv",
+  "base_node_id": "diada_drive_diagnosis.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "RES",
+  "features": [],
+  "data_lake_path": "/lakes/diada_drive_diagnosis",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "multiclass"
+ },
+ "online_s": 18.621647766000024,
+ "materialize_s": 2.658298661999652,
+ "wall_s": 21.31481466600053,
+ "plan": [
+  "NUM34",
+  "NUM8",
+  "NUM2",
+  "NUM9",
+  "NUM12",
+  "NUM11",
+  "NUM1",
+  "NUM35",
+  "NUM36",
+  "NUM7",
+  "NUM33",
+  "NUM28",
+  "NUM5",
+  "NUM10"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "NUM34",
+  "NUM8",
+  "NUM2",
+  "NUM9",
+  "NUM12",
+  "NUM11",
+  "NUM1",
+  "NUM35",
+  "NUM36",
+  "NUM7",
+  "NUM33",
+  "NUM28",
+  "NUM5",
+  "NUM10"
+ ]
+}

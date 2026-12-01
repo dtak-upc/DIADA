@@ -1,0 +1,32 @@
+{
+ "offline_s": 2.9115930569996635,
+ "discovery_s": 0.26373653099972216,
+ "materialize_s": 4.208141471999625,
+ "label_s": 0.9012345310002274,
+ "compose_s": 1.9979537750004965,
+ "online_s": 7.371066309000071,
+ "edges": 102,
+ "input_columns": 48,
+ "target_neighbours": [
+  "table_1_3.Key_1_3",
+  "table_1_3.ParticleID_1",
+  "table_1_3.ParticleID_17",
+  "table_1_3.ParticleID_32",
+  "table_2_10.Key_1_3",
+  "table_2_11.Key_1_3",
+  "table_2_4.Key_2_4",
+  "table_2_5.Key_1_1"
+ ],
+ "freyja_joins": 12,
+ "n_added": 8,
+ "added_columns": [
+  "table_1_3.Key_1_3",
+  "table_1_3.ParticleID_1",
+  "table_1_3.ParticleID_17",
+  "table_1_3.ParticleID_32",
+  "table_2_10.Key_1_3",
+  "table_2_11.Key_1_3",
+  "table_2_4.Key_2_4",
+  "table_2_5.Key_1_1"
+ ]
+}

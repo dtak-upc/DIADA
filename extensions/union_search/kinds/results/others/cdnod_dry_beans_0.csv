@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+cdnod,dry_beans,0,T1,same,1.54,,ShapeFactor2,Compactness,Solidity,same
+cdnod,dry_beans,0,T1_small,same,0.9,,ShapeFactor2,Compactness,Solidity,same
+cdnod,dry_beans,0,T2,region,2.53,ShapeFactor2+MajorAxisLength,ShapeFactor2,Compactness,Solidity,relation
+cdnod,dry_beans,0,T2_nolap,region_unverifiable,2.22,ShapeFactor2+MajorAxisLength,ShapeFactor2,Compactness,Solidity,relation
+cdnod,dry_beans,0,T3_level,variation,4.02,Compactness,ShapeFactor2,Compactness,Solidity,relation
+cdnod,dry_beans,0,T3_slope,variation,3.42,Compactness,ShapeFactor2,Compactness,Solidity,relation
+cdnod,dry_beans,0,T3_flip,variation,2.5,,ShapeFactor2,Compactness,Solidity,same
+cdnod,dry_beans,0,T3_weak,variation,1.81,,ShapeFactor2,Compactness,Solidity,same
+cdnod,dry_beans,0,T4_blend,relationship,2.94,,ShapeFactor2,Compactness,Solidity,same
+cdnod,dry_beans,0,T4_add,relationship,3.78,Compactness,ShapeFactor2,Compactness,Solidity,relation
+cdnod,dry_beans,0,T5,none,16.8,,ShapeFactor2,Compactness,Solidity,same
+cdnod,dry_beans,0,T_mix,mix,2.66,ShapeFactor2+MajorAxisLength+Class,ShapeFactor2,Compactness,Solidity,relation
+cdnod,dry_beans,0,T4_swap,relationship,2.65,,ShapeFactor2,Compactness,Solidity,same
+cdnod,dry_beans,0,T_saturate,region,4.97,ShapeFactor2+MajorAxisLength,ShapeFactor2,Compactness,Solidity,relation
+cdnod,dry_beans,0,T_form,variation,3.38,Compactness,ShapeFactor2,Compactness,Solidity,relation
+cdnod,dry_beans,0,U_unit,unit,1.89,Compactness,ShapeFactor2,Compactness,Solidity,relation

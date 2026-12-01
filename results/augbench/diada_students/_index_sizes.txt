@@ -1,0 +1,8 @@
+ab_diada_students_matryoshka_fs_index|157745152
+ab_diada_students_matryoshka_overlap_index|8192
+ab_diada_students_qcr_index|6127616
+ab_diada_students_cocoa_main_tokenized|22315008
+ab_diada_students_cocoa_ordered_index|1613824
+ab_diada_students_cocoa_distinct_tokens|8192
+ab_diada_students_cocoa_max_column|8192
+lsh|207019

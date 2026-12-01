@@ -1,0 +1,12 @@
+{'Q': 5435, '2015': 2825, 'north': 5228, 'big': 1704}
+same {'candidate': 'same', 'rows': 2000, 'seconds': 0.7, 'table': '-', 'links': 48, 'same information': 47, 'new relationship': 1}
+2015 {'candidate': '2015', 'rows': 1884, 'seconds': 0.7, 'table': '-', 'links': 51, 'same information': 44, 'new relationship': 4, 'lost relationship': 2, 'new region, rule not checked': 1}
+north {'candidate': 'north', 'rows': 2000, 'seconds': 0.8, 'table': '-', 'links': 54, 'same information': 32, 'new distribution': 8, 'new relationship': 6, 'new variation': 4, 'lost relationship': 2, 'new region, rule not checked': 1, 'new region': 1}
+big {'candidate': 'big', 'rows': 1136, 'seconds': 0.7, 'table': '-', 'links': 61, 'new variation': 16, 'new distribution': 15, 'new relationship': 12, 'new region': 10, 'lost relationship': 5, 'new region, rule not checked': 3}
+shuffled {'candidate': 'shuffled', 'rows': 2000, 'seconds': 0.7, 'table': '-', 'links': 45, 'lost relationship': 43, 'same information': 2}
+copy {'candidate': 'copy', 'rows': 2000, 'seconds': 0.8, 'table': 'same dataset', 'links': 46, 'same information': 46}
+downstream seed 0
+downstream seed 1
+downstream seed 2
+downstream seed 3
+downstream seed 4

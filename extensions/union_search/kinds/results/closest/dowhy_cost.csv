@@ -1,0 +1,5 @@
+method,grows,columns,rows_each,seconds,answer
+dowhy,rows,10,500,161.8,c9
+dowhy,rows,10,1000,240.0,timeout
+dowhy,columns,5,2000,132.9,c4
+dowhy,columns,10,2000,240.0,timeout

@@ -1,0 +1,13 @@
+independent done
+pair_isolated done
+chain done
+common_cause done
+hub_join done
+direct_triangle done
+sum_collider done
+xor done
+interaction done
+diamonds done
+bank done
+house_sales done
+bank_mn done

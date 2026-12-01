@@ -1,0 +1,51 @@
+{
+ "offline_s": 43.71369930199944,
+ "params": {
+  "join_paths_df_path": "/q/diada_jannis/jp_autofeat.csv",
+  "base_node_id": "diada_jannis.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "class",
+  "features": [],
+  "data_lake_path": "/lakes/diada_jannis",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 18.09714924400032,
+ "materialize_s": 2.651287239001249,
+ "wall_s": 20.787000619000537,
+ "plan": [
+  "V11",
+  "V20",
+  "V19",
+  "V8",
+  "V15",
+  "V23",
+  "V24",
+  "V13",
+  "V14",
+  "V6",
+  "V22",
+  "V1",
+  "V12",
+  "V2"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "V11",
+  "V20",
+  "V19",
+  "V8",
+  "V15",
+  "V23",
+  "V24",
+  "V13",
+  "V14",
+  "V6",
+  "V22",
+  "V1",
+  "V12",
+  "V2"
+ ]
+}

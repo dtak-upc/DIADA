@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,dry_beans,0,T1,same,2.22,,ShapeFactor2,Compactness,Solidity,same
+ours,dry_beans,0,T1_small,same,2.29,,ShapeFactor2,Compactness,Solidity,same
+ours,dry_beans,0,T2,region,2.72,Compactness+ConvexArea+ShapeFactor2,ShapeFactor2,Compactness,Solidity,variation
+ours,dry_beans,0,T2_nolap,region_unverifiable,3.15,AspectRation+Class+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+Solidity+roundness,ShapeFactor2,Compactness,Solidity,region_unverifiable
+ours,dry_beans,0,T3_level,variation,2.71,AspectRation+Class+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+roundness,ShapeFactor2,Compactness,Solidity,variation
+ours,dry_beans,0,T3_slope,variation,2.59,AspectRation+Class+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+roundness,ShapeFactor2,Compactness,Solidity,variation
+ours,dry_beans,0,T3_flip,variation,2.62,AspectRation+Class+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+roundness,ShapeFactor2,Compactness,Solidity,variation
+ours,dry_beans,0,T3_weak,variation,2.72,AspectRation+Class+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+roundness,ShapeFactor2,Compactness,Solidity,variation
+ours,dry_beans,0,T4_blend,relationship,2.67,AspectRation+Class+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+Solidity+roundness,ShapeFactor2,Compactness,Solidity,relationship
+ours,dry_beans,0,T4_add,relationship,2.77,AspectRation+Class+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+Solidity+roundness,ShapeFactor2,Compactness,Solidity,relationship
+ours,dry_beans,0,T5,none,0.44,,ShapeFactor2,Compactness,Solidity,none
+ours,dry_beans,0,T_mix,mix,4.37,ShapeFactor2,ShapeFactor2,Compactness,Solidity,region
+ours,dry_beans,0,T4_swap,relationship,2.88,AspectRation+Class+Compactness+ConvexArea+MajorAxisLength+MinorAxisLength+Perimeter+ShapeFactor2+Solidity+roundness,ShapeFactor2,Compactness,Solidity,relationship
+ours,dry_beans,0,T_saturate,region,2.83,ShapeFactor2,ShapeFactor2,Compactness,Solidity,region
+ours,dry_beans,0,T_form,variation,2.59,Class+Compactness+ConvexArea+MajorAxisLength+Perimeter+ShapeFactor2,ShapeFactor2,Compactness,Solidity,variation
+ours,dry_beans,0,U_unit,unit,2.2,Compactness,ShapeFactor2,Compactness,Solidity,region_unverifiable

@@ -1,0 +1,2 @@
+ncvoter_1001r_19c: done in 18s
+plista_1k: done in 246s

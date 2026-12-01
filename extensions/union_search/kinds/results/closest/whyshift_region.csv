@@ -1,0 +1,25 @@
+table,candidate,truth,target,target_column,region,share,gap_in_sd,overall_in_sd
+students,T1,same,y,Curricular units 2nd sem (grade),Curricular units 1st sem (grade) > 11.39 and Admission grade > 106.55 and Admission grade > 148.95,0.02,0.4,0.23
+students,T1,same,other,Curricular units 2nd sem (credited),Application mode > 40.50 and Curricular units 2nd sem (grade) > 10.08 and Previous qualification <= 11.00,0.08,1.05,0.24
+students,T2,region,y,Curricular units 2nd sem (grade),Curricular units 1st sem (grade) <= 5.00 and Course <= 9077.50 and Father's occupation > 5.50,0.03,2.45,0.32
+students,T2,region,other,Curricular units 2nd sem (credited),Application mode <= 33.00 and Course <= 4092.50 and Inflation rate <= 1.00,0.02,1.84,0.4
+students,T3_level,variation,y,Curricular units 2nd sem (grade),Admission grade <= 106.90 and Curricular units 1st sem (grade) > 11.14 and Father's occupation > 6.50,0.03,1.11,0.75
+students,T3_level,variation,other,Curricular units 2nd sem (credited),Application mode > 40.50 and Course > 9813.00,0.03,1.18,0.24
+students,T3_flip,variation,y,Curricular units 2nd sem (grade),Curricular units 1st sem (grade) <= 4.90 and Application mode <= 40.50 and Course <= 9036.50,0.09,2.33,1.28
+students,T3_flip,variation,other,Curricular units 2nd sem (credited),Application mode <= 40.50 and Course <= 9036.50 and Admission grade > 144.40,0.03,1.24,0.37
+students,T4_blend,relationship,y,Curricular units 2nd sem (grade),Father's occupation > 4.50 and Curricular units 1st sem (grade) <= 5.00 and Father's occupation > 7.50,0.11,1.86,0.64
+students,T4_blend,relationship,other,Curricular units 2nd sem (credited),Application mode > 40.50 and Curricular units 1st sem (grade) > 10.10 and Admission grade <= 114.10,0.03,1.08,0.28
+students,T5,none,y,Curricular units 2nd sem (grade),Curricular units 1st sem (grade) <= 4.90 and Application mode <= 40.50 and Course <= 8508.50,0.06,1.65,0.81
+students,T5,none,other,Curricular units 2nd sem (credited),Application mode <= 40.50 and GDP > 1.90 and Curricular units 2nd sem (grade) > 12.52,0.03,1.71,0.56
+jannis,T1,same,y,V25,V17 <= -8.89,0.02,0.89,0.06
+jannis,T1,same,other,V40,V24 <= 1.75 and V38 > 0.41 and V30 <= -1.05,0.03,0.51,0.34
+jannis,T2,region,y,V25,V17 <= -5.55,0.02,4.31,0.07
+jannis,T2,region,other,V40,V4 > 0.84 and V19 <= 62.12,0.03,0.46,0.57
+jannis,T3_level,variation,y,V25,V17 <= -8.69,0.02,1.18,0.16
+jannis,T3_level,variation,other,V40,V38 <= 0.07,0.02,0.64,0.43
+jannis,T3_flip,variation,y,V25,V17 <= -8.58,0.02,5.47,0.63
+jannis,T3_flip,variation,other,V40,V11 > 228.52 and V11 <= 240.00,0.03,0.69,0.51
+jannis,T4_blend,relationship,y,V25,V17 <= -8.83,0.02,4.0,0.36
+jannis,T4_blend,relationship,other,V40,V30 > -1.63 and V24 <= 0.43,0.02,0.52,0.4
+jannis,T5,none,y,V25,V17 <= -8.67,0.02,5.0,0.41
+jannis,T5,none,other,V40,V24 <= 0.35,0.02,0.74,0.49

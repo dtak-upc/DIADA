@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,miniboone,0,T1,same,15.17,,ParticleID_16,ParticleID_15,ParticleID_10,same
+fsd,miniboone,0,T1_small,same,15.1,,ParticleID_16,ParticleID_15,ParticleID_10,same
+fsd,miniboone,0,T2,region,15.64,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T2_nolap,region_unverifiable,15.58,ParticleID_16+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T3_level,variation,15.26,ParticleID_16+ParticleID_15+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T3_slope,variation,15.25,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T3_flip,variation,15.29,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T3_weak,variation,15.29,ParticleID_16+ParticleID_15+ParticleID_3+ParticleID_1+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T4_blend,relationship,15.34,ParticleID_16+ParticleID_15+ParticleID_10+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T4_add,relationship,15.14,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T5,none,15.29,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T_mix,mix,15.37,ParticleID_16+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T4_swap,relationship,15.52,ParticleID_16+ParticleID_15+ParticleID_10+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T_saturate,region,15.15,ParticleID_16+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,T_form,variation,15.21,ParticleID_16+ParticleID_15+ParticleID_1,ParticleID_16,ParticleID_15,ParticleID_10,differs
+fsd,miniboone,0,U_unit,unit,15.4,ParticleID_15+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,differs

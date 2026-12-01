@@ -1,0 +1,25 @@
+base,candidate,truth,y,test,rows,answer,columns,seconds
+students,T1,same,Curricular units 2nd sem (grade),gsq,500,same,,0.04
+students,T1,same,Curricular units 2nd sem (grade),fisherz,500,same,,0.03
+students,T1,same,Curricular units 2nd sem (grade),kci,500,same,,18.1
+students,T2,region,Curricular units 2nd sem (grade),gsq,500,values,Curricular units 1st sem (grade),0.07
+students,T2,region,Curricular units 2nd sem (grade),fisherz,500,relation,Curricular units 1st sem (grade)+Admission grade+Application mode,0.04
+students,T2,region,Curricular units 2nd sem (grade),kci,500,values,Curricular units 1st sem (grade),46.09
+students,T3_level,variation,Curricular units 2nd sem (grade),gsq,500,relation,Curricular units 2nd sem (grade),0.06
+students,T3_level,variation,Curricular units 2nd sem (grade),fisherz,500,relation,Curricular units 2nd sem (grade),0.04
+students,T3_level,variation,Curricular units 2nd sem (grade),kci,500,relation,Curricular units 2nd sem (grade),21.12
+students,T3_flip,variation,Curricular units 2nd sem (grade),gsq,500,values,Father's occupation,0.03
+students,T3_flip,variation,Curricular units 2nd sem (grade),fisherz,500,same,,0.03
+students,T3_flip,variation,Curricular units 2nd sem (grade),kci,500,same,,17.95
+students,T3_weak,variation,Curricular units 2nd sem (grade),gsq,500,same,,0.04
+students,T3_weak,variation,Curricular units 2nd sem (grade),fisherz,500,same,,0.04
+students,T3_weak,variation,Curricular units 2nd sem (grade),kci,500,same,,13.96
+students,T4_blend,relationship,Curricular units 2nd sem (grade),gsq,500,same,,0.05
+students,T4_blend,relationship,Curricular units 2nd sem (grade),fisherz,500,same,,0.02
+students,T4_blend,relationship,Curricular units 2nd sem (grade),kci,500,same,,16.4
+students,T4_swap,relationship,Curricular units 2nd sem (grade),gsq,500,same,,0.03
+students,T4_swap,relationship,Curricular units 2nd sem (grade),fisherz,500,same,,0.03
+students,T4_swap,relationship,Curricular units 2nd sem (grade),kci,500,same,,20.33
+students,T5,none,Curricular units 2nd sem (grade),gsq,500,same,,0.02
+students,T5,none,Curricular units 2nd sem (grade),fisherz,500,same,,0.02
+students,T5,none,Curricular units 2nd sem (grade),kci,500,same,,5.19

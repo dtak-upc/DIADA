@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,covertype,0,T1,same,0.01,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,values,-7.001576567063535e-05
+proxy,covertype,0,T1_small,same,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,values,2.1835315893799685e-05
+proxy,covertype,0,T2,region,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,values,-0.000820346080607585
+proxy,covertype,0,T2_nolap,region_unverifiable,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,values,-0.0006790856212302762
+proxy,covertype,0,T3_level,variation,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-0.0689137761273999
+proxy,covertype,0,T3_slope,variation,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-0.0844718632816055
+proxy,covertype,0,T3_flip,variation,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-1.2728531522211222
+proxy,covertype,0,T3_weak,variation,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-0.10451599960909745
+proxy,covertype,0,T4_blend,relationship,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-0.20920362974934192
+proxy,covertype,0,T4_add,relationship,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-0.3044182931017131
+proxy,covertype,0,T5,none,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-0.5511618642144345
+proxy,covertype,0,T_mix,mix,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,values,-0.001410956822662494
+proxy,covertype,0,T4_swap,relationship,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-0.5618469572909468
+proxy,covertype,0,T_saturate,region,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-0.0703177856399105
+proxy,covertype,0,T_form,variation,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,values,-0.007970411774059882
+proxy,covertype,0,U_unit,unit,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,-5848.958388438722

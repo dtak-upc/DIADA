@@ -1,0 +1,6 @@
+frozen 2026-11-02T15:34:52Z
+144ce190c67e074754b4039193960732c64bbe30c92f6169dc82704c09966010 *method.py
+92a2d2d7429b3b59f77a13edd729068baf61dfcdde48692e5fd5ccd633b64ce6 *generate.py
+36:CFG = dict(EPS=0.02, RHO=0.25, MIN_SHARE=0.05, MIN_ROWS=100, MIN_OVERLAP=0.05, NO_INFO=0.1, REPS=30)
+crash fix after the first test run, no rule changed: codes() maps the missing-bucket code -1 to its own bucket
+952ef5e715e0e39199ee00cfc42951a634e362e1f9598b0e6e365e7ef33dd3ec *method.py

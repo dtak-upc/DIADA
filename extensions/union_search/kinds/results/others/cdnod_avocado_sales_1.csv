@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+cdnod,avocado_sales,1,T1,same,0.82,,Total Volume,4225,day,same
+cdnod,avocado_sales,1,T1_small,same,0.67,,Total Volume,4225,day,same
+cdnod,avocado_sales,1,T2,region,3.99,Total Volume+4225+AveragePrice,Total Volume,4225,day,relation
+cdnod,avocado_sales,1,T2_nolap,region_unverifiable,4.67,Total Volume+4225+Small Bags+4770+Total Bags,Total Volume,4225,day,relation
+cdnod,avocado_sales,1,T3_level,variation,1.12,4225,Total Volume,4225,day,relation
+cdnod,avocado_sales,1,T3_slope,variation,1.15,4225,Total Volume,4225,day,relation
+cdnod,avocado_sales,1,T3_flip,variation,0.85,,Total Volume,4225,day,same
+cdnod,avocado_sales,1,T3_weak,variation,0.86,,Total Volume,4225,day,same
+cdnod,avocado_sales,1,T4_blend,relationship,1.26,,Total Volume,4225,day,same
+cdnod,avocado_sales,1,T4_add,relationship,2.17,4225,Total Volume,4225,day,relation
+cdnod,avocado_sales,1,T5,none,0.98,,Total Volume,4225,day,same
+cdnod,avocado_sales,1,T_mix,mix,1.33,Total Volume,Total Volume,4225,day,relation
+cdnod,avocado_sales,1,T4_swap,relationship,0.97,,Total Volume,4225,day,same
+cdnod,avocado_sales,1,T_saturate,region,2.8,Total Volume+type,Total Volume,4225,day,relation
+cdnod,avocado_sales,1,T_form,variation,0.48,4225,Total Volume,4225,day,relation
+cdnod,avocado_sales,1,U_unit,unit,1.08,4225,Total Volume,4225,day,relation

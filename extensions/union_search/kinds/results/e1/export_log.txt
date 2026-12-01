@@ -1,0 +1,85 @@
+flats_0
+flats_1
+house_sales_0
+house_sales_1
+drive_diagnosis_0
+drive_diagnosis_1
+jannis_0
+jannis_1
+mice_protein_0
+mice_protein_1
+miniboone_0
+miniboone_1
+students_0
+students_1
+bn_asia_same_0
+bn_asia_same_1
+bn_asia_mix_0
+bn_asia_mix_1
+bn_asia_region_0
+bn_asia_region_1
+bn_asia_variation_0
+bn_asia_variation_1
+bn_asia_relationship_0
+bn_asia_relationship_1
+bn_asia_none_0
+bn_asia_none_1
+bn_sachs_same_0
+bn_sachs_same_1
+bn_sachs_mix_0
+bn_sachs_mix_1
+bn_sachs_region_0
+bn_sachs_region_1
+bn_sachs_variation_0
+bn_sachs_variation_1
+bn_sachs_relationship_0
+bn_sachs_relationship_1
+bn_sachs_none_0
+bn_sachs_none_1
+bn_child_same_0
+bn_child_same_1
+bn_child_mix_0
+bn_child_mix_1
+bn_child_region_0
+bn_child_region_1
+bn_child_variation_0
+bn_child_variation_1
+bn_child_relationship_0
+bn_child_relationship_1
+bn_child_none_0
+bn_child_none_1
+bn_insurance_same_0
+bn_insurance_same_1
+bn_insurance_mix_0
+bn_insurance_mix_1
+bn_insurance_region_0
+bn_insurance_region_1
+bn_insurance_variation_0
+bn_insurance_variation_1
+bn_insurance_relationship_0
+bn_insurance_relationship_1
+bn_insurance_none_0
+bn_insurance_none_1
+bn_alarm_same_0
+bn_alarm_same_1
+bn_alarm_mix_0
+bn_alarm_mix_1
+bn_alarm_region_0
+bn_alarm_region_1
+bn_alarm_variation_0
+bn_alarm_variation_1
+bn_alarm_relationship_0
+bn_alarm_relationship_1
+bn_alarm_none_0
+bn_alarm_none_1
+Traceback (most recent call last):
+  File "C:\Projects\DIADA\extensions\union_search\kinds\e1.py", line 333, in <module>
+    export_cadrift(sys.argv[2], sys.argv[3])
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\DIADA\extensions\union_search\kinds\e1.py", line 113, in export_cadrift
+    for d in sorted(Path(cadrift_dir).iterdir()):
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\marc.maynou\miniconda3\Lib\pathlib\_local.py", line 575, in iterdir
+    with os.scandir(root_dir) as scandir_it:
+         ~~~~~~~~~~^^^^^^^^^^
+FileNotFoundError: [WinError 3] The system cannot find the path specified: 'C:\\Users\\MARC~1.MAY\\AppData\\Local\\Temp\\claude\\C--Projects-DIADA\\9fe8b083-8ef1-4969-bc39-b0b2cc432b09\\scratchpad\\closest_iid'

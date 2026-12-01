@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+cdnod,covertype,0,T1,same,0.58,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+cdnod,covertype,0,T1_small,same,0.33,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+cdnod,covertype,0,T2,region,1.47,Hillshade_3pm+Hillshade_9am+Aspect,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+cdnod,covertype,0,T2_nolap,region_unverifiable,1.18,Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Aspect,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+cdnod,covertype,0,T3_level,variation,0.52,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+cdnod,covertype,0,T3_slope,variation,1.2,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+cdnod,covertype,0,T3_flip,variation,0.76,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+cdnod,covertype,0,T3_weak,variation,0.65,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+cdnod,covertype,0,T4_blend,relationship,1.18,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+cdnod,covertype,0,T4_add,relationship,1.66,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+cdnod,covertype,0,T5,none,0.43,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+cdnod,covertype,0,T_mix,mix,0.66,Hillshade_3pm,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,values
+cdnod,covertype,0,T4_swap,relationship,0.64,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+cdnod,covertype,0,T_saturate,region,2.52,Hillshade_3pm+Aspect+Slope,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+cdnod,covertype,0,T_form,variation,0.76,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+cdnod,covertype,0,U_unit,unit,0.82,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation

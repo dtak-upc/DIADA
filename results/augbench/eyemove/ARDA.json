@@ -1,0 +1,44 @@
+{
+ "offline_s": 1.1504757060001793,
+ "params": {
+  "join_paths_df_path": "/q/eyemove/jp_arda.csv",
+  "query_table_path": "/q/eyemove/eyemove.csv",
+  "base_node_id": "eyemove.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "label",
+  "features": [
+   "meanFixDur",
+   "timePrtctg",
+   "firstfixDur"
+  ],
+  "data_lake_path": "/lakes/eyemove",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": false
+ },
+ "online_s": 111.94112051399952,
+ "materialize_s": 0.20841761599967867,
+ "wall_s": 72.53701158700005,
+ "plan": [
+  "lastSaccLen",
+  "pupilDiamLag",
+  "Key_1_3",
+  "pupilDiamMax",
+  "leavingPos",
+  "landingPos",
+  "firstSaccLen",
+  "prevFixPos"
+ ],
+ "n_added": 8,
+ "added_columns": [
+  "lastSaccLen",
+  "pupilDiamLag",
+  "Key_1_3",
+  "pupilDiamMax",
+  "leavingPos",
+  "landingPos",
+  "firstSaccLen",
+  "prevFixPos"
+ ]
+}

@@ -1,0 +1,4 @@
+dataset,rows,cols,unary_fds,fds_from_keys,keys,V1 edges,non-key FDs found as an edge %,V1 seconds,fixed seconds,exact seconds,fixed tests,fixed FD tests,fixed FD tests keep,exact tests,exact FD tests,exact FD tests small
+ncvoter_1001r_19c,1000,19,3,0,0,49,33.3,0.09,2.41,0.31,295,10,10,253,11,11
+plista_1k,1001,45,26,0,0,369,76.9,1.59,43.74,5.8,7322,305,305,6631,325,325
+flight_1k,1000,77,314,0,0,1299,100.0,20.69,220.36,27.71,49856,9335,9335,39038,9154,9154

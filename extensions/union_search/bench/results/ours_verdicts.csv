@@ -1,0 +1,25 @@
+base,candidate,expected,expected_columns,verdict,verdict_columns,category_ok,columns_ok,direct,hidden,weaker,stronger,range,n_same,n_unsure,graph_added,graph_lost,seconds
+bank,redundant,redundant,[],redundant,[],True,True,[],[],[],[],[],0,4,1,0,1.0
+bank,small,redundant,[],redundant,[],True,True,[],[],[],[],[],0,3,0,2,0.7
+bank,coverage,values,['age'],values,['age'],True,True,['age'],[],[],[],"['Class|age', 'age|job', 'age|marital', 'education|job']",0,1,2,1,1.4
+bank,natural,,,values,"['Class', 'age', 'duration', 'education', 'housing', 'job', 'marital']",,,"['Class', 'age', 'duration', 'education', 'housing', 'job', 'marital']",[],[],[],"['education|job', 'job|marital']",0,3,2,2,1.4
+bank,level,values,['balance'],values,['balance'],True,True,['balance'],[],[],[],[],0,5,2,1,1.1
+bank,rule,relations,[],relations,[],True,True,[],"['Class', 'campaign', 'duration', 'education', 'housing', 'marital']",['Class|duration'],['Class|campaign'],[],0,3,2,1,1.2
+bank,noise,broken,[],broken,[],True,True,[],"['Class', 'age', 'campaign', 'duration', 'education', 'housing', 'job', 'marital']","['Class|duration', 'age|marital', 'education|job']",[],[],0,0,0,3,1.2
+bank,wrong,wrong_match,['campaign'],relations,['campaign'],False,True,['campaign'],[],[],['campaign|housing'],[],0,4,2,0,1.2
+diamonds,redundant,redundant,[],redundant,[],True,True,[],[],[],[],[],2,5,0,3,1.1
+diamonds,small,redundant,[],redundant,[],True,True,[],['table'],[],[],[],0,7,0,3,0.8
+diamonds,coverage,values,['carat'],values,['carat'],True,True,['carat'],[],[],[],"['carat|price', 'carat|x', 'clarity|price', 'cut|table', 'price|x']",0,4,2,2,1.5
+diamonds,natural,,,values,"['clarity', 'price']",,,"['clarity', 'price']",[],[],[],[],1,8,2,2,1.2
+diamonds,level,values,['x'],values,['x'],True,True,['x'],[],[],[],[],2,5,0,3,1.1
+diamonds,rule,relations,[],relations,[],True,True,[],"['carat', 'clarity', 'cut', 'price', 'table', 'x']","['carat|price', 'price|x']","['cut|price', 'price|table']",[],1,4,2,4,1.6
+diamonds,noise,broken,[],broken,[],True,True,[],"['carat', 'clarity', 'cut', 'price', 'table', 'x']","['carat|cut', 'carat|price', 'carat|x', 'clarity|x', 'cut|table', 'cut|x', 'price|x']",[],[],0,0,0,7,1.6
+diamonds,wrong,wrong_match,['table'],wrong_match,['table'],True,True,['table'],[],['cut|table'],[],[],1,6,1,1,1.2
+house_sales,redundant,redundant,[],redundant,[],True,True,[],[],[],[],[],0,19,2,1,2.5
+house_sales,small,redundant,[],redundant,[],True,True,[],[],[],[],[],0,17,0,12,1.7
+house_sales,coverage,values,['lat'],values,['lat'],True,True,['lat'],[],[],[],"['bathrooms|yr_built', 'bedrooms|grade', 'bedrooms|price', 'grade|sqft_living', 'long|yr_built']",0,12,0,1,2.8
+house_sales,natural,,,redundant,[],,,[],['long'],[],[],[],0,17,0,2,2.3
+house_sales,level,values,['sqft_living'],values,['sqft_living'],True,True,['sqft_living'],[],[],[],[],0,18,1,1,2.1
+house_sales,rule,relations,[],relations,[],True,True,[],"['bathrooms', 'bedrooms', 'grade', 'lat', 'long', 'price', 'sqft_living', 'yr_built']","['bedrooms|price', 'grade|price', 'lat|price', 'price|sqft_living']",['price|yr_built'],[],0,14,2,2,3.3
+house_sales,noise,broken,[],broken,[],True,True,[],"['bathrooms', 'bedrooms', 'grade', 'lat', 'long', 'price', 'sqft_living', 'yr_built']","['bathrooms|bedrooms', 'bathrooms|grade', 'bathrooms|price', 'bathrooms|sqft_living', 'bathrooms|yr_built', 'bedrooms|grade', 'bedrooms|price', 'bedrooms|sqft_living', 'grade|price', 'grade|sqft_living', 'grade|yr_built', 'lat|long', 'lat|price', 'lat|yr_built', 'long|yr_built', 'price|sqft_living', 'sqft_living|yr_built']",[],[],0,0,0,17,5.1
+house_sales,wrong,wrong_match,['sqft_living'],relations,['sqft_living'],False,True,['sqft_living'],[],"['bathrooms|sqft_living', 'bedrooms|sqft_living', 'grade|sqft_living', 'price|sqft_living']",['lat|sqft_living'],[],0,15,3,5,4.1

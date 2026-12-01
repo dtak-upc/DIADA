@@ -1,0 +1,19 @@
+{
+ "offline_s": 11.695087866999529,
+ "params": {
+  "distinct_tokens_table": "ab_diada_bank_cocoa_distinct_tokens",
+  "main_tokenized_table": "ab_diada_bank_cocoa_main_tokenized",
+  "max_column_table": "ab_diada_bank_cocoa_max_column",
+  "order_index_table": "ab_diada_bank_cocoa_ordered_index",
+  "query_table_path": "/q/diada_bank/diada_bank.csv",
+  "query_column": "rownum",
+  "target_column": "Class",
+  "top_k_joinable": 20,
+  "top_k_correlated": 20
+ },
+ "wall_s": 1.9103714320008294,
+ "n_added": 1,
+ "added_columns": [
+  "rank_target"
+ ]
+}

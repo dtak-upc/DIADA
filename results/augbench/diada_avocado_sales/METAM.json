@@ -1,0 +1,25 @@
+{
+ "offline_s": 3.648641151999982,
+ "online_s": 301.2659576870001,
+ "materialize_s": 0.0,
+ "plan": [
+  "Total Volume",
+  "region",
+  "Total Bags",
+  "month"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.48261664719467323,
+  "join_paths": 1
+ },
+ "n_added": 4,
+ "added_columns": [
+  "Total Volume",
+  "region",
+  "Total Bags",
+  "month"
+ ]
+}

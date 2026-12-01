@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,avocado_sales,1,T1,same,0.02,,Total Volume,4225,day,values,0.0019314073665359643
+proxy,avocado_sales,1,T1_small,same,0.02,,Total Volume,4225,day,values,0.00021293424015992693
+proxy,avocado_sales,1,T2,region,0.02,,Total Volume,4225,day,relation,-2.9215710425582935
+proxy,avocado_sales,1,T2_nolap,region_unverifiable,0.02,,Total Volume,4225,day,relation,-7.966943395274682
+proxy,avocado_sales,1,T3_level,variation,0.02,,Total Volume,4225,day,relation,-0.03724448424346275
+proxy,avocado_sales,1,T3_slope,variation,0.01,,Total Volume,4225,day,relation,-0.05050263470799573
+proxy,avocado_sales,1,T3_flip,variation,0.02,,Total Volume,4225,day,relation,-0.5650175669272058
+proxy,avocado_sales,1,T3_weak,variation,0.02,,Total Volume,4225,day,relation,-0.06747869006704003
+proxy,avocado_sales,1,T4_blend,relationship,0.02,,Total Volume,4225,day,relation,-0.18100366642179597
+proxy,avocado_sales,1,T4_add,relationship,0.02,,Total Volume,4225,day,relation,-0.08379971657507317
+proxy,avocado_sales,1,T5,none,0.02,,Total Volume,4225,day,relation,-0.20272928622883946
+proxy,avocado_sales,1,T_mix,mix,0.02,,Total Volume,4225,day,values,-0.0012437231990271025
+proxy,avocado_sales,1,T4_swap,relationship,0.02,,Total Volume,4225,day,relation,-0.4547190311288068
+proxy,avocado_sales,1,T_saturate,region,0.02,,Total Volume,4225,day,relation,-0.3845421300376402
+proxy,avocado_sales,1,T_form,variation,0.02,,Total Volume,4225,day,values,-0.007956293982479398
+proxy,avocado_sales,1,U_unit,unit,0.02,,Total Volume,4225,day,relation,-36.22816201224334

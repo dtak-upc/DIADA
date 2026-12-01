@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,online_popularity,0,T1,same,0.92,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.802671895385611
+nts,online_popularity,0,T1_small,same,0.4,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,6.576986562210099
+nts,online_popularity,0,T2,region,0.68,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.912493923376517
+nts,online_popularity,0,T2_nolap,region_unverifiable,0.73,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,6.149919273057321
+nts,online_popularity,0,T3_level,variation,0.74,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.880876044950051
+nts,online_popularity,0,T3_slope,variation,0.7,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.884812050135057
+nts,online_popularity,0,T3_flip,variation,0.77,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.787712269942431
+nts,online_popularity,0,T3_weak,variation,0.71,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.771681018576699
+nts,online_popularity,0,T4_blend,relationship,0.7,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.788115004742409
+nts,online_popularity,0,T4_add,relationship,0.7,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.887813954498213
+nts,online_popularity,0,T5,none,0.71,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.786199690283247
+nts,online_popularity,0,T_mix,mix,0.75,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.6732450396047
+nts,online_popularity,0,T4_swap,relationship,0.73,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.797213442942083
+nts,online_popularity,0,T_saturate,region,0.74,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.877951484523425
+nts,online_popularity,0,T_form,variation,0.76,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.812302118046002
+nts,online_popularity,0,U_unit,unit,0.99,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,score,5.880588900923189

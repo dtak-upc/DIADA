@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+dci,jannis,0,T1,same,0.21,,V17,V25,V4,no_relation_change
+dci,jannis,0,T1_small,same,0.72,,V17,V25,V4,no_relation_change
+dci,jannis,0,T2,region,1.01,V17+V19+V25,V17,V25,V4,variation
+dci,jannis,0,T2_nolap,region_unverifiable,1.18,V10+V11+V17+V19+V25,V17,V25,V4,variation
+dci,jannis,0,T3_level,variation,1.2,V17+V25,V17,V25,V4,variation
+dci,jannis,0,T3_slope,variation,0.25,,V17,V25,V4,no_relation_change
+dci,jannis,0,T3_flip,variation,1.02,V17+V25,V17,V25,V4,variation
+dci,jannis,0,T3_weak,variation,0.25,,V17,V25,V4,no_relation_change
+dci,jannis,0,T4_blend,relationship,0.2,,V17,V25,V4,no_relation_change
+dci,jannis,0,T4_add,relationship,0.23,,V17,V25,V4,no_relation_change
+dci,jannis,0,T5,none,1.1,V17+V25,V17,V25,V4,none
+dci,jannis,0,T_mix,mix,1.13,,V17,V25,V4,no_relation_change
+dci,jannis,0,T4_swap,relationship,0.3,V17+V25,V17,V25,V4,none
+dci,jannis,0,T_saturate,region,1.17,V10+V11+V17+V19+V25,V17,V25,V4,variation
+dci,jannis,0,T_form,variation,0.24,,V17,V25,V4,no_relation_change
+dci,jannis,0,U_unit,unit,1.01,V10+V11+V17+V25,V17,V25,V4,variation

@@ -1,0 +1,37 @@
+{
+ "offline_s": 0.0,
+ "discovery_s": 0.0,
+ "materialize_s": 0.33867036400079087,
+ "label_s": 0.08291009699951246,
+ "compose_s": 0.0360104040000806,
+ "online_s": 0.45759086500038393,
+ "edges": 28,
+ "input_columns": 19,
+ "target_neighbours": [
+  "table_1_1.housing",
+  "table_1_2.other_payment_plans",
+  "table_2_3.foreign_worker",
+  "table_2_5.checking_status"
+ ],
+ "freyja_joins": 5,
+ "n_added": 17,
+ "added_columns": [
+  "table_1_1.housing",
+  "table_1_1.job",
+  "table_1_1.other_parties",
+  "table_1_2.existing_credits",
+  "table_1_2.other_payment_plans",
+  "table_1_2.own_telephone",
+  "table_2_3.foreign_worker",
+  "table_2_3.installment_commitment",
+  "table_2_3.property_magnitude",
+  "table_2_4.age",
+  "table_2_4.credit_history",
+  "table_2_4.personal_status",
+  "table_2_5.checking_status",
+  "table_2_5.credit_amount",
+  "table_2_5.duration",
+  "table_2_5.purpose",
+  "table_2_5.savings_status"
+ ]
+}

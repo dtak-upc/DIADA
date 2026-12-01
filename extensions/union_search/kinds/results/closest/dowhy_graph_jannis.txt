@@ -1,0 +1,10 @@
+jannis T1 right 
+jannis T1 reversed error
+jannis T1 other_target 
+jannis T2 right V17+V25+V4
+jannis T2 reversed V10+V11+V17+V25
+jannis T2 other_target V17
+jannis T3_level right V25
+jannis T3_level reversed V10+V17+V19+V25
+jannis T3_level other_target 
+jannis T3_flip right error

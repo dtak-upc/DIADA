@@ -1,0 +1,51 @@
+{
+ "offline_s": 4.186192295999717,
+ "params": {
+  "join_paths_df_path": "/q/diada_dry_beans/jp_autofeat.csv",
+  "base_node_id": "diada_dry_beans.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "Class",
+  "features": [],
+  "data_lake_path": "/lakes/diada_dry_beans",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "multiclass"
+ },
+ "online_s": 8.00417759299944,
+ "materialize_s": 0.5869837930003996,
+ "wall_s": 8.595139796000694,
+ "plan": [
+  "EquivDiameter",
+  "Perimeter",
+  "MinorAxisLength",
+  "ShapeFactor4",
+  "ShapeFactor2",
+  "Eccentricity",
+  "MajorAxisLength",
+  "ShapeFactor3",
+  "Area",
+  "Compactness",
+  "ConvexArea",
+  "ShapeFactor1",
+  "roundness",
+  "AspectRation"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "EquivDiameter",
+  "Perimeter",
+  "MinorAxisLength",
+  "ShapeFactor4",
+  "ShapeFactor2",
+  "Eccentricity",
+  "MajorAxisLength",
+  "ShapeFactor3",
+  "Area",
+  "Compactness",
+  "ConvexArea",
+  "ShapeFactor1",
+  "roundness",
+  "AspectRation"
+ ]
+}

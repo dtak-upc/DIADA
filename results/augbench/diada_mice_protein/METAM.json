@@ -1,0 +1,19 @@
+{
+ "offline_s": 2.8250601770000685,
+ "online_s": 12.316842235000081,
+ "materialize_s": 0.0,
+ "plan": [
+  "Behavior"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.8155793808492962,
+  "join_paths": 1
+ },
+ "n_added": 1,
+ "added_columns": [
+  "Behavior"
+ ]
+}

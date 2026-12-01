@@ -1,0 +1,32 @@
+{
+ "offline_s": 0.23214912700041168,
+ "params": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "query_column_name": "Key_0_0",
+  "target_column_name": "class",
+  "qcr_table_name": "ab_credit_qcr_index",
+  "data_lake_path": "/lakes/credit",
+  "lake_table_sep": ","
+ },
+ "online_s": 0.00300840199997765,
+ "materialize_s": 0.05776188099935098,
+ "wall_s": 0.9412041750001663,
+ "plan": [
+  "existing_credits",
+  "credit_amount",
+  "existing_credits",
+  "age",
+  "duration",
+  "installment_commitment"
+ ],
+ "n_added": 6,
+ "added_columns": [
+  "existing_credits",
+  "credit_amount",
+  "existing_credits_right",
+  "age",
+  "duration",
+  "installment_commitment"
+ ]
+}

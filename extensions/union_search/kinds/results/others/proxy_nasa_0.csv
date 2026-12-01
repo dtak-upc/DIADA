@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,nasa,0,T1,same,0.01,,sensor_8,sensor_13,sensor_3,values,0.0015801477407730857
+proxy,nasa,0,T1_small,same,0.01,,sensor_8,sensor_13,sensor_3,values,0.0004900940959544631
+proxy,nasa,0,T2,region,0.02,,sensor_8,sensor_13,sensor_3,values,-0.003063856498895364
+proxy,nasa,0,T2_nolap,region_unverifiable,0.02,,sensor_8,sensor_13,sensor_3,values,-0.0034701763831927654
+proxy,nasa,0,T3_level,variation,0.02,,sensor_8,sensor_13,sensor_3,relation,-0.07215139626896687
+proxy,nasa,0,T3_slope,variation,0.02,,sensor_8,sensor_13,sensor_3,relation,-0.08629173791332112
+proxy,nasa,0,T3_flip,variation,0.02,,sensor_8,sensor_13,sensor_3,relation,-0.7821185970709124
+proxy,nasa,0,T3_weak,variation,0.02,,sensor_8,sensor_13,sensor_3,relation,-0.05330203746846766
+proxy,nasa,0,T4_blend,relationship,0.02,,sensor_8,sensor_13,sensor_3,relation,-0.17711160346479296
+proxy,nasa,0,T4_add,relationship,0.02,,sensor_8,sensor_13,sensor_3,relation,-0.32620534648089644
+proxy,nasa,0,T5,none,0.01,,sensor_8,sensor_13,sensor_3,relation,-0.19988640977198388
+proxy,nasa,0,T_mix,mix,0.02,,sensor_8,sensor_13,sensor_3,values,0.0012329623187045484
+proxy,nasa,0,T4_swap,relationship,0.02,,sensor_8,sensor_13,sensor_3,relation,-0.42665780716454577
+proxy,nasa,0,T_saturate,region,0.02,,sensor_8,sensor_13,sensor_3,relation,-0.2885848699129225
+proxy,nasa,0,T_form,variation,0.02,,sensor_8,sensor_13,sensor_3,values,-0.007751731989676269
+proxy,nasa,0,U_unit,unit,0.02,,sensor_8,sensor_13,sensor_3,relation,-51.378124176220545

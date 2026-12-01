@@ -1,0 +1,4 @@
+network,method,seconds,edges,link_precision,link_recall,link_f1,paper_f1
+asia,PC,0.96,6,1.0,0.75,0.857,0.571
+asia,GES,0.81,8,1.0,1.0,1.0,0.812
+asia,HC,0.32,8,0.875,0.875,0.875,0.688

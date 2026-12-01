@@ -1,0 +1,10 @@
+{'method': 'ours', 'grows': 'rows', 'columns': 10, 'rows_each': 500, 'seconds': 4.6, 'answer': 'variation: c6+c7+c8+c9'}
+{'method': 'ours', 'grows': 'rows', 'columns': 10, 'rows_each': 1000, 'seconds': 5.3, 'answer': 'variation: c6+c7+c8+c9'}
+{'method': 'ours', 'grows': 'rows', 'columns': 10, 'rows_each': 2000, 'seconds': 7.2, 'answer': 'variation: c5+c7+c8+c9'}
+{'method': 'ours', 'grows': 'rows', 'columns': 10, 'rows_each': 4000, 'seconds': 5.5, 'answer': 'variation: c5+c6+c7+c8+c9'}
+{'method': 'ours', 'grows': 'rows', 'columns': 10, 'rows_each': 8000, 'seconds': 7.2, 'answer': 'variation: c7+c8+c9'}
+{'method': 'ours', 'grows': 'columns', 'columns': 5, 'rows_each': 2000, 'seconds': 3.7, 'answer': 'variation: c2+c3+c4'}
+{'method': 'ours', 'grows': 'columns', 'columns': 10, 'rows_each': 2000, 'seconds': 7.4, 'answer': 'variation: c7+c8+c9'}
+{'method': 'ours', 'grows': 'columns', 'columns': 20, 'rows_each': 2000, 'seconds': 16.2, 'answer': 'variation: c16+c17+c18+c19'}
+{'method': 'ours', 'grows': 'columns', 'columns': 40, 'rows_each': 2000, 'seconds': 64.3, 'answer': 'variation: c31+c36+c37+c38+c39'}
+{'method': 'ours', 'grows': 'columns', 'columns': 80, 'rows_each': 2000, 'seconds': 230.8, 'answer': 'variation: c75+c76+c77+c78+c79'}

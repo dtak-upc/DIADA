@@ -1,0 +1,17 @@
+base,seed,candidate,truth,y,nodes,setting,answer,columns,seconds
+students,0,T1,same,Curricular units 2nd sem (grade),,0.1,no_relation_change,,5.04
+students,0,T1_small,same,Curricular units 2nd sem (grade),,0.1,no_relation_change,,0.82
+students,0,T2,region,Curricular units 2nd sem (grade),,0.1,relationship,Admission grade+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+GDP+Previous qualification,1.35
+students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),,0.1,relationship,Admission grade+Course+Curricular units 1st sem (grade),1.24
+students,0,T3_level,variation,Curricular units 2nd sem (grade),,0.1,no_relation_change,,1.09
+students,0,T3_slope,variation,Curricular units 2nd sem (grade),,0.1,variation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),1.17
+students,0,T3_flip,variation,Curricular units 2nd sem (grade),,0.1,variation,Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade),1.19
+students,0,T3_weak,variation,Curricular units 2nd sem (grade),,0.1,variation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),1.14
+students,0,T4_blend,relationship,Curricular units 2nd sem (grade),,0.1,relationship,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation,1.15
+students,0,T4_add,relationship,Curricular units 2nd sem (grade),,0.1,no_relation_change,,1.12
+students,0,T5,none,Curricular units 2nd sem (grade),,0.1,variation,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade)+Father's occupation+GDP+Previous qualification,1.42
+students,0,T_mix,mix,Curricular units 2nd sem (grade),,0.1,no_relation_change,,1.13
+students,0,T4_swap,relationship,Curricular units 2nd sem (grade),,0.1,relationship,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation,1.16
+students,0,T_saturate,region,Curricular units 2nd sem (grade),,0.1,relationship,Admission grade+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),1.32
+students,0,T_form,variation,Curricular units 2nd sem (grade),,0.1,no_relation_change,,1.11
+students,0,U_unit,unit,Curricular units 2nd sem (grade),,0.1,variation,Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade),1.22

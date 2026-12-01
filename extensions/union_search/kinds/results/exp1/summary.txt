@@ -1,0 +1,60 @@
+
+=== right label, per true label (links scored):
+
+                              links  ours  ours_share_floor  graphs_only
+truth                                                                   
+lost relationship                15  0.93              0.93         0.93
+new distribution                 35  0.91              0.91         0.00
+new region                       22  0.86              0.68         0.00
+new relationship                 21  0.95              0.95         0.95
+new variation                    14  0.93              0.93         0.00
+rule changed                     41  0.63              0.63         0.34
+rule changed (severe)            22  0.23              0.23         0.00
+rule not checked: consistent      6  1.00              1.00         0.00
+rule not checked: no shape        6  0.83              0.83         0.00
+same information               1574  0.98              0.98         0.98
+values                          100  0.60              0.56         0.00
+
+=== per source:
+
+           links  ours  graphs_only
+source                             
+bnlearn      754  0.93         0.87
+cadrift      760  0.93         0.86
+synthetic    342  0.98         0.84
+
+=== what ours says, per true label:
+
+col_0                         lost relationship  new distribution  new region  new relationship  new variation  rule not checked: consistent  rule not checked: consistent with no shape  same information
+truth                                                                                                                                                                                                     
+lost relationship                            14                 0           0                 0              0                             0                                           0                 1
+new distribution                              1                32           0                 1              0                             0                                           0                 1
+new region                                    0                 0          19                 3              0                             0                                           0                 0
+new relationship                              0                 0           0                20              1                             0                                           0                 0
+new variation                                 0                 0           0                 0             13                             0                                           0                 1
+rule changed                                 10                 7           1                 5              8                             0                                           3                 7
+rule changed (severe)                         0                 6           8                 0              5                             0                                           0                 3
+rule not checked: consistent                  0                 0           0                 0              0                             6                                           0                 0
+rule not checked: no shape                    0                 0           0                 0              0                             1                                           5                 0
+same information                             19                 0           0                14              0                             0                                           0              1541
+values                                        5                32          28                 0              3                             0                                           1                31
+
+=== did the rule change? (links scored; numeric sources for DCI)
+
+                        links      method    n  changed  precision  recall false_alarms
+                          all        ours 1856      119       0.64    0.71   47 of 1737
+                          all graphs only 1856      119       0.56    0.40   38 of 1737
+numeric (synthetic + cadrift)        ours 1102       76       0.65    0.71   29 of 1026
+numeric (synthetic + cadrift) graphs only 1102       76       0.49    0.28   22 of 1026
+numeric (synthetic + cadrift)         DCI 1078       73       0.81    0.53    9 of 1005
+
+=== table labels:
+
+ours               -  no information  same dataset  same information
+truth                                                               
+no information     3              13             0                 0
+same dataset       1               0            10                 0
+same information  11               0             0                19
+
+seconds per candidate (ours): median 0.51  max 0.91 | DCI median 0.645
+unscored links (ambiguous by construction): 1627 of 3483

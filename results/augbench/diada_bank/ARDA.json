@@ -1,0 +1,28 @@
+{
+ "offline_s": 4.134713207000459,
+ "params": {
+  "join_paths_df_path": "/q/diada_bank/jp_arda.csv",
+  "query_table_path": "/q/diada_bank/diada_bank.csv",
+  "base_node_id": "diada_bank.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "Class",
+  "features": [],
+  "data_lake_path": "/lakes/diada_bank",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": false
+ },
+ "online_s": 114.46243184700143,
+ "materialize_s": 0.3542056529986439,
+ "wall_s": 75.89969939100047,
+ "plan": [
+  "V12",
+  "V1"
+ ],
+ "n_added": 2,
+ "added_columns": [
+  "V12",
+  "V1"
+ ]
+}

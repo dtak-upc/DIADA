@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+dci,covertype,0,T1,same,0.19,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T1_small,same,0.67,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T2,region,1.35,Aspect+Hillshade_9am+Hillshade_Noon,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,0,T2_nolap,region_unverifiable,1.45,Aspect+Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Slope,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,0,T3_level,variation,1.1,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T3_slope,variation,1.28,Hillshade_3pm+Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,0,T3_flip,variation,0.22,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T3_weak,variation,0.2,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T4_blend,relationship,0.26,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T4_add,relationship,1.25,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T5,none,0.23,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T_mix,mix,1.05,Aspect+Hillshade_9am+Hillshade_Noon+Slope,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,0,T4_swap,relationship,1.14,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,T_saturate,region,1.53,Aspect+Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Slope,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,0,T_form,variation,0.22,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,0,U_unit,unit,1.27,Aspect+Hillshade_3pm+Hillshade_9am+Hillshade_Noon,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation

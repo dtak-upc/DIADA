@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+cdnod,house_sales,1,T1,same,1.79,,sqft_lot,sqft_lot15,sqft_basement,same
+cdnod,house_sales,1,T1_small,same,0.82,,sqft_lot,sqft_lot15,sqft_basement,same
+cdnod,house_sales,1,T2,region,1.5,sqft_lot+sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation
+cdnod,house_sales,1,T2_nolap,region_unverifiable,1.92,sqft_lot+sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation
+cdnod,house_sales,1,T3_level,variation,2.92,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation
+cdnod,house_sales,1,T3_slope,variation,2.68,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation
+cdnod,house_sales,1,T3_flip,variation,2.77,,sqft_lot,sqft_lot15,sqft_basement,same
+cdnod,house_sales,1,T3_weak,variation,2.3,,sqft_lot,sqft_lot15,sqft_basement,same
+cdnod,house_sales,1,T4_blend,relationship,2.98,,sqft_lot,sqft_lot15,sqft_basement,same
+cdnod,house_sales,1,T4_add,relationship,4.17,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation
+cdnod,house_sales,1,T5,none,3.05,,sqft_lot,sqft_lot15,sqft_basement,same
+cdnod,house_sales,1,T_mix,mix,1.58,sqft_lot,sqft_lot,sqft_lot15,sqft_basement,values
+cdnod,house_sales,1,T4_swap,relationship,2.6,,sqft_lot,sqft_lot15,sqft_basement,same
+cdnod,house_sales,1,T_saturate,region,1.09,sqft_lot+sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,values
+cdnod,house_sales,1,T_form,variation,1.43,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation
+cdnod,house_sales,1,U_unit,unit,2.38,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation

@@ -1,0 +1,42 @@
+{
+ "offline_s": 2.81298909799807,
+ "params": {
+  "join_paths_df_path": "/q/diada_house_sales/jp_arda.csv",
+  "query_table_path": "/q/diada_house_sales/diada_house_sales.csv",
+  "base_node_id": "diada_house_sales.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "price",
+  "features": [],
+  "data_lake_path": "/lakes/diada_house_sales",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": true
+ },
+ "online_s": 150.23646114700023,
+ "materialize_s": 0.2880801639985293,
+ "wall_s": 111.37738046899904,
+ "plan": [
+  "sqft_above",
+  "sqft_lot15",
+  "sqft_living",
+  "long",
+  "sqft_lot",
+  "lat",
+  "sqft_living15",
+  "grade",
+  "yr_built"
+ ],
+ "n_added": 9,
+ "added_columns": [
+  "sqft_above",
+  "sqft_lot15",
+  "sqft_living",
+  "long",
+  "sqft_lot",
+  "lat",
+  "sqft_living15",
+  "grade",
+  "yr_built"
+ ]
+}

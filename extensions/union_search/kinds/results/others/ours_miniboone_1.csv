@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,miniboone,1,T1,same,3.37,,ParticleID_16,ParticleID_15,ParticleID_36,same
+ours,miniboone,1,T1_small,same,1.95,,ParticleID_16,ParticleID_15,ParticleID_36,same
+ours,miniboone,1,T2,region,2.91,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_36,region
+ours,miniboone,1,T2_nolap,region_unverifiable,2.62,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,ParticleID_16,ParticleID_15,ParticleID_36,region_unverifiable
+ours,miniboone,1,T3_level,variation,2.84,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,variation
+ours,miniboone,1,T3_slope,variation,2.68,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,region_unverifiable
+ours,miniboone,1,T3_flip,variation,2.86,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,variation
+ours,miniboone,1,T3_weak,variation,2.95,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,variation
+ours,miniboone,1,T4_blend,relationship,3.1,ParticleID_1+ParticleID_15+ParticleID_36,ParticleID_16,ParticleID_15,ParticleID_36,relationship
+ours,miniboone,1,T4_add,relationship,2.59,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,region_unverifiable
+ours,miniboone,1,T5,none,0.17,,ParticleID_16,ParticleID_15,ParticleID_36,none
+ours,miniboone,1,T_mix,mix,3.5,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_36,region
+ours,miniboone,1,T4_swap,relationship,2.89,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_22+ParticleID_36,ParticleID_16,ParticleID_15,ParticleID_36,relationship
+ours,miniboone,1,T_saturate,region,2.94,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_36,region
+ours,miniboone,1,T_form,variation,3.2,ParticleID_15+ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_36,variation
+ours,miniboone,1,U_unit,unit,2.7,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,region_unverifiable

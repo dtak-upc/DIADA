@@ -1,0 +1,179 @@
+{
+ "lake": "school",
+ "profile_s": 5.774865543000033,
+ "online_s": 15.181286172996352,
+ "queries": 338,
+ "tables": 16,
+ "reached": 16,
+ "joins": [
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "pe",
+   "right_column": "DBN",
+   "rank": 1,
+   "score": 0.6943882794601228,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "2013_NYC_School_Survey",
+   "right_column": "DBN",
+   "rank": 2,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "s2tr",
+   "right_column": "DBN",
+   "rank": 3,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "2010_Gen_Ed_Survey_Data",
+   "right_column": "DBN",
+   "rank": 4,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "disc",
+   "right_column": "DBN",
+   "rank": 5,
+   "score": 0.6318729252400794,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "oss",
+   "right_column": "DBN",
+   "rank": 6,
+   "score": 0.5963504403189155,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "crime",
+   "right_column": "DBN",
+   "rank": 7,
+   "score": 0.43048525026891366,
+   "right_unique": false
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "Schools_Progress_Report_2012-2013",
+   "right_column": "DBN",
+   "rank": 8,
+   "score": 0.1630665468917626,
+   "right_unique": false
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "qr",
+   "right_column": "DBN",
+   "rank": 9,
+   "score": 0.08756890284947384,
+   "right_unique": false
+  },
+  {
+   "hop": 1,
+   "left_table": "query_school",
+   "left_column": "DBN",
+   "right_table": "esl",
+   "right_column": "DBN",
+   "rank": 10,
+   "score": 0.057413408591639646,
+   "right_unique": false
+  },
+  {
+   "hop": 2,
+   "left_table": "pe",
+   "left_column": "Borough",
+   "right_table": "gender",
+   "right_column": "Category",
+   "rank": 3,
+   "score": 0.00035066428433386314,
+   "right_unique": false
+  },
+  {
+   "hop": 2,
+   "left_table": "pe",
+   "left_column": "Borough",
+   "right_table": "yabc",
+   "right_column": "Performance Grade",
+   "rank": 4,
+   "score": 0.00033124500602914146,
+   "right_unique": false
+  },
+  {
+   "hop": 2,
+   "left_table": "pe",
+   "left_column": "Location Code",
+   "right_table": "math",
+   "right_column": "Year",
+   "rank": 4,
+   "score": 0.0017687029933256093,
+   "right_unique": false
+  },
+  {
+   "hop": 2,
+   "left_table": "2013_NYC_School_Survey",
+   "left_column": "School Name",
+   "right_table": "sat",
+   "right_column": "School Name",
+   "rank": 6,
+   "score": 0.007791170026653038,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "2013_NYC_School_Survey",
+   "left_column": "School Name",
+   "right_table": "transfer",
+   "right_column": "School Name",
+   "rank": 9,
+   "score": 0.007495366317446517,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "2013_NYC_School_Survey",
+   "left_column": "School Name",
+   "right_table": "ap",
+   "right_column": "SchoolName",
+   "rank": 10,
+   "score": 0.00598479223924121,
+   "right_unique": true
+  }
+ ],
+ "config": {
+  "top_k": 10,
+  "hops": 4,
+  "workers": 4,
+  "varchar_only": false,
+  "query_table": "key only",
+  "query_columns": "non-float, not the join column",
+  "model": "gradient_boosting_ne100_lr0.05_md3_ss0.8_msl10.pkl"
+ }
+}

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,miniboone,0,T1,same,3.79,,ParticleID_16,ParticleID_15,ParticleID_10,same
+ours,miniboone,0,T1_small,same,2.52,,ParticleID_16,ParticleID_15,ParticleID_10,same
+ours,miniboone,0,T2,region,3.16,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_10,region
+ours,miniboone,0,T2_nolap,region_unverifiable,3.22,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,ParticleID_16,ParticleID_15,ParticleID_10,region_unverifiable
+ours,miniboone,0,T3_level,variation,3.14,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,variation
+ours,miniboone,0,T3_slope,variation,2.97,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_10,region_unverifiable
+ours,miniboone,0,T3_flip,variation,3.31,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,variation
+ours,miniboone,0,T3_weak,variation,3.14,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,variation
+ours,miniboone,0,T4_blend,relationship,3.25,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_10,relationship
+ours,miniboone,0,T4_add,relationship,2.7,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_10,region_unverifiable
+ours,miniboone,0,T5,none,0.18,,ParticleID_16,ParticleID_15,ParticleID_10,none
+ours,miniboone,0,T_mix,mix,3.57,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_10,region
+ours,miniboone,0,T4_swap,relationship,3.35,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_10,relationship
+ours,miniboone,0,T_saturate,region,3.22,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_10,region
+ours,miniboone,0,T_form,variation,3.65,ParticleID_15+ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_10,variation
+ours,miniboone,0,U_unit,unit,2.72,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_10,region_unverifiable

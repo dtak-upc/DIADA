@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+cdnod,drive_diagnosis,1,T1,same,0.57,,NUM14,NUM17,NUM11,same
+cdnod,drive_diagnosis,1,T1_small,same,0.7,,NUM14,NUM17,NUM11,same
+cdnod,drive_diagnosis,1,T2,region,1.01,NUM14+NUM17,NUM14,NUM17,NUM11,relation
+cdnod,drive_diagnosis,1,T2_nolap,region_unverifiable,0.88,NUM14,NUM14,NUM17,NUM11,values
+cdnod,drive_diagnosis,1,T3_level,variation,0.92,NUM17,NUM14,NUM17,NUM11,relation
+cdnod,drive_diagnosis,1,T3_slope,variation,1.05,NUM17,NUM14,NUM17,NUM11,relation
+cdnod,drive_diagnosis,1,T3_flip,variation,0.63,,NUM14,NUM17,NUM11,same
+cdnod,drive_diagnosis,1,T3_weak,variation,1.12,,NUM14,NUM17,NUM11,same
+cdnod,drive_diagnosis,1,T4_blend,relationship,1.34,,NUM14,NUM17,NUM11,same
+cdnod,drive_diagnosis,1,T4_add,relationship,1.18,NUM17,NUM14,NUM17,NUM11,relation
+cdnod,drive_diagnosis,1,T5,none,3.11,,NUM14,NUM17,NUM11,same
+cdnod,drive_diagnosis,1,T_mix,mix,1.74,NUM14,NUM14,NUM17,NUM11,relation
+cdnod,drive_diagnosis,1,T4_swap,relationship,1.17,,NUM14,NUM17,NUM11,same
+cdnod,drive_diagnosis,1,T_saturate,region,0.77,NUM14+NUM17,NUM14,NUM17,NUM11,relation
+cdnod,drive_diagnosis,1,T_form,variation,0.37,NUM17,NUM14,NUM17,NUM11,values
+cdnod,drive_diagnosis,1,U_unit,unit,0.81,NUM17,NUM14,NUM17,NUM11,relation

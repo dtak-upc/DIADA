@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+dci,mice_protein,0,T1,same,0.4,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T1_small,same,0.44,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T2,region,0.49,AMPKA_N+NR1_N+RRP1_N+SHH_N,NR1_N,pNR1_N,pELK_N,variation
+dci,mice_protein,0,T2_nolap,region_unverifiable,0.45,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T3_level,variation,0.44,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T3_slope,variation,0.4,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T3_flip,variation,0.39,NR1_N+pNR1_N,NR1_N,pNR1_N,pELK_N,variation
+dci,mice_protein,0,T3_weak,variation,0.43,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T4_blend,relationship,0.4,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T4_add,relationship,0.41,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T5,none,0.43,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T_mix,mix,0.39,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T4_swap,relationship,0.38,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,T_saturate,region,0.42,AMPKA_N+NR1_N,NR1_N,pNR1_N,pELK_N,relationship
+dci,mice_protein,0,T_form,variation,0.43,,NR1_N,pNR1_N,pELK_N,no_relation_change
+dci,mice_protein,0,U_unit,unit,0.44,AMPKA_N+NR1_N+pNR1_N,NR1_N,pNR1_N,pELK_N,variation

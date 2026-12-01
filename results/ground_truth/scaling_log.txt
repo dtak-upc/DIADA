@@ -1,0 +1,56 @@
+alarm 20000: data ready in 0s
+C:\Users\marc.maynou\miniconda3\Lib\site-packages\pgmpy\estimators\__init__.py:4: FutureWarning: `pgmpy.estimators.StructureScore` is deprecated and will be removed in v1.3.0. Use `pgmpy.structure_score` instead.
+  from .StructureScore import (
+{'network': 'alarm', 'rows': 20000, 'method': 'DIADA V0', 'seconds': 0.521, 'edges': 211, 'dep_precision': 0.962, 'link_precision': 0.209, 'link_recall': 0.957, 'link_f1': 0.342}
+{'network': 'alarm', 'rows': 20000, 'method': 'DIADA V2 fixed', 'seconds': 16.215, 'edges': 160, 'dep_precision': 0.925, 'link_precision': 0.281, 'link_recall': 0.978, 'link_f1': 0.437}
+{'network': 'alarm', 'rows': 20000, 'method': 'G-test pairs', 'seconds': 0.124, 'edges': 235, 'dep_precision': 1.0, 'link_precision': 0.191, 'link_recall': 0.978, 'link_f1': 0.32}
+{'network': 'alarm', 'rows': 20000, 'method': 'G-test level 1', 'seconds': 0.667, 'edges': 65, 'dep_precision': 1.0, 'link_precision': 0.692, 'link_recall': 0.978, 'link_f1': 0.811}
+{'network': 'alarm', 'rows': 20000, 'method': 'PC-stable', 'seconds': 2.335, 'edges': 43, 'dep_precision': 1.0, 'link_precision': 1.0, 'link_recall': 0.935, 'link_f1': 0.966}
+alarm 200000: data ready in 0s
+{'network': 'alarm', 'rows': 200000, 'method': 'DIADA V0', 'seconds': 0.925, 'edges': 204, 'dep_precision': 1.0, 'link_precision': 0.216, 'link_recall': 0.957, 'link_f1': 0.352}
+{'network': 'alarm', 'rows': 200000, 'method': 'DIADA V2 fixed', 'seconds': 19.97, 'edges': 143, 'dep_precision': 0.979, 'link_precision': 0.308, 'link_recall': 0.957, 'link_f1': 0.466}
+{'network': 'alarm', 'rows': 200000, 'method': 'G-test pairs', 'seconds': 1.504, 'edges': 263, 'dep_precision': 1.0, 'link_precision': 0.171, 'link_recall': 0.978, 'link_f1': 0.291}
+{'network': 'alarm', 'rows': 200000, 'method': 'G-test level 1', 'seconds': 8.359, 'edges': 77, 'dep_precision': 1.0, 'link_precision': 0.584, 'link_recall': 0.978, 'link_f1': 0.732}
+{'network': 'alarm', 'rows': 200000, 'method': 'PC-stable', 'seconds': 24.552, 'edges': 44, 'dep_precision': 1.0, 'link_precision': 1.0, 'link_recall': 0.957, 'link_f1': 0.978}
+alarm 2000000: data ready in 0s
+{'network': 'alarm', 'rows': 2000000, 'method': 'DIADA V0', 'seconds': 1.839, 'edges': 198, 'dep_precision': 1.0, 'link_precision': 0.217, 'link_recall': 0.935, 'link_f1': 0.352}
+{'network': 'alarm', 'rows': 2000000, 'method': 'DIADA V2 fixed', 'seconds': 87.253, 'edges': 147, 'dep_precision': 1.0, 'link_precision': 0.299, 'link_recall': 0.957, 'link_f1': 0.456}
+{'network': 'alarm', 'rows': 2000000, 'method': 'G-test pairs', 'seconds': 17.444, 'edges': 276, 'dep_precision': 1.0, 'link_precision': 0.167, 'link_recall': 1.0, 'link_f1': 0.286}
+{'network': 'alarm', 'rows': 2000000, 'method': 'G-test level 1', 'seconds': 92.96, 'edges': 85, 'dep_precision': 1.0, 'link_precision': 0.541, 'link_recall': 1.0, 'link_f1': 0.702}
+{'network': 'alarm', 'rows': 2000000, 'method': 'PC-stable', 'seconds': 288.237, 'edges': 46, 'dep_precision': 1.0, 'link_precision': 1.0, 'link_recall': 1.0, 'link_f1': 1.0}
+child 20000: data ready in 2s
+{'network': 'child', 'rows': 20000, 'method': 'DIADA V0', 'seconds': 0.121, 'edges': 67, 'dep_precision': 1.0, 'link_precision': 0.313, 'link_recall': 0.84, 'link_f1': 0.457}
+{'network': 'child', 'rows': 20000, 'method': 'DIADA V2 fixed', 'seconds': 2.791, 'edges': 56, 'dep_precision': 1.0, 'link_precision': 0.393, 'link_recall': 0.88, 'link_f1': 0.543}
+{'network': 'child', 'rows': 20000, 'method': 'G-test pairs', 'seconds': 0.036, 'edges': 146, 'dep_precision': 1.0, 'link_precision': 0.171, 'link_recall': 1.0, 'link_f1': 0.292}
+{'network': 'child', 'rows': 20000, 'method': 'G-test level 1', 'seconds': 0.443, 'edges': 35, 'dep_precision': 1.0, 'link_precision': 0.714, 'link_recall': 1.0, 'link_f1': 0.833}
+{'network': 'child', 'rows': 20000, 'method': 'PC-stable', 'seconds': 1.614, 'edges': 25, 'dep_precision': 1.0, 'link_precision': 1.0, 'link_recall': 1.0, 'link_f1': 1.0}
+insurance 20000: data ready in 1s
+{'network': 'insurance', 'rows': 20000, 'method': 'DIADA V0', 'seconds': 0.286, 'edges': 135, 'dep_precision': 1.0, 'link_precision': 0.289, 'link_recall': 0.75, 'link_f1': 0.417}
+{'network': 'insurance', 'rows': 20000, 'method': 'DIADA V2 fixed', 'seconds': 6.965, 'edges': 115, 'dep_precision': 1.0, 'link_precision': 0.304, 'link_recall': 0.673, 'link_f1': 0.419}
+{'network': 'insurance', 'rows': 20000, 'method': 'G-test pairs', 'seconds': 0.067, 'edges': 242, 'dep_precision': 1.0, 'link_precision': 0.198, 'link_recall': 0.923, 'link_f1': 0.327}
+{'network': 'insurance', 'rows': 20000, 'method': 'G-test level 1', 'seconds': 1.236, 'edges': 101, 'dep_precision': 1.0, 'link_precision': 0.465, 'link_recall': 0.904, 'link_f1': 0.614}
+{'network': 'insurance', 'rows': 20000, 'method': 'PC-stable', 'seconds': 4.063, 'edges': 43, 'dep_precision': 1.0, 'link_precision': 1.0, 'link_recall': 0.827, 'link_f1': 0.905}
+hailfinder 20000: data ready in 1s
+{'network': 'hailfinder', 'rows': 20000, 'method': 'DIADA V0', 'seconds': 0.912, 'edges': 129, 'dep_precision': 1.0, 'link_precision': 0.388, 'link_recall': 0.758, 'link_f1': 0.513}
+{'network': 'hailfinder', 'rows': 20000, 'method': 'DIADA V2 fixed', 'seconds': 4.2, 'edges': 128, 'dep_precision': 1.0, 'link_precision': 0.398, 'link_recall': 0.773, 'link_f1': 0.526}
+{'network': 'hailfinder', 'rows': 20000, 'method': 'G-test pairs', 'seconds': 0.274, 'edges': 407, 'dep_precision': 1.0, 'link_precision': 0.162, 'link_recall': 1.0, 'link_f1': 0.279}
+{'network': 'hailfinder', 'rows': 20000, 'method': 'G-test level 1', 'seconds': 1.017, 'edges': 40, 'dep_precision': 1.0, 'link_precision': 0.875, 'link_recall': 0.53, 'link_f1': 0.66}
+{'network': 'hailfinder', 'rows': 20000, 'method': 'PC-stable', 'seconds': 4.198, 'edges': 35, 'dep_precision': 1.0, 'link_precision': 0.971, 'link_recall': 0.515, 'link_f1': 0.673}
+win95pts 20000: data ready in 1s
+{'network': 'win95pts', 'rows': 20000, 'method': 'DIADA V0', 'seconds': 2.184, 'edges': 616, 'dep_precision': 0.76, 'link_precision': 0.166, 'link_recall': 0.911, 'link_f1': 0.28}
+{'network': 'win95pts', 'rows': 20000, 'method': 'DIADA V2 fixed', 'seconds': 87.454, 'edges': 662, 'dep_precision': 0.557, 'link_precision': 0.163, 'link_recall': 0.964, 'link_f1': 0.279}
+{'network': 'win95pts', 'rows': 20000, 'method': 'G-test pairs', 'seconds': 0.58, 'edges': 508, 'dep_precision': 1.0, 'link_precision': 0.205, 'link_recall': 0.929, 'link_f1': 0.335}
+{'network': 'win95pts', 'rows': 20000, 'method': 'G-test level 1', 'seconds': 2.063, 'edges': 118, 'dep_precision': 1.0, 'link_precision': 0.737, 'link_recall': 0.777, 'link_f1': 0.757}
+{'network': 'win95pts', 'rows': 20000, 'method': 'PC-stable', 'seconds': 9.861, 'edges': 85, 'dep_precision': 0.953, 'link_precision': 0.953, 'link_recall': 0.723, 'link_f1': 0.822}
+andes 20000: data ready in 4s
+{'network': 'andes', 'rows': 20000, 'method': 'DIADA V0', 'seconds': 21.846, 'edges': 491, 'dep_precision': 0.955, 'link_precision': 0.448, 'link_recall': 0.651, 'link_f1': 0.531}
+{'network': 'andes', 'rows': 20000, 'method': 'DIADA V2 fixed', 'seconds': '>900'}
+{'network': 'andes', 'rows': 20000, 'method': 'G-test pairs', 'seconds': 5.763, 'edges': 1069, 'dep_precision': 1.0, 'link_precision': 0.278, 'link_recall': 0.879, 'link_f1': 0.422}
+{'network': 'andes', 'rows': 20000, 'method': 'G-test level 1', 'seconds': 8.969, 'edges': 411, 'dep_precision': 1.0, 'link_precision': 0.713, 'link_recall': 0.867, 'link_f1': 0.782}
+{'network': 'andes', 'rows': 20000, 'method': 'PC-stable', 'seconds': 106.87, 'edges': 292, 'dep_precision': 0.983, 'link_precision': 0.973, 'link_recall': 0.84, 'link_f1': 0.902}
+pigs 20000: data ready in 7s
+{'network': 'pigs', 'rows': 20000, 'method': 'DIADA V0', 'seconds': 143.946, 'edges': 806, 'dep_precision': 0.998, 'link_precision': 0.734, 'link_recall': 1.0, 'link_f1': 0.847}
+{'network': 'pigs', 'rows': 20000, 'method': 'DIADA V2 fixed', 'seconds': 168.035, 'edges': 825, 'dep_precision': 0.998, 'link_precision': 0.718, 'link_recall': 1.0, 'link_f1': 0.836}
+{'network': 'pigs', 'rows': 20000, 'method': 'G-test pairs', 'seconds': 18.634, 'edges': 12628, 'dep_precision': 1.0, 'link_precision': 0.047, 'link_recall': 1.0, 'link_f1': 0.09}
+{'network': 'pigs', 'rows': 20000, 'method': 'G-test level 1', 'seconds': 176.557, 'edges': 1284, 'dep_precision': 1.0, 'link_precision': 0.461, 'link_recall': 1.0, 'link_f1': 0.631}
+{'network': 'pigs', 'rows': 20000, 'method': 'PC-stable', 'seconds': '>900'}

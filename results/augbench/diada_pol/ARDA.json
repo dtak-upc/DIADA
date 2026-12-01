@@ -1,0 +1,48 @@
+{
+ "offline_s": 3.276501374999498,
+ "params": {
+  "join_paths_df_path": "/q/diada_pol/jp_arda.csv",
+  "query_table_path": "/q/diada_pol/diada_pol.csv",
+  "base_node_id": "diada_pol.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "foo",
+  "features": [],
+  "data_lake_path": "/lakes/diada_pol",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": true
+ },
+ "online_s": 127.17188476200045,
+ "materialize_s": 0.16401777600003697,
+ "wall_s": 87.8301677520003,
+ "plan": [
+  "f14",
+  "f8",
+  "f16",
+  "f22",
+  "f13",
+  "f9",
+  "f6",
+  "f29",
+  "f28",
+  "f18",
+  "f5",
+  "f7"
+ ],
+ "n_added": 12,
+ "added_columns": [
+  "f14",
+  "f8",
+  "f16",
+  "f22",
+  "f13",
+  "f9",
+  "f6",
+  "f29",
+  "f28",
+  "f18",
+  "f5",
+  "f7"
+ ]
+}

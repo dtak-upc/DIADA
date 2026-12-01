@@ -1,0 +1,51 @@
+{
+ "offline_s": 1.2580491090000123,
+ "params": {
+  "join_paths_df_path": "/q/diada_pendigits/jp_autofeat.csv",
+  "base_node_id": "diada_pendigits.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "class",
+  "features": [],
+  "data_lake_path": "/lakes/diada_pendigits",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "multiclass"
+ },
+ "online_s": 6.90650126599985,
+ "materialize_s": 0.39674035600000934,
+ "wall_s": 7.30844239399994,
+ "plan": [
+  "input14",
+  "input4",
+  "input2",
+  "input3",
+  "input16",
+  "input9",
+  "input12",
+  "input6",
+  "input1",
+  "input8",
+  "input15",
+  "input7",
+  "input10",
+  "input5"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "input14",
+  "input4",
+  "input2",
+  "input3",
+  "input16",
+  "input9",
+  "input12",
+  "input6",
+  "input1",
+  "input8",
+  "input15",
+  "input7",
+  "input10",
+  "input5"
+ ]
+}

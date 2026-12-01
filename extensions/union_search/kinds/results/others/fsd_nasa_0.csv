@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,nasa,0,T1,same,15.51,,sensor_8,sensor_13,sensor_3,same
+fsd,nasa,0,T1_small,same,15.58,,sensor_8,sensor_13,sensor_3,same
+fsd,nasa,0,T2,region,15.55,sensor_8+sensor_13+sensor_2+sensor_11+sensor_3+sensor_14+class+sensor_4+sensor_7+sensor_5,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T2_nolap,region_unverifiable,15.71,sensor_8+sensor_13+sensor_2+sensor_11+sensor_3+sensor_14+class+sensor_4+sensor_7+sensor_5,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T3_level,variation,15.61,sensor_8+sensor_13,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T3_slope,variation,15.68,sensor_8+sensor_13+sensor_7,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T3_flip,variation,15.74,sensor_8+sensor_13+sensor_14+sensor_7+sensor_5,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T3_weak,variation,15.47,sensor_8+sensor_13+sensor_5,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T4_blend,relationship,15.84,sensor_8+sensor_13+sensor_3,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T4_add,relationship,15.66,sensor_8+sensor_13+sensor_3+sensor_14+sensor_7,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T5,none,15.76,sensor_8+sensor_13+sensor_2+sensor_11+sensor_3+sensor_14+class+sensor_4+sensor_7+sensor_5,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T_mix,mix,15.64,sensor_8+sensor_13+sensor_2+sensor_14+class+sensor_4+sensor_7,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T4_swap,relationship,15.51,sensor_8+sensor_13+sensor_3+sensor_14+sensor_7+sensor_5,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T_saturate,region,15.49,sensor_8+sensor_13+sensor_2+sensor_11+sensor_14+class+sensor_4+sensor_7+sensor_5,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,T_form,variation,15.67,sensor_8+sensor_13+sensor_11+sensor_7,sensor_8,sensor_13,sensor_3,differs
+fsd,nasa,0,U_unit,unit,15.68,sensor_8+sensor_13+sensor_2+sensor_11+sensor_14+class+sensor_4+sensor_7+sensor_5,sensor_8,sensor_13,sensor_3,differs

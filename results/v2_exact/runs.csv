@@ -1,0 +1,133 @@
+benchmark,seed,method,edges,triangle_tests,open_tests,unsure,v2_splits,v3_separated,seconds,v1_seconds,groups_v2,groups_v3,expected,ok,mn_v2,mn_v3
+independent,42,fixed,0,0,0,0,0,0,0.427,0.011,A | B | C,A | B | C,A | B | C,True,,
+independent,42,exact,0,0,0,0,0,0,0.0,0.011,A | B | C,A | B | C,A | B | C,True,,
+independent,0,fixed,0,0,0,0,0,0,0.365,0.009,A | B | C,A | B | C,A | B | C,True,,
+independent,0,exact,0,0,0,0,0,0,0.0,0.009,A | B | C,A | B | C,A | B | C,True,,
+independent,1,fixed,0,0,0,0,0,0,0.165,0.009,A | B | C,A | B | C,A | B | C,True,,
+independent,1,exact,0,0,0,0,0,0,0.0,0.009,A | B | C,A | B | C,A | B | C,True,,
+independent,2,fixed,0,0,0,0,0,0,0.3,0.009,A | B | C,A | B | C,A | B | C,True,,
+independent,2,exact,0,0,0,0,0,0,0.0,0.009,A | B | C,A | B | C,A | B | C,True,,
+independent,3,fixed,0,0,0,0,0,0,0.327,0.008,A | B | C,A | B | C,A | B | C,True,,
+independent,3,exact,0,0,0,0,0,0,0.0,0.008,A | B | C,A | B | C,A | B | C,True,,
+independent,4,fixed,0,0,0,0,0,0,0.27,0.01,A | B | C,A | B | C,A | B | C,True,,
+independent,4,exact,0,0,0,0,0,0,0.0,0.01,A | B | C,A | B | C,A | B | C,True,,
+pair_isolated,42,fixed,1,0,0,0,0,0,0.453,0.009,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,42,exact,1,0,0,0,0,0,0.001,0.009,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,0,fixed,1,0,0,0,0,0,0.383,0.012,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,0,exact,1,0,0,0,0,0,0.0,0.012,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,1,fixed,1,0,0,0,0,0,0.195,0.009,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,1,exact,1,0,0,0,0,0,0.001,0.009,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,2,fixed,1,0,0,0,0,0,0.341,0.015,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,2,exact,1,0,0,0,0,0,0.0,0.015,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,3,fixed,1,0,0,0,0,0,0.318,0.009,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,3,exact,1,0,0,0,0,0,0.001,0.009,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,4,fixed,1,0,0,0,0,0,0.269,0.009,A-B | C,A-B | C,A-B | C,True,,
+pair_isolated,4,exact,1,0,0,0,0,0,0.001,0.009,A-B | C,A-B | C,A-B | C,True,,
+chain,42,fixed,3,3,0,0,1,0,0.506,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,42,exact,3,3,0,0,1,0,0.009,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,0,fixed,3,3,0,0,1,0,0.423,0.01,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,0,exact,3,3,0,0,1,0,0.006,0.01,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,1,fixed,3,3,0,0,1,0,0.233,0.01,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,1,exact,3,3,0,0,1,0,0.006,0.01,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,2,fixed,3,3,0,0,1,0,0.374,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,2,exact,3,3,0,0,1,0,0.007,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,3,fixed,3,3,0,0,1,0,0.369,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,3,exact,3,3,0,0,1,0,0.006,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,4,fixed,3,3,0,0,1,0,0.492,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+chain,4,exact,3,3,0,0,1,0,0.011,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,42,fixed,3,3,0,0,1,0,0.606,0.021,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,42,exact,3,3,0,0,1,0,0.008,0.021,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,0,fixed,3,3,0,0,1,0,0.507,0.016,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,0,exact,3,3,0,0,1,0,0.008,0.016,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,1,fixed,3,3,0,0,1,0,0.256,0.015,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,1,exact,3,3,0,0,1,0,0.007,0.015,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,2,fixed,3,3,0,0,1,0,0.398,0.014,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,2,exact,3,3,0,0,1,0,0.008,0.014,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,3,fixed,3,3,0,0,1,0,0.372,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,3,exact,3,3,0,0,1,0,0.006,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,4,fixed,3,3,0,0,1,0,0.315,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+common_cause,4,exact,3,3,0,0,1,0,0.006,0.009,A-B | B-C,A-B | B-C,A-B | B-C,True,,
+hub_join,42,fixed,3,3,0,0,0,0,0.313,0.01,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,42,exact,3,3,0,1,0,0,0.007,0.01,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,0,fixed,3,3,0,0,0,0,0.36,0.01,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,0,exact,3,3,0,1,0,0,0.008,0.01,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,1,fixed,3,3,0,0,0,0,0.228,0.016,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,1,exact,3,3,0,1,0,0,0.007,0.016,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,2,fixed,3,3,0,0,0,0,0.306,0.011,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,2,exact,3,3,0,1,0,0,0.006,0.011,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,3,fixed,3,3,0,0,0,0,0.381,0.01,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,3,exact,3,3,0,1,0,0,0.009,0.01,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,4,fixed,3,3,0,0,0,0,0.277,0.012,A-B-C,A-B-C,A-B | B-C,False,,
+hub_join,4,exact,3,3,0,1,0,0,0.007,0.012,A-B-C,A-B-C,A-B | B-C,False,,
+direct_triangle,42,fixed,3,3,0,0,0,0,0.502,0.009,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,42,exact,3,3,0,0,0,0,0.009,0.009,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,0,fixed,3,3,0,0,0,0,0.455,0.011,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,0,exact,3,3,0,0,0,0,0.006,0.011,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,1,fixed,3,3,0,0,0,0,0.248,0.009,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,1,exact,3,3,0,0,0,0,0.006,0.009,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,2,fixed,3,3,0,0,0,0,0.371,0.009,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,2,exact,3,3,0,0,0,0,0.006,0.009,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,3,fixed,3,3,0,0,0,0,0.388,0.009,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,3,exact,3,3,0,0,0,0,0.007,0.009,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,4,fixed,3,3,0,0,0,0,0.352,0.01,A-B-C,A-B-C,A-B-C,True,,
+direct_triangle,4,exact,3,3,0,0,0,0,0.007,0.01,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,42,fixed,2,0,1,0,0,0,0.533,0.009,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,42,exact,2,0,1,0,0,0,0.003,0.009,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,0,fixed,2,0,1,0,0,0,0.441,0.012,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,0,exact,2,0,1,0,0,0,0.003,0.012,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,1,fixed,2,0,1,0,0,0,0.216,0.009,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,1,exact,2,0,1,0,0,0,0.003,0.009,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,2,fixed,2,0,1,0,0,0,0.357,0.009,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,2,exact,2,0,1,0,0,0,0.003,0.009,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,3,fixed,2,0,1,0,0,0,0.348,0.009,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,3,exact,2,0,1,0,0,0,0.003,0.009,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,4,fixed,2,0,1,0,0,0,0.328,0.01,A-B-C,A-B-C,A-B-C,True,,
+sum_collider,4,exact,2,0,1,0,0,0,0.003,0.01,A-B-C,A-B-C,A-B-C,True,,
+xor,42,fixed,0,0,0,0,0,0,0.461,0.008,A | B | C,A | B | C,n/a,,,
+xor,42,exact,0,0,0,0,0,0,0.0,0.008,A | B | C,A | B | C,n/a,,,
+xor,0,fixed,0,0,0,0,0,0,0.371,0.01,A | B | C,A | B | C,n/a,,,
+xor,0,exact,0,0,0,0,0,0,0.0,0.01,A | B | C,A | B | C,n/a,,,
+xor,1,fixed,0,0,0,0,0,0,0.172,0.008,A | B | C,A | B | C,n/a,,,
+xor,1,exact,0,0,0,0,0,0,0.0,0.008,A | B | C,A | B | C,n/a,,,
+xor,2,fixed,0,0,0,0,0,0,0.301,0.009,A | B | C,A | B | C,n/a,,,
+xor,2,exact,0,0,0,0,0,0,0.0,0.009,A | B | C,A | B | C,n/a,,,
+xor,3,fixed,0,0,0,0,0,0,0.304,0.008,A | B | C,A | B | C,n/a,,,
+xor,3,exact,0,0,0,0,0,0,0.001,0.008,A | B | C,A | B | C,n/a,,,
+xor,4,fixed,0,0,0,0,0,0,0.273,0.009,A | B | C,A | B | C,n/a,,,
+xor,4,exact,0,0,0,0,0,0,0.0,0.009,A | B | C,A | B | C,n/a,,,
+interaction,42,fixed,2,0,1,0,0,0,0.498,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,42,exact,2,0,1,0,0,0,0.004,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,0,fixed,2,0,1,0,0,0,0.408,0.013,A-B-C,A-B-C,A-B-C,True,,
+interaction,0,exact,2,0,1,0,0,0,0.003,0.013,A-B-C,A-B-C,A-B-C,True,,
+interaction,1,fixed,2,0,1,0,0,0,0.213,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,1,exact,2,0,1,0,0,0,0.003,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,2,fixed,2,0,1,0,0,0,0.354,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,2,exact,2,0,1,0,0,0,0.003,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,3,fixed,2,0,1,0,0,0,0.364,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,3,exact,2,0,1,0,0,0,0.003,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,4,fixed,2,0,1,0,0,0,0.307,0.009,A-B-C,A-B-C,A-B-C,True,,
+interaction,4,exact,2,0,1,0,0,0,0.003,0.009,A-B-C,A-B-C,A-B-C,True,,
+diamonds,42,fixed,19,39,25,0,3,0,1.652,0.594,,,,,6.0,6.0
+diamonds,42,exact,19,39,24,12,4,4,0.494,0.594,,,,,5.0,5.0
+diamonds,0,fixed,15,36,7,0,4,0,1.54,0.624,,,,,2.0,2.0
+diamonds,0,exact,15,36,7,8,4,0,0.335,0.624,,,,,2.0,2.0
+diamonds,1,fixed,19,54,15,0,4,0,1.288,0.667,,,,,3.0,3.0
+diamonds,1,exact,19,54,14,9,5,1,0.539,0.667,,,,,3.0,3.0
+bank,42,fixed,30,66,62,0,1,4,1.857,0.624,,,,,13.0,13.0
+bank,42,exact,30,66,56,39,2,12,0.795,0.624,,,,,12.0,12.0
+bank,0,fixed,30,78,55,0,0,1,2.055,0.634,,,,,13.0,13.0
+bank,0,exact,30,78,48,37,2,13,0.88,0.634,,,,,12.0,12.0
+bank,1,fixed,31,81,67,0,0,2,1.533,0.644,,,,,15.0,15.0
+bank,1,exact,31,81,58,44,2,14,0.997,0.644,,,,,14.0,14.0
+house_sales,42,fixed,55,234,137,0,0,0,2.38,0.557,,,,,14.0,14.0
+house_sales,42,exact,55,234,97,74,10,1,1.185,0.557,,,,,11.0,11.0
+house_sales,0,fixed,51,219,113,0,0,0,2.603,0.559,,,,,14.0,14.0
+house_sales,0,exact,51,219,75,64,11,2,1.026,0.559,,,,,11.0,11.0
+house_sales,1,fixed,58,291,133,0,0,0,2.16,0.569,,,,,14.0,14.0
+house_sales,1,exact,58,291,91,78,11,0,1.373,0.569,,,,,11.0,11.0
+bank_mn,42,fixed,73,231,139,0,8,4,2.829,3.822,,,,,13.0,13.0
+bank_mn,42,exact,73,231,98,63,19,15,2.407,3.822,,,,,12.0,12.0
+bank_mn,0,fixed,66,192,111,0,7,2,2.874,3.702,,,,,13.0,13.0
+bank_mn,0,exact,66,192,80,54,16,19,1.714,3.702,,,,,12.0,12.0
+bank_mn,1,fixed,79,279,166,0,7,2,2.921,3.7,,,,,28.0,28.0
+bank_mn,1,exact,79,279,125,91,17,18,2.471,3.7,,,,,23.0,22.0

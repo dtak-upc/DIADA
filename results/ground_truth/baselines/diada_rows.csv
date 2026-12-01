@@ -1,0 +1,25 @@
+network,method,seconds,edges,link_precision,link_recall,link_f1,paper_f1
+asia,DIADA V0 (LIMA = jar),0.06,14,0.571,1.0,0.727,0.363
+asia,DIADA V1,0.05,15,0.533,1.0,0.695,0.348
+asia,DIADA V2 fixed,1.1,15,0.533,1.0,0.695,0.348
+asia,DIADA V2 sequential,15.36,13,0.615,1.0,0.762,0.381
+sachs,DIADA V0 (LIMA = jar),0.24,25,0.56,0.824,0.667,0.333
+sachs,DIADA V1,0.11,25,0.56,0.824,0.667,0.333
+sachs,DIADA V2 fixed,1.28,19,0.684,0.765,0.722,0.361
+sachs,DIADA V2 sequential,15.47,15,0.8,0.706,0.75,0.375
+child,DIADA V0 (LIMA = jar),0.2,67,0.313,0.84,0.456,0.228
+child,DIADA V1,0.33,70,0.314,0.88,0.463,0.231
+child,DIADA V2 fixed,3.46,56,0.393,0.88,0.543,0.272
+child,DIADA V2 sequential,47.6,42,0.5,0.84,0.627,0.313
+insurance,DIADA V0 (LIMA = jar),0.45,135,0.289,0.75,0.417,0.209
+insurance,DIADA V1,0.77,141,0.277,0.75,0.405,0.202
+insurance,DIADA V2 fixed,9.43,115,0.304,0.673,0.419,0.209
+insurance,DIADA V2 sequential,69.76,91,0.374,0.654,0.476,0.238
+alarm,DIADA V0 (LIMA = jar),0.69,211,0.209,0.957,0.343,0.172
+alarm,DIADA V1,2.04,225,0.2,0.978,0.332,0.166
+alarm,DIADA V2 fixed,21.57,160,0.281,0.978,0.437,0.218
+alarm,DIADA V2 sequential,109.38,118,0.381,0.978,0.548,0.274
+hailfinder,DIADA V0 (LIMA = jar),1.29,129,0.388,0.758,0.513,0.257
+hailfinder,DIADA V1,1.75,135,0.378,0.773,0.508,0.254
+hailfinder,DIADA V2 fixed,6.45,128,0.398,0.773,0.525,0.263
+hailfinder,DIADA V2 sequential,69.19,104,0.471,0.742,0.576,0.288

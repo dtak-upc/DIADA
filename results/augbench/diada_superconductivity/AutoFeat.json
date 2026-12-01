@@ -1,0 +1,51 @@
+{
+ "offline_s": 12.902411113000198,
+ "params": {
+  "join_paths_df_path": "/q/diada_superconductivity/jp_autofeat.csv",
+  "base_node_id": "diada_superconductivity.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "critical_temp",
+  "features": [],
+  "data_lake_path": "/lakes/diada_superconductivity",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "regression"
+ },
+ "online_s": 9.728800802000478,
+ "materialize_s": 1.5050760100002663,
+ "wall_s": 11.257308268000997,
+ "plan": [
+  "range_atomic_radius",
+  "wtd_entropy_atomic_mass",
+  "mean_Valence",
+  "wtd_gmean_Valence",
+  "wtd_entropy_atomic_radius",
+  "wtd_std_ThermalConductivity",
+  "wtd_entropy_Valence",
+  "range_fie",
+  "entropy_Valence",
+  "wtd_mean_Valence",
+  "gmean_Valence",
+  "range_ThermalConductivity",
+  "wtd_entropy_FusionHeat",
+  "wtd_std_atomic_radius"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "range_atomic_radius",
+  "wtd_entropy_atomic_mass",
+  "mean_Valence",
+  "wtd_gmean_Valence",
+  "wtd_entropy_atomic_radius",
+  "wtd_std_ThermalConductivity",
+  "wtd_entropy_Valence",
+  "range_fie",
+  "entropy_Valence",
+  "wtd_mean_Valence",
+  "gmean_Valence",
+  "range_ThermalConductivity",
+  "wtd_entropy_FusionHeat",
+  "wtd_std_atomic_radius"
+ ]
+}

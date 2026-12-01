@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,mice_protein,1,T1,same,0.03,,NR1_N,pNR1_N,SHH_N,values,0.05187604270275159
+proxy,mice_protein,1,T1_small,same,0.01,,NR1_N,pNR1_N,SHH_N,values,0.015800312771610054
+proxy,mice_protein,1,T2,region,0.01,,NR1_N,pNR1_N,SHH_N,values,0.03416050692672227
+proxy,mice_protein,1,T2_nolap,region_unverifiable,0.01,,NR1_N,pNR1_N,SHH_N,values,0.026329256456405232
+proxy,mice_protein,1,T3_level,variation,0.01,,NR1_N,pNR1_N,SHH_N,relation,-0.040697681613576196
+proxy,mice_protein,1,T3_slope,variation,0.01,,NR1_N,pNR1_N,SHH_N,relation,-0.05866222089427956
+proxy,mice_protein,1,T3_flip,variation,0.01,,NR1_N,pNR1_N,SHH_N,relation,-1.2675376122614421
+proxy,mice_protein,1,T3_weak,variation,0.01,,NR1_N,pNR1_N,SHH_N,relation,-0.027842366594244255
+proxy,mice_protein,1,T4_blend,relationship,0.01,,NR1_N,pNR1_N,SHH_N,relation,-0.3447858653032132
+proxy,mice_protein,1,T4_add,relationship,0.01,,NR1_N,pNR1_N,SHH_N,relation,-0.46523136012472266
+proxy,mice_protein,1,T5,none,0.01,,NR1_N,pNR1_N,SHH_N,relation,-0.1994321912583333
+proxy,mice_protein,1,T_mix,mix,0.01,,NR1_N,pNR1_N,SHH_N,values,0.050164037707877585
+proxy,mice_protein,1,T4_swap,relationship,0.01,,NR1_N,pNR1_N,SHH_N,relation,-0.925802175372845
+proxy,mice_protein,1,T_saturate,region,0.01,,NR1_N,pNR1_N,SHH_N,relation,-0.14754231991959088
+proxy,mice_protein,1,T_form,variation,0.01,,NR1_N,pNR1_N,SHH_N,values,0.012771396737003745
+proxy,mice_protein,1,U_unit,unit,0.01,,NR1_N,pNR1_N,SHH_N,relation,-2967.089732151444

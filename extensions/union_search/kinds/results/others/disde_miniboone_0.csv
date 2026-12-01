@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,miniboone,0,T1,same,1.15,,ParticleID_16,ParticleID_15,ParticleID_10,raw,0.6084234184280432,0.08750125083473166
+disde,miniboone,0,T1_small,same,0.63,,ParticleID_16,ParticleID_15,ParticleID_10,raw,0.13713057852488866,0.46981154559586547
+disde,miniboone,0,T2,region,0.93,,ParticleID_16,ParticleID_15,ParticleID_10,raw,7.206508324763241,64.70953857451138
+disde,miniboone,0,T2_nolap,region_unverifiable,0.74,,ParticleID_16,ParticleID_15,ParticleID_10,raw,83.16026446600638,27.206506728779242
+disde,miniboone,0,T3_level,variation,0.92,,ParticleID_16,ParticleID_15,ParticleID_10,raw,1.1550478605147942,0.07867352727244678
+disde,miniboone,0,T3_slope,variation,0.89,,ParticleID_16,ParticleID_15,ParticleID_10,raw,39069.60629303956,351777.523712314
+disde,miniboone,0,T3_flip,variation,1.13,,ParticleID_16,ParticleID_15,ParticleID_10,raw,24.197204031791898,1.1926125166602894
+disde,miniboone,0,T3_weak,variation,0.95,,ParticleID_16,ParticleID_15,ParticleID_10,raw,6.060696592850854,0.5059797942965721
+disde,miniboone,0,T4_blend,relationship,0.96,,ParticleID_16,ParticleID_15,ParticleID_10,raw,5.541399600394403,0.22199011113971817
+disde,miniboone,0,T4_add,relationship,1.01,,ParticleID_16,ParticleID_15,ParticleID_10,raw,158241.8868074957,25468.19769726896
+disde,miniboone,0,T5,none,1.26,,ParticleID_16,ParticleID_15,ParticleID_10,raw,2.616568818567647,0.23581077459884017
+disde,miniboone,0,T_mix,mix,1.14,,ParticleID_16,ParticleID_15,ParticleID_10,raw,0.36986314611837756,0.07295393337437049
+disde,miniboone,0,T4_swap,relationship,1.18,,ParticleID_16,ParticleID_15,ParticleID_10,raw,8.449549198726727,0.0941107469378581
+disde,miniboone,0,T_saturate,region,1.27,,ParticleID_16,ParticleID_15,ParticleID_10,raw,0.08088490881557694,0.09550213094631112
+disde,miniboone,0,T_form,variation,1.22,,ParticleID_16,ParticleID_15,ParticleID_10,raw,0.29149555918710573,0.04057013206437737
+disde,miniboone,0,U_unit,unit,1.38,,ParticleID_16,ParticleID_15,ParticleID_10,raw,5116.845777111594,187.85501762242882

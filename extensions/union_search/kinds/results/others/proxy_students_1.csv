@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,students,1,T1,same,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,values,0.0024425509519343893
+proxy,students,1,T1_small,same,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,values,0.0008937970760890165
+proxy,students,1,T2,region,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,values,0.002234078282350412
+proxy,students,1,T2_nolap,region_unverifiable,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,values,0.0019643622114645285
+proxy,students,1,T3_level,variation,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.22974142105095155
+proxy,students,1,T3_slope,variation,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.07759969086106415
+proxy,students,1,T3_flip,variation,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.565320177068996
+proxy,students,1,T3_weak,variation,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.05388620885784826
+proxy,students,1,T4_blend,relationship,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.07215505630362636
+proxy,students,1,T4_add,relationship,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-48.4725276801641
+proxy,students,1,T5,none,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.20299172254284892
+proxy,students,1,T_mix,mix,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,values,0.0011052380030330082
+proxy,students,1,T4_swap,relationship,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.26965778367266896
+proxy,students,1,T_saturate,region,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.023469737735245483
+proxy,students,1,T_form,variation,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-0.035261344776790805
+proxy,students,1,U_unit,unit,0.02,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,-84.51651210008244

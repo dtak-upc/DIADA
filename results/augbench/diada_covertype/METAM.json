@@ -1,0 +1,19 @@
+{
+ "offline_s": 3.9423739750000095,
+ "online_s": 302.42443494500003,
+ "materialize_s": 0.0,
+ "plan": [
+  "Soil_Type"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.13921812215566912,
+  "join_paths": 1
+ },
+ "n_added": 1,
+ "added_columns": [
+  "Soil_Type"
+ ]
+}

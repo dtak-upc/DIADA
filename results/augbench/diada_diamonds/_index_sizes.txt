@@ -1,0 +1,8 @@
+ab_diada_diamonds_matryoshka_fs_index|125870080
+ab_diada_diamonds_matryoshka_overlap_index|8192
+ab_diada_diamonds_qcr_index|1253376
+ab_diada_diamonds_cocoa_main_tokenized|565248
+ab_diada_diamonds_cocoa_ordered_index|434176
+ab_diada_diamonds_cocoa_distinct_tokens|8192
+ab_diada_diamonds_cocoa_max_column|8192
+lsh|91177

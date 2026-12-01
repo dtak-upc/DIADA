@@ -1,0 +1,28 @@
+{
+ "offline_s": 47.093559738001204,
+ "online_s": 33.212145057999805,
+ "runtime_s": 31.796147618999385,
+ "plan": [
+  "appliances.csv.lights_median",
+  "appliances.csv.rhout_min",
+  "appliances.csv.rh1_min",
+  "appliances.csv.rh8_min",
+  "appliances.csv.rh2_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  }
+ },
+ "n_added": 5,
+ "added_columns": [
+  "appliances.csv.lights_median",
+  "appliances.csv.rhout_min",
+  "appliances.csv.rh1_min",
+  "appliances.csv.rh8_min",
+  "appliances.csv.rh2_min"
+ ]
+}

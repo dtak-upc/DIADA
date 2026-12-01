@@ -1,0 +1,46 @@
+{
+ "offline_s": 429.2888797279993,
+ "online_s": 122.47270559600292,
+ "runtime_s": 120.7044042589987,
+ "plan": [
+  "table_3_15.csv.particleid15_min",
+  "table_3_15.csv.particleid26_min",
+  "table_3_15.csv.particleid41_min",
+  "table_1_1.csv.particleid40_min",
+  "table_3_14.csv.particleid20_min",
+  "table_1_2.csv.particleid0_min",
+  "table_1_3.csv.particleid17_min",
+  "table_2_12.csv.particleid31_min",
+  "table_1_2.csv.particleid48_min",
+  "table_2_12.csv.particleid29_min",
+  "table_1_1.csv.particleid30_min",
+  "table_3_15.csv.particleid22_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 12,
+ "added_columns": [
+  "table_1_1.csv.particleid40_min",
+  "table_1_1.csv.particleid30_min",
+  "table_1_2.csv.particleid0_min",
+  "table_1_2.csv.particleid48_min",
+  "table_1_3.csv.particleid17_min",
+  "table_2_12.csv.particleid31_min",
+  "table_2_12.csv.particleid29_min",
+  "table_3_14.csv.particleid20_min",
+  "table_3_15.csv.particleid15_min",
+  "table_3_15.csv.particleid26_min",
+  "table_3_15.csv.particleid41_min",
+  "table_3_15.csv.particleid22_min"
+ ]
+}

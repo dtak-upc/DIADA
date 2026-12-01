@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,covertype,0,T1,same,1.06,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,1.2325146359260746,0.4798933548869818
+disde,covertype,0,T1_small,same,0.8,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,0.9547164324152728,0.2634443546144835
+disde,covertype,0,T2,region,1.09,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,4.605675823374671,93.46424331472122
+disde,covertype,0,T2_nolap,region_unverifiable,0.48,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,126.3356816227135,2.442809868685614e-14
+disde,covertype,0,T3_level,variation,1.14,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,8.213616441529137,0.1536038287917614
+disde,covertype,0,T3_slope,variation,1.11,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,17.333055717084854,2.4766235605525235
+disde,covertype,0,T3_flip,variation,0.97,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,139.43943844488246,5.013259131296731
+disde,covertype,0,T3_weak,variation,1.03,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,53.45923708191728,0.09378979135219888
+disde,covertype,0,T4_blend,relationship,0.9,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,38.31649505767848,3.545320590243423
+disde,covertype,0,T4_add,relationship,0.87,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,74.12080899984639,8.278884398768998
+disde,covertype,0,T5,none,1.12,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,274.3628026117386,24.167905370981686
+disde,covertype,0,T_mix,mix,0.91,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,0.13563940534783114,0.10464527788932347
+disde,covertype,0,T4_swap,relationship,1.15,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,204.95977084831043,0.4556776824857818
+disde,covertype,0,T_saturate,region,0.84,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,0.010179823119212426,0.17817568763403135
+disde,covertype,0,T_form,variation,0.93,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,0.4269975112170777,0.07909206972309792
+disde,covertype,0,U_unit,unit,0.92,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,raw,1096005.8140830342,1148.9057456060157

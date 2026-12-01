@@ -1,0 +1,196 @@
+case,source,kind,truth,ours,graphs_only,seconds,dci_seconds
+syn_same_0,synthetic,same,same information,same information,-,0.16,4.03
+syn_same_1,synthetic,same,same information,-,-,0.11,0.55
+syn_same_2,synthetic,same,same information,same information,-,0.15,0.58
+syn_same_3,synthetic,same,same information,-,-,0.12,0.55
+syn_same_4,synthetic,same,same information,same information,-,0.14,0.57
+syn_same_5,synthetic,same,same information,same information,-,0.14,0.57
+syn_mix_0,synthetic,mix,-,-,-,0.11,0.56
+syn_mix_1,synthetic,mix,-,-,-,0.11,0.56
+syn_mix_2,synthetic,mix,-,-,-,0.11,0.56
+syn_mix_3,synthetic,mix,-,-,-,0.12,0.58
+syn_mix_4,synthetic,mix,-,same information,-,0.14,0.57
+syn_mix_5,synthetic,mix,-,-,-,0.11,0.53
+syn_region_0,synthetic,region,-,-,-,0.12,0.6
+syn_region_1,synthetic,region,-,-,-,0.11,0.61
+syn_region_2,synthetic,region,-,-,-,0.11,0.6
+syn_region_3,synthetic,region,-,-,-,0.12,0.61
+syn_region_4,synthetic,region,-,-,-,0.11,0.61
+syn_region_5,synthetic,region,-,-,-,0.12,0.66
+syn_apart_0,synthetic,apart,-,-,-,0.12,0.61
+syn_apart_1,synthetic,apart,-,-,-,0.15,0.61
+syn_apart_2,synthetic,apart,-,-,-,0.12,0.62
+syn_apart_3,synthetic,apart,-,-,-,0.12,0.61
+syn_apart_4,synthetic,apart,-,-,-,0.12,0.62
+syn_apart_5,synthetic,apart,-,-,-,0.15,0.6
+syn_apart_variation_0,synthetic,apart variation,-,-,-,0.14,0.61
+syn_apart_variation_1,synthetic,apart variation,-,-,-,0.12,0.6
+syn_apart_variation_2,synthetic,apart variation,-,-,-,0.16,0.62
+syn_apart_variation_3,synthetic,apart variation,-,-,-,0.12,0.61
+syn_apart_variation_4,synthetic,apart variation,-,-,-,0.17,0.62
+syn_apart_variation_5,synthetic,apart variation,-,-,-,0.14,0.62
+syn_apart_reversed_0,synthetic,apart reversed,-,-,-,0.13,0.61
+syn_apart_reversed_1,synthetic,apart reversed,-,-,-,0.12,0.62
+syn_apart_reversed_2,synthetic,apart reversed,-,-,-,0.12,0.61
+syn_apart_reversed_3,synthetic,apart reversed,-,-,-,0.12,0.64
+syn_apart_reversed_4,synthetic,apart reversed,-,-,-,0.13,0.64
+syn_apart_reversed_5,synthetic,apart reversed,-,-,-,0.14,0.66
+syn_variation_0,synthetic,variation,-,-,-,0.12,0.63
+syn_variation_1,synthetic,variation,-,-,-,0.11,0.63
+syn_variation_2,synthetic,variation,-,-,-,0.11,0.63
+syn_variation_3,synthetic,variation,-,-,-,0.11,0.62
+syn_variation_4,synthetic,variation,-,-,-,0.13,0.63
+syn_variation_5,synthetic,variation,-,-,-,0.13,0.64
+syn_relationship_0,synthetic,relationship,-,-,-,0.11,0.63
+syn_relationship_1,synthetic,relationship,-,-,-,0.12,0.62
+syn_relationship_2,synthetic,relationship,-,-,-,0.11,0.62
+syn_relationship_3,synthetic,relationship,-,-,-,0.12,0.63
+syn_relationship_4,synthetic,relationship,-,-,-,0.11,0.64
+syn_relationship_5,synthetic,relationship,-,-,-,0.11,0.64
+syn_lost_0,synthetic,lost,-,-,-,0.12,0.65
+syn_lost_1,synthetic,lost,-,-,-,0.12,0.62
+syn_lost_2,synthetic,lost,-,-,-,0.2,0.74
+syn_lost_3,synthetic,lost,-,-,-,0.12,0.63
+syn_lost_4,synthetic,lost,-,-,-,0.13,0.62
+syn_lost_5,synthetic,lost,-,-,-,0.12,0.87
+syn_none_0,synthetic,none,no information,no information,no information,0.12,
+syn_none_1,synthetic,none,no information,no information,no information,0.11,
+syn_none_2,synthetic,none,no information,no information,no information,0.11,
+syn_none_3,synthetic,none,no information,no information,no information,0.1,
+syn_none_4,synthetic,none,no information,no information,no information,0.1,
+syn_none_5,synthetic,none,no information,no information,no information,0.1,
+syn_same_dataset_0,synthetic,same dataset,same dataset,-,-,0.12,0.11
+syn_same_dataset_1,synthetic,same dataset,same dataset,-,-,0.12,0.11
+syn_same_dataset_2,synthetic,same dataset,same dataset,same dataset,-,0.16,0.11
+syn_same_dataset_3,synthetic,same dataset,same dataset,-,-,0.12,0.12
+syn_same_dataset_4,synthetic,same dataset,same dataset,same dataset,-,0.16,0.11
+syn_same_dataset_5,synthetic,same dataset,same dataset,same dataset,-,0.16,0.11
+bn_alarm_mix_0,bnlearn,bn mix,-,-,-,0.1,
+bn_alarm_mix_1,bnlearn,bn mix,-,-,-,0.11,
+bn_alarm_none_0,bnlearn,none,no information,-,-,0.09,
+bn_alarm_none_1,bnlearn,none,no information,-,-,0.09,
+bn_alarm_region_0,bnlearn,bn region,-,-,-,0.1,
+bn_alarm_region_1,bnlearn,bn region,-,-,-,0.1,
+bn_alarm_relationship_0,bnlearn,bn relationship,-,-,-,0.1,
+bn_alarm_relationship_0_lost,bnlearn,bn lost,-,-,-,0.11,
+bn_alarm_relationship_1,bnlearn,bn relationship,-,-,-,0.1,
+bn_alarm_relationship_1_lost,bnlearn,bn lost,-,-,-,0.1,
+bn_alarm_same_0,bnlearn,same,same information,same information,-,0.11,
+bn_alarm_same_0_copy,bnlearn,same dataset,same dataset,same dataset,-,0.12,
+bn_alarm_same_1,bnlearn,same,same information,-,-,0.1,
+bn_alarm_variation_0,bnlearn,bn variation,-,-,-,0.09,
+bn_alarm_variation_1,bnlearn,bn variation,-,-,-,0.1,
+bn_asia_mix_0,bnlearn,bn mix,-,-,-,0.06,
+bn_asia_mix_1,bnlearn,bn mix,-,-,-,0.06,
+bn_asia_none_0,bnlearn,none,no information,-,-,0.06,
+bn_asia_none_1,bnlearn,none,no information,-,-,0.06,
+bn_asia_region_0,bnlearn,bn region,-,-,-,0.06,
+bn_asia_region_1,bnlearn,bn region,-,-,-,0.06,
+bn_asia_relationship_0,bnlearn,bn relationship,-,-,-,0.06,
+bn_asia_relationship_0_lost,bnlearn,bn lost,-,-,-,0.06,
+bn_asia_relationship_1,bnlearn,bn relationship,-,-,-,0.06,
+bn_asia_relationship_1_lost,bnlearn,bn lost,-,-,-,0.06,
+bn_asia_same_0,bnlearn,same,same information,-,-,0.06,
+bn_asia_same_0_copy,bnlearn,same dataset,same dataset,-,-,0.06,
+bn_asia_same_1,bnlearn,same,same information,-,-,0.06,
+bn_asia_variation_0,bnlearn,bn variation,-,-,-,0.06,
+bn_asia_variation_1,bnlearn,bn variation,-,-,-,0.06,
+bn_child_mix_0,bnlearn,bn mix,-,-,-,0.1,
+bn_child_mix_1,bnlearn,bn mix,-,-,-,0.11,
+bn_child_none_0,bnlearn,none,no information,no information,no information,0.07,
+bn_child_none_1,bnlearn,none,no information,no information,no information,0.08,
+bn_child_region_0,bnlearn,bn region,-,-,-,0.08,
+bn_child_region_1,bnlearn,bn region,-,-,-,0.09,
+bn_child_relationship_0,bnlearn,bn relationship,-,-,-,0.09,
+bn_child_relationship_0_lost,bnlearn,bn lost,-,-,-,0.09,
+bn_child_relationship_1,bnlearn,bn relationship,-,-,-,0.08,
+bn_child_relationship_1_lost,bnlearn,bn lost,-,-,-,0.08,
+bn_child_same_0,bnlearn,same,same information,-,-,0.09,
+bn_child_same_0_copy,bnlearn,same dataset,same dataset,same dataset,-,0.09,
+bn_child_same_1,bnlearn,same,same information,same information,-,0.11,
+bn_child_variation_0,bnlearn,bn variation,-,-,-,0.09,
+bn_child_variation_1,bnlearn,bn variation,-,-,-,0.1,
+bn_insurance_mix_0,bnlearn,bn mix,-,-,-,0.1,
+bn_insurance_mix_1,bnlearn,bn mix,-,-,-,0.11,
+bn_insurance_none_0,bnlearn,none,no information,no information,no information,0.08,
+bn_insurance_none_1,bnlearn,none,no information,no information,no information,0.08,
+bn_insurance_region_0,bnlearn,bn region,-,-,-,0.1,
+bn_insurance_region_1,bnlearn,bn region,-,-,-,0.09,
+bn_insurance_relationship_0,bnlearn,bn relationship,-,-,-,0.09,
+bn_insurance_relationship_0_lost,bnlearn,bn lost,-,-,-,0.09,
+bn_insurance_relationship_1,bnlearn,bn relationship,-,-,-,0.19,
+bn_insurance_relationship_1_lost,bnlearn,bn lost,-,-,-,0.18,
+bn_insurance_same_0,bnlearn,same,same information,-,-,0.1,
+bn_insurance_same_0_copy,bnlearn,same dataset,same dataset,-,-,0.1,
+bn_insurance_same_1,bnlearn,same,same information,same information,-,0.1,
+bn_insurance_variation_0,bnlearn,bn variation,-,-,-,0.1,
+bn_insurance_variation_1,bnlearn,bn variation,-,-,-,0.09,
+bn_sachs_mix_0,bnlearn,bn mix,-,-,-,0.07,
+bn_sachs_mix_1,bnlearn,bn mix,-,-,-,0.02,
+bn_sachs_none_0,bnlearn,none,no information,no information,no information,0.08,
+bn_sachs_none_1,bnlearn,none,no information,no information,no information,0.05,
+bn_sachs_region_0,bnlearn,bn region,-,-,-,0.07,
+bn_sachs_region_1,bnlearn,bn region,-,same information,-,0.02,
+bn_sachs_relationship_0,bnlearn,bn relationship,-,-,-,0.02,
+bn_sachs_relationship_0_lost,bnlearn,bn lost,-,no information,no information,0.02,
+bn_sachs_relationship_1,bnlearn,bn relationship,-,-,-,0.07,
+bn_sachs_relationship_1_lost,bnlearn,bn lost,-,same information,-,0.07,
+bn_sachs_same_0,bnlearn,same,same information,same information,-,0.08,
+bn_sachs_same_0_copy,bnlearn,same dataset,same dataset,same dataset,-,0.08,
+bn_sachs_same_1,bnlearn,same,same information,same information,-,0.07,
+bn_sachs_variation_0,bnlearn,bn variation,-,same information,-,0.07,
+bn_sachs_variation_1,bnlearn,bn variation,-,same information,-,0.07,
+cadrift_none_0,cadrift,cadrift none,same information,-,-,0.22,0.73
+cadrift_none_1,cadrift,cadrift none,same information,same information,-,0.26,0.73
+cadrift_none_10,cadrift,cadrift none,same information,-,-,0.18,0.72
+cadrift_none_11,cadrift,cadrift none,same information,-,-,0.2,0.72
+cadrift_none_12,cadrift,cadrift none,same information,same information,-,0.23,0.85
+cadrift_none_13,cadrift,cadrift none,same information,-,-,0.15,0.64
+cadrift_none_15,cadrift,cadrift none,same information,-,-,0.2,0.71
+cadrift_none_16,cadrift,cadrift none,same information,same information,-,0.23,0.68
+cadrift_none_17,cadrift,cadrift none,same information,-,-,0.19,0.71
+cadrift_none_19,cadrift,cadrift none,same information,-,-,0.16,0.75
+cadrift_none_3,cadrift,cadrift none,same information,-,-,0.18,0.71
+cadrift_none_4,cadrift,cadrift none,same information,-,-,0.18,0.71
+cadrift_none_5,cadrift,cadrift none,same information,same information,-,0.21,0.7
+cadrift_none_6,cadrift,cadrift none,same information,same information,-,0.21,0.0
+cadrift_real_0,cadrift,real,-,-,-,0.19,0.76
+cadrift_real_1,cadrift,real,-,-,-,0.19,0.74
+cadrift_real_10,cadrift,real,-,-,-,0.17,0.72
+cadrift_real_11,cadrift,real,-,-,-,0.19,0.75
+cadrift_real_12,cadrift,real,-,-,-,0.19,0.77
+cadrift_real_13,cadrift,real,-,-,-,0.16,0.7
+cadrift_real_15,cadrift,real,-,-,-,0.2,0.76
+cadrift_real_16,cadrift,real,-,-,-,0.2,0.8
+cadrift_real_17,cadrift,real,-,-,-,0.2,0.77
+cadrift_real_19,cadrift,real,-,-,-,0.17,0.81
+cadrift_real_3,cadrift,real,-,-,-,0.18,0.76
+cadrift_real_4,cadrift,real,-,-,-,0.2,0.73
+cadrift_real_5,cadrift,real,-,-,-,0.18,0.73
+cadrift_real_6,cadrift,real,-,-,-,0.18,0.0
+cadrift_severe_0,cadrift,severe,-,-,-,0.19,0.9
+cadrift_severe_1,cadrift,severe,-,same information,-,0.29,0.72
+cadrift_severe_10,cadrift,severe,-,-,-,0.17,0.71
+cadrift_severe_11,cadrift,severe,-,-,-,0.2,0.71
+cadrift_severe_12,cadrift,severe,-,-,-,0.19,0.76
+cadrift_severe_16,cadrift,severe,-,-,-,0.19,0.7
+cadrift_severe_17,cadrift,severe,-,-,-,0.19,0.72
+cadrift_severe_19,cadrift,severe,-,-,-,0.19,0.73
+cadrift_severe_3,cadrift,severe,-,-,-,0.19,0.72
+cadrift_severe_4,cadrift,severe,-,-,-,0.19,0.71
+cadrift_severe_5,cadrift,severe,-,-,-,0.18,0.73
+cadrift_severe_6,cadrift,severe,-,-,-,0.18,0.0
+cadrift_virtual_0,cadrift,virtual,-,-,-,0.2,0.72
+cadrift_virtual_1,cadrift,virtual,-,-,-,0.21,0.75
+cadrift_virtual_10,cadrift,virtual,-,-,-,0.18,0.74
+cadrift_virtual_11,cadrift,virtual,-,-,-,0.21,0.72
+cadrift_virtual_12,cadrift,virtual,-,same information,-,0.23,0.72
+cadrift_virtual_13,cadrift,virtual,-,-,-,0.16,0.71
+cadrift_virtual_15,cadrift,virtual,-,-,-,0.2,0.75
+cadrift_virtual_16,cadrift,virtual,-,-,-,0.19,0.79
+cadrift_virtual_17,cadrift,virtual,-,-,-,0.2,0.77
+cadrift_virtual_19,cadrift,virtual,-,-,-,0.18,0.72
+cadrift_virtual_3,cadrift,virtual,-,same information,-,0.23,0.79
+cadrift_virtual_4,cadrift,virtual,-,-,-,0.2,0.79
+cadrift_virtual_5,cadrift,virtual,-,-,-,0.19,0.81
+cadrift_virtual_6,cadrift,virtual,-,-,-,0.17,0.0

@@ -1,0 +1,5 @@
+{'network': 'asia', 'method': 'DIADA V2 exact', 'seconds': 0.173, 'edges': 15, 'dep_precision': 1.0, 'dep_recall_strong': 0.933, 'link_precision': 0.533, 'link_recall': 1.0, 'link_f1': 0.696}
+{'network': 'sachs', 'method': 'DIADA V2 exact', 'seconds': 0.394, 'edges': 16, 'dep_precision': 1.0, 'dep_recall_strong': 0.571, 'link_precision': 0.75, 'link_recall': 0.706, 'link_f1': 0.727}
+{'network': 'child', 'method': 'DIADA V2 exact', 'seconds': 1.338, 'edges': 57, 'dep_precision': 1.0, 'dep_recall_strong': 0.703, 'link_precision': 0.386, 'link_recall': 0.88, 'link_f1': 0.537}
+{'network': 'insurance', 'method': 'DIADA V2 exact', 'seconds': 3.661, 'edges': 105, 'dep_precision': 1.0, 'dep_recall_strong': 0.655, 'link_precision': 0.324, 'link_recall': 0.654, 'link_f1': 0.433}
+{'network': 'alarm', 'method': 'DIADA V2 exact', 'seconds': 8.478, 'edges': 186, 'dep_precision': 0.935, 'dep_recall_strong': 0.791, 'link_precision': 0.242, 'link_recall': 0.978, 'link_f1': 0.388}

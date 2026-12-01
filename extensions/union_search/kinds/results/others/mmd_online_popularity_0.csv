@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+mmd,online_popularity,0,T1,same,12.9,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,same
+mmd,online_popularity,0,T1_small,same,5.81,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T2,region,12.48,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T2_nolap,region_unverifiable,12.48,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T3_level,variation,12.16,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T3_slope,variation,12.34,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,same
+mmd,online_popularity,0,T3_flip,variation,12.2,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T3_weak,variation,12.26,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,same
+mmd,online_popularity,0,T4_blend,relationship,12.24,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T4_add,relationship,12.16,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T5,none,12.44,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T_mix,mix,12.7,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T4_swap,relationship,12.24,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T_saturate,region,10.25,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,T_form,variation,9.81,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs
+mmd,online_popularity,0,U_unit,unit,9.44,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs

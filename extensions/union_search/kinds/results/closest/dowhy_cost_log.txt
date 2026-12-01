@@ -1,0 +1,4 @@
+{'method': 'dowhy', 'grows': 'rows', 'columns': 10, 'rows_each': 500, 'seconds': 161.8, 'answer': 'c9'}
+{'method': 'dowhy', 'grows': 'rows', 'columns': 10, 'rows_each': 1000, 'seconds': 240, 'answer': 'timeout'}
+{'method': 'dowhy', 'grows': 'columns', 'columns': 5, 'rows_each': 2000, 'seconds': 132.9, 'answer': 'c4'}
+{'method': 'dowhy', 'grows': 'columns', 'columns': 10, 'rows_each': 2000, 'seconds': 240, 'answer': 'timeout'}

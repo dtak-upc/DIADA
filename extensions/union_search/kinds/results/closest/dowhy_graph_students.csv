@@ -1,0 +1,19 @@
+table,candidate,truth,setup,target,y,seconds,changed,y_flagged,top,top_kl,kl_of_y,nodes_seen,detail
+students,T1,same,right,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),69.8,,False,Course,0.0,0.0,4.0,
+students,T1,same,reversed,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),23.2,Course,False,Curricular units 1st sem (grade),-0.015253533565536163,0.009121517448419752,4.0,
+students,T1,same,other_target,Previous qualification,Curricular units 2nd sem (grade),82.8,,False,Admission grade,0.0,,6.0,
+students,T2,region,right,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),26.5,Curricular units 1st sem (grade)+Father's occupation,False,Curricular units 1st sem (grade),0.7374540366598666,-0.05081402714240753,4.0,
+students,T2,region,reversed,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),27.1,Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),True,Curricular units 1st sem (grade),2.994953899136423,0.26163553036273646,4.0,
+students,T2,region,other_target,Previous qualification,Curricular units 2nd sem (grade),53.7,Admission grade+Application mode+Curricular units 1st sem (grade),False,Application mode,0.011788926185542259,,6.0,
+students,T3_level,variation,right,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),25.0,Course+Curricular units 2nd sem (grade),True,Curricular units 2nd sem (grade),1.9381008713178862,1.9381008713178862,4.0,
+students,T3_level,variation,reversed,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),29.9,Curricular units 2nd sem (grade),True,Curricular units 2nd sem (grade),0.23925790596723698,0.23925790596723698,4.0,
+students,T3_level,variation,other_target,Previous qualification,Curricular units 2nd sem (grade),61.6,error,,,,,,"UFuncTypeError(<ufunc 'add'>, 'same_kind', dtype('float64'), dtype('int64'), 2)"
+students,T3_flip,variation,right,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),26.5,Curricular units 2nd sem (grade),True,Curricular units 2nd sem (grade),0.39136005886242764,0.39136005886242764,4.0,
+students,T3_flip,variation,reversed,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),27.1,Course+Curricular units 1st sem (grade),False,Curricular units 1st sem (grade),0.10570741244893986,0.06432137194080294,4.0,
+students,T3_flip,variation,other_target,Previous qualification,Curricular units 2nd sem (grade),62.9,,False,Course,0.018708004948071743,,6.0,
+students,T4_blend,relationship,right,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),29.9,Course+Curricular units 2nd sem (grade),True,Curricular units 2nd sem (grade),0.08217580246980544,0.08217580246980544,4.0,
+students,T4_blend,relationship,reversed,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),25.4,Course+Curricular units 1st sem (grade),False,Curricular units 1st sem (grade),0.4207366767452903,-0.05274722857807688,4.0,
+students,T4_blend,relationship,other_target,Previous qualification,Curricular units 2nd sem (grade),53.7,error,,,,,,"UFuncTypeError(<ufunc 'add'>, 'same_kind', dtype('float64'), dtype('int64'), 2)"
+students,T5,none,right,Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),27.0,Course+Curricular units 2nd sem (grade),True,Curricular units 2nd sem (grade),0.06306663947222865,0.06306663947222865,4.0,
+students,T5,none,reversed,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),28.0,Course+Curricular units 1st sem (grade),False,Curricular units 1st sem (grade),0.23068942805847925,0.07841208255022013,4.0,
+students,T5,none,other_target,Previous qualification,Curricular units 2nd sem (grade),58.0,Course+Previous qualification,False,Previous qualification,0.07009210587893143,,6.0,

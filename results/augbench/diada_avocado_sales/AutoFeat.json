@@ -1,0 +1,51 @@
+{
+ "offline_s": 3.648641151999982,
+ "params": {
+  "join_paths_df_path": "/q/diada_avocado_sales/jp_autofeat.csv",
+  "base_node_id": "diada_avocado_sales.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "AveragePrice",
+  "features": [],
+  "data_lake_path": "/lakes/diada_avocado_sales",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "regression"
+ },
+ "online_s": 5.918175966000035,
+ "materialize_s": 0.8234377259996108,
+ "wall_s": 6.746193402999779,
+ "plan": [
+  "type",
+  "4225",
+  "day",
+  "4770",
+  "Total Bags_shuffled_1",
+  "month_shuffled_2",
+  "4046",
+  "Small Bags",
+  "Total Bags",
+  "month",
+  "Total Volume",
+  "year",
+  "Total Volume_shuffled_2",
+  "Large Bags"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "type",
+  "4225",
+  "day",
+  "4770",
+  "Total Bags_shuffled_1",
+  "month_shuffled_2",
+  "4046",
+  "Small Bags",
+  "Total Bags",
+  "month",
+  "Total Volume",
+  "year",
+  "Total Volume_shuffled_2",
+  "Large Bags"
+ ]
+}

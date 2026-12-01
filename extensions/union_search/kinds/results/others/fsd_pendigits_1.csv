@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,pendigits,1,T1,same,15.89,,input6,input8,input5,same
+fsd,pendigits,1,T1_small,same,15.47,,input6,input8,input5,same
+fsd,pendigits,1,T2,region,15.59,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T2_nolap,region_unverifiable,15.47,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T3_level,variation,15.45,input6+input8+input13+input3+input12+class+input4+input9,input6,input8,input5,differs
+fsd,pendigits,1,T3_slope,variation,15.56,input6+input8+input3+class+input4+input9,input6,input8,input5,differs
+fsd,pendigits,1,T3_flip,variation,15.85,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T3_weak,variation,15.44,input6+input8+input13+input3+input12+class+input4+input9,input6,input8,input5,differs
+fsd,pendigits,1,T4_blend,relationship,16.04,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T4_add,relationship,15.87,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T5,none,17.05,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T_mix,mix,16.23,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T4_swap,relationship,15.71,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T_saturate,region,15.41,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,1,T_form,variation,16.15,input6+input8+input13+input3+input5,input6,input8,input5,differs
+fsd,pendigits,1,U_unit,unit,16.65,input6+input8+input2+input13+input3+input12+class+input4+input9,input6,input8,input5,differs

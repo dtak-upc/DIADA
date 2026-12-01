@@ -1,0 +1,11 @@
+method,n_features,accuracy,f1_weighted,fit_seconds,columns
+base only (query table),4,0.5061,0.35450823444427704,0.28761979999762843,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33
+base + every lake column,16,0.6099,0.6098444481414057,0.6127747999998974,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33 Soil_Type8 Soil_Type25 Hillshade_3pm Soil_Type7 Soil_Type27 Wilderness_Area1 Aspect Horizontal_Distance_To_Hydrology Soil_Type31 Soil_Type16 Soil_Type17 Wilderness_Area3
+base + Matryoshka,14,0.551,0.5503705405665369,0.4338833000001614,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33 Horizontal_Distance_To_Hydrology Soil_Type31 Wilderness_Area3 Wilderness_Area1 Soil_Type16 Soil_Type25 Soil_Type17 Soil_Type7 Soil_Type8 Soil_Type27
+base + DIADA C neighbours,4,0.5061,0.35450823444427704,0.29305099999692175,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33
+base + DIADA C component,4,0.5061,0.35450823444427704,0.2780306000022392,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33
+base + G-test neighbours,10,0.5992,0.5992142371956288,0.6387671000011323,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33 Aspect Hillshade_3pm Horizontal_Distance_To_Hydrology Soil_Type16 Soil_Type31 Wilderness_Area3
+base + DIADA D neighbours,11,0.5352,0.5327454510415152,0.4133397000005061,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33 Horizontal_Distance_To_Hydrology Soil_Type16 Soil_Type17 Soil_Type25 Soil_Type27 Soil_Type7 Soil_Type8
+base + DIADA D component,16,0.6101,0.6100985376465072,0.6055809999998019,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33 Aspect Hillshade_3pm Horizontal_Distance_To_Hydrology Soil_Type16 Soil_Type17 Soil_Type25 Soil_Type27 Soil_Type31 Soil_Type7 Soil_Type8 Wilderness_Area1 Wilderness_Area3
+base + DIADA E neighbours,9,0.5348,0.5321904119326905,0.37601940000240575,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33 Horizontal_Distance_To_Hydrology Soil_Type16 Soil_Type17 Soil_Type25 Soil_Type8
+base + DIADA E component,16,0.6101,0.6100985376465072,0.5930000000007567,Soil_Type20 Soil_Type36 Soil_Type32 Soil_Type33 Aspect Hillshade_3pm Horizontal_Distance_To_Hydrology Soil_Type16 Soil_Type17 Soil_Type25 Soil_Type27 Soil_Type31 Soil_Type7 Soil_Type8 Wilderness_Area1 Wilderness_Area3

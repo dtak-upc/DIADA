@@ -1,0 +1,2 @@
+miniboone_0 {'cdm': 1.14, 'salesforce': 0.0, 'stablerca': 0.5}
+students_0 {'cdm': 0.85, 'salesforce': 4.15, 'stablerca': 0.35}

@@ -1,0 +1,42 @@
+{
+ "offline_s": 2.931826583000202,
+ "discovery_s": 0.8610362740009805,
+ "materialize_s": 0.6836781010001687,
+ "label_s": 0.5343415760003154,
+ "compose_s": 1.336674658999982,
+ "online_s": 3.4157306100014466,
+ "edges": 1857,
+ "input_columns": 209,
+ "target_neighbours": [
+  "table_2_11.D470",
+  "table_2_6.D457",
+  "table_2_8.D189",
+  "table_3_13.D766",
+  "table_3_21.D221",
+  "table_3_21.D443",
+  "table_3_27.D202",
+  "table_3_27.D811",
+  "table_3_32.D35",
+  "table_3_32.D751",
+  "table_3_36.D449",
+  "table_3_37.D26",
+  "table_3_37.D31"
+ ],
+ "freyja_joins": 19,
+ "n_added": 13,
+ "added_columns": [
+  "table_2_11.D470",
+  "table_2_6.D457",
+  "table_2_8.D189",
+  "table_3_13.D766",
+  "table_3_21.D221",
+  "table_3_21.D443",
+  "table_3_27.D202",
+  "table_3_27.D811",
+  "table_3_32.D35",
+  "table_3_32.D751",
+  "table_3_36.D449",
+  "table_3_37.D26",
+  "table_3_37.D31"
+ ]
+}

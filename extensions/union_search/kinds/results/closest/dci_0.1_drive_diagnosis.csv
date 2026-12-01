@@ -1,0 +1,17 @@
+base,seed,candidate,truth,y,nodes,setting,answer,columns,seconds
+drive_diagnosis,0,T1,same,NUM17,,0.1,no_relation_change,,7.62
+drive_diagnosis,0,T1_small,same,NUM17,,0.1,no_relation_change,,1.31
+drive_diagnosis,0,T2,region,NUM17,,0.1,relationship,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,3.3
+drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,,0.1,relationship,NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,3.18
+drive_diagnosis,0,T3_level,variation,NUM17,,0.1,variation,NUM22+NUM23,2.93
+drive_diagnosis,0,T3_slope,variation,NUM17,,0.1,variation,NUM14+NUM17,2.83
+drive_diagnosis,0,T3_flip,variation,NUM17,,0.1,variation,NUM14+NUM17+NUM44,2.94
+drive_diagnosis,0,T3_weak,variation,NUM17,,0.1,variation,NUM14+NUM17+NUM44,2.96
+drive_diagnosis,0,T4_blend,relationship,NUM17,,0.1,relationship,NUM11+NUM17+NUM36,3.05
+drive_diagnosis,0,T4_add,relationship,NUM17,,0.1,relationship,NUM11+NUM17+NUM2+NUM4,3.14
+drive_diagnosis,0,T5,none,NUM17,,0.1,variation,NUM11+NUM14+NUM17+NUM2+NUM22+NUM23+NUM36+NUM4+NUM44,3.27
+drive_diagnosis,0,T_mix,mix,NUM17,,0.1,relationship,NUM11+NUM20+NUM36+NUM4+NUM44,3.06
+drive_diagnosis,0,T4_swap,relationship,NUM17,,0.1,relationship,NUM11+NUM14+NUM17+NUM2+NUM4,3.06
+drive_diagnosis,0,T_saturate,region,NUM17,,0.1,relationship,NUM11+NUM14+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,2.94
+drive_diagnosis,0,T_form,variation,NUM17,,0.1,no_relation_change,,2.62
+drive_diagnosis,0,U_unit,unit,NUM17,,0.1,variation,NUM14+NUM17+NUM2+NUM4+NUM44,2.7

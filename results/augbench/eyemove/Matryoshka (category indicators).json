@@ -1,0 +1,52 @@
+{
+ "offline_s": 15.541371901001185,
+ "online_s": 22.56716347300062,
+ "runtime_s": 21.112128841999947,
+ "plan": [
+  "table_2_5.csv.p2stfixation_median",
+  "table_1_3.csv.leavingpos_min",
+  "table_2_5.csv.landingpos_min",
+  "table_2_6.csv.titleno_min",
+  "table_1_3.csv.pupildiammax_min",
+  "table_1_3.csv.p1stfixation_median",
+  "table_1_1.csv.nextfixdur_min__0_4_1",
+  "table_2_6.csv.wordno_min",
+  "table_2_6.csv.nextwordregress_median",
+  "table_2_6.csv.regressdur_min",
+  "table_2_4.csv.pupildiamlag_min",
+  "table_1_1.csv.prevfixdur_min",
+  "table_1_1.csv.nextfixdur_min",
+  "table_1_2.csv.assgno_min",
+  "table_1_2.csv.firstpassfixdur_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 15,
+ "added_columns": [
+  "table_1_1.csv.nextfixdur_min",
+  "table_1_1.csv.nextfixdur_min__0_4_1",
+  "table_1_1.csv.prevfixdur_min",
+  "table_1_2.csv.assgno_min",
+  "table_1_2.csv.firstpassfixdur_min",
+  "table_1_3.csv.leavingpos_min",
+  "table_1_3.csv.pupildiammax_min",
+  "table_1_3.csv.p1stfixation_median",
+  "table_2_4.csv.pupildiamlag_min",
+  "table_2_5.csv.p2stfixation_median",
+  "table_2_5.csv.landingpos_min",
+  "table_2_6.csv.titleno_min",
+  "table_2_6.csv.wordno_min",
+  "table_2_6.csv.nextwordregress_median",
+  "table_2_6.csv.regressdur_min"
+ ]
+}

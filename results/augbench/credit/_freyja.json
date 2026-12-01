@@ -1,0 +1,69 @@
+{
+ "lake": "credit",
+ "profile_s": 0.3195216289996097,
+ "online_s": 0.35604025199972966,
+ "queries": 15,
+ "tables": 5,
+ "reached": 5,
+ "joins": [
+  {
+   "hop": 1,
+   "left_table": "query_credit",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_3",
+   "right_column": "Key_1_1",
+   "rank": 1,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_credit",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_4",
+   "right_column": "Key_1_1",
+   "rank": 2,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_credit",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_1",
+   "right_column": "Key_0_0",
+   "rank": 3,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_credit",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_2",
+   "right_column": "Key_1_2",
+   "rank": 4,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_credit",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_5",
+   "right_column": "Key_1_2",
+   "rank": 7,
+   "score": 0.661145495268229,
+   "right_unique": true
+  }
+ ],
+ "config": {
+  "top_k": 10,
+  "hops": 4,
+  "workers": 4,
+  "varchar_only": false,
+  "query_table": "key only",
+  "query_columns": "non-float, not the join column",
+  "model": "gradient_boosting_ne100_lr0.05_md3_ss0.8_msl10.pkl"
+ }
+}

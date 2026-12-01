@@ -254,7 +254,7 @@ class LIMA:
                 c[2] += n_batch
                 self.node[key] = Beta(1 + c[0], 1 + c[1])
                 self.edge[(frozenset(), (cp, p))][0] = Beta(1 + c[0], 1 + c[1])  # the root edge: the same counts
-                if self.node[key].grad > self.min_grad:
+                if self.still_sampling(key, c):
                     keep.append((cp, p))
             active = keep
             if not active:
@@ -262,6 +262,10 @@ class LIMA:
         for key, (xs, ys) in kept.items():
             self.tps[key] = (np.concatenate(xs) if xs else np.empty(0, np.int32),
                              np.concatenate(ys) if ys else np.empty(0, np.int32), counts[key][2])
+
+    def still_sampling(self, key: frozenset, counts: list) -> bool:
+        """whether a predicate keeps counting batches (counts: matched, not matched, pairs); the jar's rule"""
+        return self.node[key].grad > self.min_grad
 
     def explorable(self, pattern: frozenset, new) -> bool:
         """Scheduler.exploreNode"""

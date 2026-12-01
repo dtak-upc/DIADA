@@ -1,0 +1,21 @@
+{
+ "offline_s": 12.902411113000198,
+ "online_s": 300.6971826930003,
+ "materialize_s": 0.0,
+ "plan": [
+  "entropy_Density",
+  "std_fie"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.44684154166346124,
+  "join_paths": 1
+ },
+ "n_added": 2,
+ "added_columns": [
+  "entropy_Density",
+  "std_fie"
+ ]
+}

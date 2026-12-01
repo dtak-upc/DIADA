@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+dci,covertype,1,T1,same,0.21,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T1_small,same,0.64,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T2,region,1.5,Aspect+Hillshade_9am+Hillshade_Noon+Slope,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,1,T2_nolap,region_unverifiable,1.42,Aspect+Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Slope,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,1,T3_level,variation,1.29,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T3_slope,variation,0.2,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T3_flip,variation,1.11,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T3_weak,variation,0.24,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T4_blend,relationship,0.2,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T4_add,relationship,0.2,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T5,none,0.22,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T_mix,mix,1.22,Hillshade_3pm+Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,1,T4_swap,relationship,0.21,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,T_saturate,region,1.58,Aspect+Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Horizontal_Distance_To_Hydrology+Slope+class,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation
+dci,covertype,1,T_form,variation,0.22,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change
+dci,covertype,1,U_unit,unit,1.34,Aspect+Hillshade_3pm+Hillshade_9am+Hillshade_Noon,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,variation

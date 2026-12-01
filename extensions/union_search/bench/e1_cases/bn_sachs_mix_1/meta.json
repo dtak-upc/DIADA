@@ -1,0 +1,1 @@
+{"source": "bnlearn", "base": "bn_sachs", "seed": 1, "x": "Plcg", "y": "Plcg", "w": "", "nodes": ["Plcg"], "candidates": {"t": "mix"}, "columns": ["Plcg", "PIP2", "PIP3"], "graphs": {"t": [["Plcg", "PIP2"], ["Plcg", "PIP3"], ["PIP2", "PIP3"]]}}

@@ -1,0 +1,21 @@
+dataset,features,n,real,injected,logistic,boosting
+jannis,no column (majority class),0,0,0,0.5,0.5
+jannis,all columns,206,54,152,0.7276,0.7841
+jannis,real columns only,54,54,0,0.7286,0.788
+jannis,DIADA V0: target's neighbours,11,11,0,0.7224,0.7619
+jannis,DIADA V1 (two-sided): target's neighbours,11,11,0,0.7224,0.7619
+jannis,DIADA V1.cmi_exact: target's neighbours,6,6,0,0.7207,0.7448
+jannis,DIADA V1.cmi_exact (90%): target's neighbours,9,9,0,0.7223,0.7578
+jannis,DIADA V0 + PC-stable max1: target's neighbours,11,11,0,0.7224,0.7619
+jannis,PC-stable max1: target's neighbours,27,27,0,0.7291,0.7938
+jannis,G-test level 1: target's neighbours,27,27,0,0.7291,0.7938
+students,no column (majority class),0,0,0,0.4993,0.4993
+students,all columns,120,31,89,0.7416,0.7622
+students,real columns only,31,31,0,0.767,0.7751
+students,DIADA V0: target's neighbours,12,12,0,0.7455,0.7561
+students,DIADA V1 (two-sided): target's neighbours,12,12,0,0.7455,0.7561
+students,DIADA V1.cmi_exact: target's neighbours,9,9,0,0.7389,0.7509
+students,DIADA V1.cmi_exact (90%): target's neighbours,10,10,0,0.7414,0.7518
+students,DIADA V0 + PC-stable max1: target's neighbours,11,11,0,0.7455,0.7552
+students,PC-stable max1: target's neighbours,17,17,0,0.7661,0.7588
+students,G-test level 1: target's neighbours,18,18,0,0.7638,0.7627

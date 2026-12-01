@@ -1,0 +1,6 @@
+v3 frozen before the comparison run 2026-11-02T16:56:09Z
+298b69bf20d44bb3b2daea38cf048a2cc3eb540fd1a3b08c2b4e11ae7672d259 *method.py
+3ced7cfe3d618c9cfcf19280c2a6094b70904ab31131518b55086fa442405cd9 *generate.py
+a4252e13d933bc65a5149b36ca3a96eb3eabd71fe48ef88403dd7cda93d9bf62 *others.py
+38:CFG = dict(EPS=0.02, RHO=0.25, MIN_SHARE=0.2, MIN_ROWS=100, MIN_OVERLAP=0.05, NO_INFO=0.1, REPS=30, FINE=20, ALIVE_SD=5, EXTENDS=0.01)
+v3 = v2 plus the mix rule. New candidates (T_mix, T4_swap, T_saturate, T_form, U_unit) never run on any table except flats seed 0 in the pilot. All tables have been seen by v2 tuning or its hold-out; the hold-out tables were not used for tuning.

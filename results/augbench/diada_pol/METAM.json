@@ -1,0 +1,27 @@
+{
+ "offline_s": 3.276501374999498,
+ "online_s": 301.0889565509997,
+ "materialize_s": 0.0,
+ "plan": [
+  "noise_numeric_1",
+  "f6_shuffled_1",
+  "f13_shuffled_1",
+  "f14_shuffled_2",
+  "f19_shuffled_2"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": -0.4574062524367617,
+  "join_paths": 1
+ },
+ "n_added": 5,
+ "added_columns": [
+  "noise_numeric_1",
+  "f6_shuffled_1",
+  "f13_shuffled_1",
+  "f14_shuffled_2",
+  "f19_shuffled_2"
+ ]
+}

@@ -1,0 +1,97 @@
+method,base,seed,candidate,truth,y,x,w,seconds,answer,columns,detail
+cdm,miniboone,0,T1,same,ParticleID_15,ParticleID_16,ParticleID_10,0.91,same,,"0 columns, 0 pairs"
+salesforce,miniboone,0,T1,same,ParticleID_15,ParticleID_16,ParticleID_10,181.59,timeout,,no answer in 180 s
+stablerca,miniboone,0,T1,same,ParticleID_15,ParticleID_16,ParticleID_10,1.54,differs,ParticleID_2,{'ParticleID_2': 1.04}
+cdm,miniboone,0,T1_small,same,ParticleID_15,ParticleID_16,ParticleID_10,1.09,same,,"0 columns, 0 pairs"
+salesforce,miniboone,0,T1_small,same,ParticleID_15,ParticleID_16,ParticleID_10,181.82,timeout,,no answer in 180 s
+stablerca,miniboone,0,T1_small,same,ParticleID_15,ParticleID_16,ParticleID_10,0.02,same,,{}
+cdm,miniboone,0,T2,region,ParticleID_15,ParticleID_16,ParticleID_10,1.94,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"9 columns, 36 pairs"
+salesforce,miniboone,0,T2,region,ParticleID_15,ParticleID_16,ParticleID_10,182.04,timeout,,no answer in 180 s
+stablerca,miniboone,0,T2,region,ParticleID_15,ParticleID_16,ParticleID_10,7.96,differs,ParticleID_15+ParticleID_2,"{'ParticleID_16': 0.42, 'ParticleID_15': 2.44, 'ParticleID_23': 0.21, 'ParticleID_10': 0.02, 'ParticleID_36': 0.02, 'ParticleID_3': 0.08, 'ParticleID_"
+cdm,miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,ParticleID_16,ParticleID_10,2.32,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"10 columns, 36 pairs"
+salesforce,miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,ParticleID_16,ParticleID_10,5.6,differs,ParticleID_15+ParticleID_22+ParticleID_2,"{'ParticleID_16': 0.61, 'ParticleID_15': 24.54, 'ParticleID_23': 0.09, 'ParticleID_10': 0.75, 'ParticleID_36': 0.65, 'ParticleID_3': 0.14, 'ParticleID"
+cdm,miniboone,0,T3_level,variation,ParticleID_15,ParticleID_16,ParticleID_10,1.17,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22+ParticleID_3,"1 columns, 5 pairs"
+salesforce,miniboone,0,T3_level,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T3_level,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.99,differs,ParticleID_15,"{'ParticleID_15': 0.73, 'ParticleID_2': 1.1}"
+cdm,miniboone,0,T3_slope,variation,ParticleID_15,ParticleID_16,ParticleID_10,1.15,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"1 columns, 9 pairs"
+salesforce,miniboone,0,T3_slope,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T3_slope,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.49,differs,ParticleID_15,{'ParticleID_15': 290601.97}
+cdm,miniboone,0,T3_flip,variation,ParticleID_15,ParticleID_16,ParticleID_10,1.14,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3,"0 columns, 7 pairs"
+salesforce,miniboone,0,T3_flip,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T3_flip,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.02,same,,{}
+cdm,miniboone,0,T3_weak,variation,ParticleID_15,ParticleID_16,ParticleID_10,1.04,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22,"0 columns, 4 pairs"
+salesforce,miniboone,0,T3_weak,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T3_weak,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.01,same,,{}
+cdm,miniboone,0,T4_blend,relationship,ParticleID_15,ParticleID_16,ParticleID_10,1.08,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3,"0 columns, 7 pairs"
+salesforce,miniboone,0,T4_blend,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T4_blend,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.02,same,,{}
+cdm,miniboone,0,T4_add,relationship,ParticleID_15,ParticleID_16,ParticleID_10,1.12,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"1 columns, 9 pairs"
+salesforce,miniboone,0,T4_add,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T4_add,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.5,differs,ParticleID_15,{'ParticleID_15': 91621.22}
+cdm,miniboone,0,T5,none,ParticleID_15,ParticleID_16,ParticleID_10,1.66,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"0 columns, 34 pairs"
+salesforce,miniboone,0,T5,none,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T5,none,ParticleID_15,ParticleID_16,ParticleID_10,0.02,same,,{}
+cdm,miniboone,0,T_mix,mix,ParticleID_15,ParticleID_16,ParticleID_10,1.7,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"9 columns, 32 pairs"
+salesforce,miniboone,0,T_mix,mix,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T_mix,mix,ParticleID_15,ParticleID_16,ParticleID_10,5.41,differs,ParticleID_19,"{'ParticleID_16': 1.37, 'ParticleID_15': 0.32, 'ParticleID_23': 0.3, 'ParticleID_10': 0.19, 'ParticleID_36': 0.05, 'ParticleID_3': 0.02, 'ParticleID_1"
+cdm,miniboone,0,T4_swap,relationship,ParticleID_15,ParticleID_16,ParticleID_10,1.21,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"1 columns, 9 pairs"
+salesforce,miniboone,0,T4_swap,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T4_swap,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.02,same,,{}
+cdm,miniboone,0,T_saturate,region,ParticleID_15,ParticleID_16,ParticleID_10,1.69,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"9 columns, 30 pairs"
+salesforce,miniboone,0,T_saturate,region,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T_saturate,region,ParticleID_15,ParticleID_16,ParticleID_10,4.94,differs,ParticleID_16,"{'ParticleID_16': 0.28, 'ParticleID_23': 0.08, 'ParticleID_10': 0.06, 'ParticleID_36': 0.74, 'ParticleID_3': 0.55, 'ParticleID_1': 0.06, 'ParticleID_2"
+cdm,miniboone,0,T_form,variation,ParticleID_15,ParticleID_16,ParticleID_10,1.14,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23,"1 columns, 8 pairs"
+salesforce,miniboone,0,T_form,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,T_form,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.46,differs,ParticleID_15,{'ParticleID_15': 0.71}
+cdm,miniboone,0,U_unit,unit,ParticleID_15,ParticleID_16,ParticleID_10,1.09,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36,"1 columns, 9 pairs"
+salesforce,miniboone,0,U_unit,unit,ParticleID_15,ParticleID_16,ParticleID_10,0.0,timeout,,skipped after 3 timeouts
+stablerca,miniboone,0,U_unit,unit,ParticleID_15,ParticleID_16,ParticleID_10,0.54,differs,ParticleID_15,{'ParticleID_15': 2820.0}
+cdm,students,0,T1,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.44,same,,"0 columns, 0 pairs"
+salesforce,students,0,T1,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,5.27,same,,{}
+stablerca,students,0,T1,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.01,same,,{}
+cdm,students,0,T1_small,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.34,same,,"0 columns, 0 pairs"
+salesforce,students,0,T1_small,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,3.63,same,,{}
+stablerca,students,0,T1_small,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.01,same,,{}
+cdm,students,0,T2,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.77,relation,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade)+Father's occupation+GDP+Inflation rate+Previous qualification,"6 columns, 14 pairs"
+salesforce,students,0,T2,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,8.02,relation,Curricular units 1st sem (grade),"{'Curricular units 1st sem (grade)': ['Curricular units 2nd sem (grade)', 'Course', 'Admission grade', 'Application mode']}"
+stablerca,students,0,T2,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,1.98,differs,Curricular units 1st sem (grade)+GDP,"{'Curricular units 1st sem (grade)': 4.12, 'Curricular units 2nd sem (grade)': 0.77, 'Course': 0.12, 'Admission grade': 0.98, 'GDP': 1.92, 'Applicatio"
+cdm,students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.79,relation,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade)+Father's occupation+GDP+Inflation rate,"6 columns, 15 pairs"
+salesforce,students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,6.84,relation,Curricular units 1st sem (grade),"{'Curricular units 1st sem (grade)': ['Curricular units 2nd sem (grade)', 'Course', 'Admission grade']}"
+stablerca,students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,1.87,differs,Curricular units 1st sem (grade)+Admission grade+Application mode+GDP,"{'Curricular units 1st sem (grade)': 4.5, 'Curricular units 2nd sem (grade)': 0.9, 'Course': 0.26, 'Admission grade': 1.95, 'GDP': 1.7, 'Application m"
+cdm,students,0,T3_level,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.51,values,Curricular units 2nd sem (grade),"1 columns, 0 pairs"
+salesforce,students,0,T3_level,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,5.23,relation,Curricular units 2nd sem (grade),"{'Curricular units 2nd sem (grade)': ['Curricular units 1st sem (grade)', 'Course']}"
+stablerca,students,0,T3_level,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.34,differs,Curricular units 2nd sem (grade),{'Curricular units 2nd sem (grade)': 3.53}
+cdm,students,0,T3_slope,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.54,relation,Admission grade+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade)+GDP,"1 columns, 5 pairs"
+salesforce,students,0,T3_slope,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,5.3,relation,Curricular units 2nd sem (grade),"{'Curricular units 2nd sem (grade)': ['Curricular units 1st sem (grade)', 'Course']}"
+stablerca,students,0,T3_slope,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.35,differs,Curricular units 2nd sem (grade),{'Curricular units 2nd sem (grade)': 2.36}
+cdm,students,0,T3_flip,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.46,relation,Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade)+Father's occupation,"1 columns, 4 pairs"
+salesforce,students,0,T3_flip,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,4.68,same,,{}
+stablerca,students,0,T3_flip,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.01,same,,{}
+cdm,students,0,T3_weak,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.45,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),"0 columns, 1 pairs"
+salesforce,students,0,T3_weak,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,7.0,same,,{}
+stablerca,students,0,T3_weak,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.01,same,,{}
+cdm,students,0,T4_blend,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.44,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation,"0 columns, 2 pairs"
+salesforce,students,0,T4_blend,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,5.73,same,,{}
+stablerca,students,0,T4_blend,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.01,same,,{}
+cdm,students,0,T4_add,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.57,relation,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation,"1 columns, 5 pairs"
+salesforce,students,0,T4_add,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,6.59,relation,Curricular units 2nd sem (grade),"{'Curricular units 2nd sem (grade)': ['Curricular units 1st sem (grade)', 'Course', ""Father's occupation""]}"
+stablerca,students,0,T4_add,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.35,differs,Curricular units 2nd sem (grade),{'Curricular units 2nd sem (grade)': 306.16}
+cdm,students,0,T5,none,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.56,relation,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade)+Father's occupation+GDP+Inflation rate+Previous qualification,"0 columns, 12 pairs"
+salesforce,students,0,T5,none,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,2.85,same,,{}
+stablerca,students,0,T5,none,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.01,same,,{}
+cdm,students,0,T_mix,mix,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.71,relation,Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),"3 columns, 2 pairs"
+salesforce,students,0,T_mix,mix,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,5.23,relation,Curricular units 2nd sem (grade)+Curricular units 1st sem (grade),"{'Curricular units 2nd sem (grade)': ['Curricular units 1st sem (grade)', 'Course', 'GDP'], 'Curricular units 1st sem (grade)': ['Curricular units 2nd"
+stablerca,students,0,T_mix,mix,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,1.06,differs,Curricular units 1st sem (grade),"{'Curricular units 1st sem (grade)': 1.65, 'Curricular units 2nd sem (grade)': 0.78, 'Course': 0.69}"
+cdm,students,0,T4_swap,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.45,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation,"0 columns, 2 pairs"
+salesforce,students,0,T4_swap,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,8.41,same,,{}
+stablerca,students,0,T4_swap,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.01,same,,{}
+cdm,students,0,T_saturate,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.76,relation,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (credited)+Curricular units 2nd sem (grade)+GDP+Inflation rate,"6 columns, 9 pairs"
+salesforce,students,0,T_saturate,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,9.92,relation,Curricular units 1st sem (grade),"{'Curricular units 1st sem (grade)': ['Curricular units 2nd sem (grade)', 'Course', 'Admission grade', 'GDP', 'Application mode']}"
+stablerca,students,0,T_saturate,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,1.87,differs,Curricular units 1st sem (grade),"{'Curricular units 1st sem (grade)': 9.09, 'Curricular units 2nd sem (grade)': 1.06, 'Course': 0.12, 'Admission grade': 1.12, 'GDP': 0.96, 'Applicatio"
+cdm,students,0,T_form,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.59,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation,"1 columns, 2 pairs"
+salesforce,students,0,T_form,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,3.4,relation,Curricular units 2nd sem (grade),{'Curricular units 2nd sem (grade)': ['Curricular units 1st sem (grade)']}
+stablerca,students,0,T_form,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.33,differs,Curricular units 2nd sem (grade),{'Curricular units 2nd sem (grade)': 0.48}
+cdm,students,0,U_unit,unit,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.5,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),"1 columns, 1 pairs"
+salesforce,students,0,U_unit,unit,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,5.22,relation,Curricular units 2nd sem (grade),"{'Curricular units 2nd sem (grade)': ['Curricular units 1st sem (grade)', 'Course']}"
+stablerca,students,0,U_unit,unit,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.35,differs,Curricular units 2nd sem (grade),{'Curricular units 2nd sem (grade)': 769.66}

@@ -1,0 +1,221 @@
+method,setting,source,case,base,seed,candidate,truth,y,nodes,seconds,answer,columns
+c2st,,bnlearn,bn_alarm_mix_0,bn_alarm,0,t,mix,INTUBATION,INTUBATION,4.33,differs,INTUBATION
+c2st,,bnlearn,bn_alarm_mix_1,bn_alarm,1,t,mix,LVFAILURE,LVFAILURE,2.18,differs,LVFAILURE+BP
+c2st,,bnlearn,bn_alarm_none_0,bn_alarm,0,t,none,VENTLUNG,VENTLUNG,2.09,differs,VENTLUNG+EXPCO2+INTUBATION+MINVOL+VENTALV+VENTTUBE+ARTCO2+PRESS
+c2st,,bnlearn,bn_alarm_none_1,bn_alarm,1,t,none,INTUBATION,INTUBATION,2.46,differs,INTUBATION+MINVOL+PRESS+SHUNT+VENTALV+VENTLUNG+VENTTUBE+SAO2
+c2st,,bnlearn,bn_alarm_region_0,bn_alarm,0,t,region,INTUBATION,INTUBATION,2.42,same,
+c2st,,bnlearn,bn_alarm_region_1,bn_alarm,1,t,region,LVFAILURE,LVFAILURE,2.16,differs,LVFAILURE+PCWP+BP
+c2st,,bnlearn,bn_alarm_relationship_0,bn_alarm,0,t,relationship,VENTLUNG,EXPCO2+VENTLUNG,2.12,differs,EXPCO2+ARTCO2+VENTLUNG
+c2st,,bnlearn,bn_alarm_relationship_1,bn_alarm,1,t,relationship,VENTLUNG,VENTALV+VENTLUNG,2.03,differs,VENTALV+INTUBATION+VENTLUNG+MINVOL
+c2st,,bnlearn,bn_alarm_same_0,bn_alarm,0,t,same,VENTLUNG,VENTLUNG,2.2,same,
+c2st,,bnlearn,bn_alarm_same_1,bn_alarm,1,t,same,INTUBATION,INTUBATION,2.39,same,
+c2st,,bnlearn,bn_alarm_variation_0,bn_alarm,0,t,variation,VENTLUNG,VENTLUNG,2.26,differs,VENTLUNG+KINKEDTUBE+MINVOL+VENTTUBE+ARTCO2
+c2st,,bnlearn,bn_alarm_variation_1,bn_alarm,1,t,variation,CATECHOL,CATECHOL,2.1,differs,CATECHOL+ARTCO2+HR+SAO2+TPR+HRBP
+c2st,,bnlearn,bn_asia_mix_0,bn_asia,0,t,mix,smoke,smoke,1.5,differs,smoke+dysp
+c2st,,bnlearn,bn_asia_mix_1,bn_asia,1,t,mix,asia,asia,1.63,differs,asia+dysp+xray
+c2st,,bnlearn,bn_asia_none_0,bn_asia,0,t,none,either,either,1.69,differs,either+dysp+lung+tub+xray+bronc+smoke
+c2st,,bnlearn,bn_asia_none_1,bn_asia,1,t,none,tub,tub,1.71,differs,tub+either+dysp+lung+xray+bronc+smoke
+c2st,,bnlearn,bn_asia_region_0,bn_asia,0,t,region,smoke,smoke,1.12,differs,smoke+bronc
+c2st,,bnlearn,bn_asia_region_1,bn_asia,1,t,region,asia,asia,1.35,same,
+c2st,,bnlearn,bn_asia_relationship_0,bn_asia,0,t,relationship,either,xray+either,1.55,differs,xray+either
+c2st,,bnlearn,bn_asia_relationship_1,bn_asia,1,t,relationship,tub,either+tub,1.96,differs,either+dysp+lung+bronc+smoke
+c2st,,bnlearn,bn_asia_same_0,bn_asia,0,t,same,either,either,1.71,same,
+c2st,,bnlearn,bn_asia_same_1,bn_asia,1,t,same,tub,tub,1.58,same,
+c2st,,bnlearn,bn_asia_variation_0,bn_asia,0,t,variation,either,either,1.73,differs,either+dysp+smoke
+c2st,,bnlearn,bn_asia_variation_1,bn_asia,1,t,variation,tub,tub,1.58,differs,tub+dysp
+c2st,,bnlearn,bn_child_mix_0,bn_child,0,t,mix,BirthAsphyxia,BirthAsphyxia,1.84,differs,BirthAsphyxia
+c2st,,bnlearn,bn_child_mix_1,bn_child,1,t,mix,BirthAsphyxia,BirthAsphyxia,1.72,differs,BirthAsphyxia+Age+CardiacMixing+LungParench+Sick
+c2st,,bnlearn,bn_child_none_0,bn_child,0,t,none,Disease,Disease,1.86,differs,Disease+Age+CardiacMixing+DuctFlow+LVH+LungFlow+LungParench
+c2st,,bnlearn,bn_child_none_1,bn_child,1,t,none,LungParench,LungParench,1.81,differs,LungParench+CO2+ChestXray+Disease+Grunting+CO2Report+LungFlow+XrayReport+Age
+c2st,,bnlearn,bn_child_region_0,bn_child,0,t,region,BirthAsphyxia,BirthAsphyxia,2.29,differs,BirthAsphyxia
+c2st,,bnlearn,bn_child_region_1,bn_child,1,t,region,BirthAsphyxia,BirthAsphyxia,2.02,differs,BirthAsphyxia+Age+DuctFlow+LungParench
+c2st,,bnlearn,bn_child_relationship_0,bn_child,0,t,relationship,ChestXray,XrayReport+ChestXray,1.84,differs,XrayReport+ChestXray+LungFlow
+c2st,,bnlearn,bn_child_relationship_1,bn_child,1,t,relationship,Disease,CardiacMixing+Disease,2.03,differs,CardiacMixing+Disease+DuctFlow
+c2st,,bnlearn,bn_child_same_0,bn_child,0,t,same,Disease,Disease,1.82,same,
+c2st,,bnlearn,bn_child_same_1,bn_child,1,t,same,LungParench,LungParench,1.73,same,
+c2st,,bnlearn,bn_child_variation_0,bn_child,0,t,variation,Disease,Disease,1.85,differs,Disease+BirthAsphyxia+CardiacMixing+LungFlow
+c2st,,bnlearn,bn_child_variation_1,bn_child,1,t,variation,LungParench,LungParench,1.66,differs,LungParench+Disease+HypoxiaInO2+XrayReport
+c2st,,bnlearn,bn_insurance_mix_0,bn_insurance,0,t,mix,Age,Age,2.15,differs,Age+RiskAversion+Accident
+c2st,,bnlearn,bn_insurance_mix_1,bn_insurance,1,t,mix,Mileage,Mileage,1.98,differs,Mileage+Antilock+ThisCarDam
+c2st,,bnlearn,bn_insurance_none_0,bn_insurance,0,t,none,RiskAversion,RiskAversion,1.99,differs,RiskAversion+Age+AntiTheft+DrivHist+DrivQuality+HomeBase+MakeModel+SeniorTrain+SocioEcon+VehicleYear
+c2st,,bnlearn,bn_insurance_none_1,bn_insurance,1,t,none,SocioEcon,SocioEcon,2.01,differs,SocioEcon+Age+AntiTheft+GoodStudent+HomeBase+MakeModel+OtherCar+RiskAversion+VehicleYear
+c2st,,bnlearn,bn_insurance_region_0,bn_insurance,0,t,region,Age,Age,2.02,differs,Age
+c2st,,bnlearn,bn_insurance_region_1,bn_insurance,1,t,region,Mileage,Mileage,1.94,differs,Mileage+CarValue
+c2st,,bnlearn,bn_insurance_relationship_0,bn_insurance,0,t,relationship,Accident,ThisCarDam+Accident,1.87,differs,ThisCarDam+Accident+RuggedAuto+ThisCarCost
+c2st,,bnlearn,bn_insurance_relationship_1,bn_insurance,1,t,relationship,MakeModel,CarValue+MakeModel,1.85,differs,CarValue+MakeModel+Mileage+ThisCarCost+VehicleYear+Airbag+RiskAversion+RuggedAuto
+c2st,,bnlearn,bn_insurance_same_0,bn_insurance,0,t,same,RiskAversion,RiskAversion,2.14,same,
+c2st,,bnlearn,bn_insurance_same_1,bn_insurance,1,t,same,SocioEcon,SocioEcon,1.85,same,
+c2st,,bnlearn,bn_insurance_variation_0,bn_insurance,0,t,variation,RiskAversion,RiskAversion,1.98,differs,RiskAversion+Age+AntiTheft+DrivQuality+HomeBase+SeniorTrain+SocioEcon
+c2st,,bnlearn,bn_insurance_variation_1,bn_insurance,1,t,variation,SocioEcon,SocioEcon,1.98,differs,SocioEcon+Age+VehicleYear
+c2st,,bnlearn,bn_sachs_mix_0,bn_sachs,0,t,mix,PKC,PKC,1.74,differs,PKC
+c2st,,bnlearn,bn_sachs_mix_1,bn_sachs,1,t,mix,Plcg,Plcg,0.89,differs,Plcg
+c2st,,bnlearn,bn_sachs_none_0,bn_sachs,0,t,none,PKA,PKA,1.64,differs,PKA+Akt+Erk+Jnk+Mek+P38+PKC+Raf
+c2st,,bnlearn,bn_sachs_none_1,bn_sachs,1,t,none,PKC,PKC,1.74,differs,PKC+Jnk+Mek+P38+PKA+Raf+Erk+Akt
+c2st,,bnlearn,bn_sachs_region_0,bn_sachs,0,t,region,PKC,PKC,1.72,differs,PKC+Raf+Erk+Akt
+c2st,,bnlearn,bn_sachs_region_1,bn_sachs,1,t,region,Plcg,Plcg,0.78,differs,Plcg
+c2st,,bnlearn,bn_sachs_relationship_0,bn_sachs,0,t,relationship,Plcg,PIP2+Plcg,0.89,differs,PIP2+PIP3+Plcg
+c2st,,bnlearn,bn_sachs_relationship_1,bn_sachs,1,t,relationship,Erk,Akt+Erk,1.65,differs,Akt+Erk+PKA+Mek
+c2st,,bnlearn,bn_sachs_same_0,bn_sachs,0,t,same,PKA,PKA,1.63,same,
+c2st,,bnlearn,bn_sachs_same_1,bn_sachs,1,t,same,PKC,PKC,1.65,same,
+c2st,,bnlearn,bn_sachs_variation_0,bn_sachs,0,t,variation,PKA,PKA,1.66,differs,PKA+Akt+Erk+Jnk+PKC
+c2st,,bnlearn,bn_sachs_variation_1,bn_sachs,1,t,variation,Mek,Mek,1.65,differs,Mek+PKA+PKC+Raf
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T1,same,NUM17,,2.07,same,
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T1_small,same,NUM17,,1.87,same,
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T2,region,NUM17,,2.07,differs,NUM14
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,,1.77,differs,NUM14
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T3_level,variation,NUM17,,2.41,differs,NUM14+NUM17+NUM20
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T3_slope,variation,NUM17,,2.65,differs,NUM14+NUM17+NUM20+NUM23
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T3_flip,variation,NUM17,,2.49,differs,NUM14+NUM17+NUM20
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T3_weak,variation,NUM17,,2.45,differs,NUM14+NUM17+NUM2+NUM44+NUM23+NUM11
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T4_blend,relationship,NUM17,,2.31,differs,NUM14+NUM17+NUM20+NUM23+NUM36+NUM11
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T4_add,relationship,NUM17,,2.47,differs,NUM14+NUM17+NUM20+NUM11
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T5,none,NUM17,,2.67,differs,NUM14+NUM17+NUM20+NUM23+NUM22
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T_mix,mix,NUM17,,2.17,differs,NUM14+NUM17+NUM4
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T4_swap,relationship,NUM17,,2.31,differs,NUM14+NUM17+NUM20+NUM23+NUM11
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T_saturate,region,NUM17,,2.08,differs,NUM14
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,T_form,variation,NUM17,,2.54,differs,NUM14+NUM17
+c2st,,holdout,drive_diagnosis_0,drive_diagnosis,0,U_unit,unit,NUM17,,1.7,differs,NUM17
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T1,same,NUM17,,2.27,same,
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T1_small,same,NUM17,,1.92,same,
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T2,region,NUM17,,2.3,differs,NUM14
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T2_nolap,region_unverifiable,NUM17,,1.89,differs,NUM14
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T3_level,variation,NUM17,,2.44,differs,NUM14+NUM17+NUM20+NUM23
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T3_slope,variation,NUM17,,2.57,differs,NUM14+NUM17+NUM20+NUM23
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T3_flip,variation,NUM17,,2.57,differs,NUM14+NUM17+NUM20+NUM23
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T3_weak,variation,NUM17,,2.35,differs,NUM14+NUM17+NUM20
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T4_blend,relationship,NUM17,,2.33,differs,NUM14+NUM17+NUM20+NUM23+NUM36+NUM11
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T4_add,relationship,NUM17,,2.59,differs,NUM14+NUM17+NUM20+NUM11
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T5,none,NUM17,,2.67,differs,NUM14+NUM17+NUM20+NUM23+NUM22
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T_mix,mix,NUM17,,2.33,differs,NUM14+NUM17
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T4_swap,relationship,NUM17,,2.41,differs,NUM14+NUM17+NUM20+NUM23+NUM11
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T_saturate,region,NUM17,,2.2,differs,NUM14
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,T_form,variation,NUM17,,2.36,differs,NUM14+NUM17
+c2st,,holdout,drive_diagnosis_1,drive_diagnosis,1,U_unit,unit,NUM17,,2.06,differs,NUM17
+c2st,,holdout,jannis_0,jannis,0,T1,same,V25,,2.17,same,
+c2st,,holdout,jannis_0,jannis,0,T1_small,same,V25,,2.08,same,
+c2st,,holdout,jannis_0,jannis,0,T2,region,V25,,2.24,differs,V17
+c2st,,holdout,jannis_0,jannis,0,T2_nolap,region_unverifiable,V25,,1.79,differs,V17
+c2st,,holdout,jannis_0,jannis,0,T3_level,variation,V25,,2.35,differs,V17+V25+V11+V19+V10+V24
+c2st,,holdout,jannis_0,jannis,0,T3_slope,variation,V25,,2.54,differs,V17+V25+V11+V19+V10+V24
+c2st,,holdout,jannis_0,jannis,0,T3_flip,variation,V25,,2.11,differs,V17+V25
+c2st,,holdout,jannis_0,jannis,0,T3_weak,variation,V25,,2.06,differs,V17+V25
+c2st,,holdout,jannis_0,jannis,0,T4_blend,relationship,V25,,2.28,differs,V17+V25+V24+V4
+c2st,,holdout,jannis_0,jannis,0,T4_add,relationship,V25,,2.13,differs,V17+V25+V4
+c2st,,holdout,jannis_0,jannis,0,T5,none,V25,,2.63,differs,V17+V25+V11+V19+V10+V24
+c2st,,holdout,jannis_0,jannis,0,T_mix,mix,V25,,2.13,differs,V17+V25+V10+V30
+c2st,,holdout,jannis_0,jannis,0,T4_swap,relationship,V25,,2.26,differs,V17+V25+V24+V4
+c2st,,holdout,jannis_0,jannis,0,T_saturate,region,V25,,2.45,differs,V17
+c2st,,holdout,jannis_0,jannis,0,T_form,variation,V25,,2.58,differs,V17+V25
+c2st,,holdout,jannis_0,jannis,0,U_unit,unit,V25,,2.89,differs,V17+V25
+c2st,,holdout,jannis_1,jannis,1,T1,same,V25,,2.33,same,
+c2st,,holdout,jannis_1,jannis,1,T1_small,same,V25,,2.09,same,
+c2st,,holdout,jannis_1,jannis,1,T2,region,V25,,2.25,differs,V17
+c2st,,holdout,jannis_1,jannis,1,T2_nolap,region_unverifiable,V25,,1.94,differs,V17
+c2st,,holdout,jannis_1,jannis,1,T3_level,variation,V25,,2.35,differs,V17+V25+V11+V19+V10+V24
+c2st,,holdout,jannis_1,jannis,1,T3_slope,variation,V25,,2.46,differs,V17+V25+V11+V19+V10+V24
+c2st,,holdout,jannis_1,jannis,1,T3_flip,variation,V25,,2.39,differs,V17+V25
+c2st,,holdout,jannis_1,jannis,1,T3_weak,variation,V25,,2.33,differs,V17+V25+V40+V11
+c2st,,holdout,jannis_1,jannis,1,T4_blend,relationship,V25,,2.22,differs,V17+V25+V24+V30
+c2st,,holdout,jannis_1,jannis,1,T4_add,relationship,V25,,2.43,differs,V17+V25+V30
+c2st,,holdout,jannis_1,jannis,1,T5,none,V25,,2.47,differs,V17+V25+V11+V19+V10+V24
+c2st,,holdout,jannis_1,jannis,1,T_mix,mix,V25,,2.34,differs,V17
+c2st,,holdout,jannis_1,jannis,1,T4_swap,relationship,V25,,2.28,differs,V17+V25+V24+V30
+c2st,,holdout,jannis_1,jannis,1,T_saturate,region,V25,,2.35,differs,V17
+c2st,,holdout,jannis_1,jannis,1,T_form,variation,V25,,2.62,differs,V17+V25
+c2st,,holdout,jannis_1,jannis,1,U_unit,unit,V25,,2.4,differs,V17+V25
+c2st,,holdout,mice_protein_0,mice_protein,0,T1,same,pNR1_N,,0.49,same,
+c2st,,holdout,mice_protein_0,mice_protein,0,T1_small,same,pNR1_N,,0.4,same,
+c2st,,holdout,mice_protein_0,mice_protein,0,T2,region,pNR1_N,,0.44,differs,NR1_N+pNR1_N+BRAF_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,,0.41,differs,NR1_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T3_level,variation,pNR1_N,,0.53,differs,NR1_N+pNR1_N+RRP1_N+pAKT_N+SHH_N+ERBB4_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T3_slope,variation,pNR1_N,,0.48,differs,NR1_N+pNR1_N+RRP1_N+SHH_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T3_flip,variation,pNR1_N,,0.42,differs,NR1_N+pNR1_N+RRP1_N+pAKT_N+BRAF_N+SHH_N+AMPKA_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T3_weak,variation,pNR1_N,,0.5,differs,NR1_N+pNR1_N+RRP1_N+pAKT_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T4_blend,relationship,pNR1_N,,0.46,same,
+c2st,,holdout,mice_protein_0,mice_protein,0,T4_add,relationship,pNR1_N,,0.46,differs,NR1_N+pNR1_N+RRP1_N+pAKT_N+BRAF_N+SHH_N+pELK_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T5,none,pNR1_N,,0.5,differs,NR1_N+pNR1_N+pAKT_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T_mix,mix,pNR1_N,,0.42,differs,NR1_N+pNR1_N+pAKT_N+BRAF_N+SHH_N+Ubiquitin_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T4_swap,relationship,pNR1_N,,0.48,differs,NR1_N+pNR1_N+pAKT_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T_saturate,region,pNR1_N,,0.41,differs,NR1_N+pNR1_N
+c2st,,holdout,mice_protein_0,mice_protein,0,T_form,variation,pNR1_N,,0.41,differs,pNR1_N+RRP1_N+SHH_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_0,mice_protein,0,U_unit,unit,pNR1_N,,0.33,differs,pNR1_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T1,same,pNR1_N,,0.45,same,
+c2st,,holdout,mice_protein_1,mice_protein,1,T1_small,same,pNR1_N,,0.34,same,
+c2st,,holdout,mice_protein_1,mice_protein,1,T2,region,pNR1_N,,0.49,differs,NR1_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T2_nolap,region_unverifiable,pNR1_N,,0.39,differs,NR1_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T3_level,variation,pNR1_N,,0.57,differs,NR1_N+pNR1_N+RRP1_N+SHH_N+ERBB4_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T3_slope,variation,pNR1_N,,0.48,same,
+c2st,,holdout,mice_protein_1,mice_protein,1,T3_flip,variation,pNR1_N,,0.46,differs,NR1_N+pNR1_N+pAKT_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T3_weak,variation,pNR1_N,,0.43,same,
+c2st,,holdout,mice_protein_1,mice_protein,1,T4_blend,relationship,pNR1_N,,0.44,differs,NR1_N+pNR1_N+RRP1_N+SHH_N+ERBB4_N+pELK_N+AMPKA_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T4_add,relationship,pNR1_N,,0.39,differs,NR1_N+pNR1_N+RRP1_N+BRAF_N+SHH_N+ERBB4_N+pELK_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T5,none,pNR1_N,,0.46,differs,NR1_N+pNR1_N+pAKT_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T_mix,mix,pNR1_N,,0.46,differs,NR1_N+pNR1_N+RRP1_N+ERBB4_N+AMPKA_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T4_swap,relationship,pNR1_N,,0.43,differs,NR1_N+pNR1_N+pAKT_N+SHH_N+pELK_N+AMPKA_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T_saturate,region,pNR1_N,,0.46,differs,NR1_N
+c2st,,holdout,mice_protein_1,mice_protein,1,T_form,variation,pNR1_N,,0.47,differs,pNR1_N+RRP1_N+ERBB4_N+pELK_N+AMPKA_N
+c2st,,holdout,mice_protein_1,mice_protein,1,U_unit,unit,pNR1_N,,0.32,differs,pNR1_N
+c2st,,holdout,miniboone_0,miniboone,0,T1,same,ParticleID_15,,2.3,same,
+c2st,,holdout,miniboone_0,miniboone,0,T1_small,same,ParticleID_15,,2.21,same,
+c2st,,holdout,miniboone_0,miniboone,0,T2,region,ParticleID_15,,2.26,differs,ParticleID_16
+c2st,,holdout,miniboone_0,miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,,2.14,differs,ParticleID_16
+c2st,,holdout,miniboone_0,miniboone,0,T3_level,variation,ParticleID_15,,2.64,differs,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_3+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_0,miniboone,0,T3_slope,variation,ParticleID_15,,2.72,differs,ParticleID_15
+c2st,,holdout,miniboone_0,miniboone,0,T3_flip,variation,ParticleID_15,,2.45,differs,ParticleID_16+ParticleID_15+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_0,miniboone,0,T3_weak,variation,ParticleID_15,,2.24,differs,ParticleID_16+ParticleID_15+ParticleID_1+ParticleID_22
+c2st,,holdout,miniboone_0,miniboone,0,T4_blend,relationship,ParticleID_15,,2.28,differs,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_3+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_0,miniboone,0,T4_add,relationship,ParticleID_15,,2.52,differs,ParticleID_15
+c2st,,holdout,miniboone_0,miniboone,0,T5,none,ParticleID_15,,2.77,differs,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_0,miniboone,0,T_mix,mix,ParticleID_15,,2.37,differs,ParticleID_16
+c2st,,holdout,miniboone_0,miniboone,0,T4_swap,relationship,ParticleID_15,,2.45,differs,ParticleID_16+ParticleID_15+ParticleID_10+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_0,miniboone,0,T_saturate,region,ParticleID_15,,2.27,differs,ParticleID_16
+c2st,,holdout,miniboone_0,miniboone,0,T_form,variation,ParticleID_15,,2.4,differs,ParticleID_16+ParticleID_15
+c2st,,holdout,miniboone_0,miniboone,0,U_unit,unit,ParticleID_15,,2.49,differs,ParticleID_15
+c2st,,holdout,miniboone_1,miniboone,1,T1,same,ParticleID_15,,2.3,same,
+c2st,,holdout,miniboone_1,miniboone,1,T1_small,same,ParticleID_15,,2.19,same,
+c2st,,holdout,miniboone_1,miniboone,1,T2,region,ParticleID_15,,2.66,differs,ParticleID_16
+c2st,,holdout,miniboone_1,miniboone,1,T2_nolap,region_unverifiable,ParticleID_15,,2.09,differs,ParticleID_16
+c2st,,holdout,miniboone_1,miniboone,1,T3_level,variation,ParticleID_15,,2.63,differs,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_1,miniboone,1,T3_slope,variation,ParticleID_15,,2.27,differs,ParticleID_15
+c2st,,holdout,miniboone_1,miniboone,1,T3_flip,variation,ParticleID_15,,2.5,differs,ParticleID_16+ParticleID_15+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_1,miniboone,1,T3_weak,variation,ParticleID_15,,2.52,differs,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_3+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_1,miniboone,1,T4_blend,relationship,ParticleID_15,,2.52,differs,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_1,miniboone,1,T4_add,relationship,ParticleID_15,,2.49,differs,ParticleID_15
+c2st,,holdout,miniboone_1,miniboone,1,T5,none,ParticleID_15,,2.74,differs,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_1,miniboone,1,T_mix,mix,ParticleID_15,,2.52,differs,ParticleID_16+ParticleID_15
+c2st,,holdout,miniboone_1,miniboone,1,T4_swap,relationship,ParticleID_15,,2.64,differs,ParticleID_16+ParticleID_15+ParticleID_36+ParticleID_1+ParticleID_19+ParticleID_22
+c2st,,holdout,miniboone_1,miniboone,1,T_saturate,region,ParticleID_15,,2.31,differs,ParticleID_16
+c2st,,holdout,miniboone_1,miniboone,1,T_form,variation,ParticleID_15,,2.34,differs,ParticleID_16+ParticleID_15
+c2st,,holdout,miniboone_1,miniboone,1,U_unit,unit,ParticleID_15,,2.67,differs,ParticleID_15
+c2st,,holdout,students_0,students,0,T1,same,Curricular units 2nd sem (grade),,1.55,same,
+c2st,,holdout,students_0,students,0,T1_small,same,Curricular units 2nd sem (grade),,1.19,same,
+c2st,,holdout,students_0,students,0,T2,region,Curricular units 2nd sem (grade),,1.26,differs,Curricular units 1st sem (grade)
+c2st,,holdout,students_0,students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),,0.57,differs,Curricular units 1st sem (grade)
+c2st,,holdout,students_0,students,0,T3_level,variation,Curricular units 2nd sem (grade),,1.29,differs,Curricular units 2nd sem (grade)
+c2st,,holdout,students_0,students,0,T3_slope,variation,Curricular units 2nd sem (grade),,1.48,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+c2st,,holdout,students_0,students,0,T3_flip,variation,Curricular units 2nd sem (grade),,1.5,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Course+Admission grade
+c2st,,holdout,students_0,students,0,T3_weak,variation,Curricular units 2nd sem (grade),,1.5,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation
+c2st,,holdout,students_0,students,0,T4_blend,relationship,Curricular units 2nd sem (grade),,1.6,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Course+Father's occupation
+c2st,,holdout,students_0,students,0,T4_add,relationship,Curricular units 2nd sem (grade),,1.38,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation
+c2st,,holdout,students_0,students,0,T5,none,Curricular units 2nd sem (grade),,1.56,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Curricular units 2nd sem (credited)+Course+Admission grade+GDP+Application mode+Inflation rate+Previous qualification
+c2st,,holdout,students_0,students,0,T_mix,mix,Curricular units 2nd sem (grade),,1.49,differs,Curricular units 1st sem (grade)
+c2st,,holdout,students_0,students,0,T4_swap,relationship,Curricular units 2nd sem (grade),,1.63,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation
+c2st,,holdout,students_0,students,0,T_saturate,region,Curricular units 2nd sem (grade),,1.32,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+c2st,,holdout,students_0,students,0,T_form,variation,Curricular units 2nd sem (grade),,1.61,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Admission grade+Application mode
+c2st,,holdout,students_0,students,0,U_unit,unit,Curricular units 2nd sem (grade),,1.36,differs,Curricular units 2nd sem (grade)
+c2st,,holdout,students_1,students,1,T1,same,Curricular units 2nd sem (grade),,1.49,same,
+c2st,,holdout,students_1,students,1,T1_small,same,Curricular units 2nd sem (grade),,1.18,same,
+c2st,,holdout,students_1,students,1,T2,region,Curricular units 2nd sem (grade),,1.21,differs,Curricular units 1st sem (grade)
+c2st,,holdout,students_1,students,1,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),,0.51,differs,Curricular units 1st sem (grade)
+c2st,,holdout,students_1,students,1,T3_level,variation,Curricular units 2nd sem (grade),,1.28,differs,Curricular units 2nd sem (grade)
+c2st,,holdout,students_1,students,1,T3_slope,variation,Curricular units 2nd sem (grade),,1.91,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+c2st,,holdout,students_1,students,1,T3_flip,variation,Curricular units 2nd sem (grade),,1.51,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Course
+c2st,,holdout,students_1,students,1,T3_weak,variation,Curricular units 2nd sem (grade),,1.48,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+c2st,,holdout,students_1,students,1,T4_blend,relationship,Curricular units 2nd sem (grade),,1.58,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation
+c2st,,holdout,students_1,students,1,T4_add,relationship,Curricular units 2nd sem (grade),,1.42,differs,Curricular units 2nd sem (grade)+Father's occupation
+c2st,,holdout,students_1,students,1,T5,none,Curricular units 2nd sem (grade),,1.42,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Course+Admission grade+GDP+Application mode+Inflation rate+Previous qualification
+c2st,,holdout,students_1,students,1,T_mix,mix,Curricular units 2nd sem (grade),,1.49,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+c2st,,holdout,students_1,students,1,T4_swap,relationship,Curricular units 2nd sem (grade),,1.53,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Course+Father's occupation+Admission grade+Application mode
+c2st,,holdout,students_1,students,1,T_saturate,region,Curricular units 2nd sem (grade),,1.47,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+c2st,,holdout,students_1,students,1,T_form,variation,Curricular units 2nd sem (grade),,1.56,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+c2st,,holdout,students_1,students,1,U_unit,unit,Curricular units 2nd sem (grade),,1.14,differs,Curricular units 2nd sem (grade)

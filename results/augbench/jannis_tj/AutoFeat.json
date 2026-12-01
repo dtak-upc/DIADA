@@ -1,0 +1,50 @@
+{
+ "offline_s": 9.511847893998493,
+ "params": {
+  "join_paths_df_path": "/q/jannis_tj/jp_autofeat.csv",
+  "base_node_id": "jannis.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "class",
+  "features": [
+   "V4",
+   "V46",
+   "V54",
+   "V42"
+  ],
+  "data_lake_path": "/lakes/jannis_tj",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 170.23798292599895,
+ "materialize_s": 5.321235846000491,
+ "wall_s": 176.20901453600163,
+ "plan": [
+  "V6",
+  "V2",
+  "V22",
+  "V14",
+  "V15",
+  "V27",
+  "V9",
+  "V7",
+  "V26",
+  "V18",
+  "V5"
+ ],
+ "n_added": 11,
+ "added_columns": [
+  "V6",
+  "V2",
+  "V22",
+  "V14",
+  "V15",
+  "V27",
+  "V9",
+  "V7",
+  "V26",
+  "V18",
+  "V5"
+ ]
+}

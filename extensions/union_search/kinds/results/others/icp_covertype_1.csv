@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,accepted
+icp,covertype,1,T1,same,0.19,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change,129
+icp,covertype,1,T1_small,same,0.17,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change,128
+icp,covertype,1,T2,region,0.23,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0
+icp,covertype,1,T2_nolap,region_unverifiable,0.24,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0
+icp,covertype,1,T3_level,variation,0.24,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0
+icp,covertype,1,T3_slope,variation,0.23,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0
+icp,covertype,1,T3_flip,variation,0.23,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,26
+icp,covertype,1,T3_weak,variation,0.23,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change,44
+icp,covertype,1,T4_blend,relationship,0.24,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change,15
+icp,covertype,1,T4_add,relationship,0.23,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0
+icp,covertype,1,T5,none,0.22,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change,42
+icp,covertype,1,T_mix,mix,0.22,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0
+icp,covertype,1,T4_swap,relationship,0.17,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,no_relation_change,8
+icp,covertype,1,T_saturate,region,0.2,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0
+icp,covertype,1,T_form,variation,0.21,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0
+icp,covertype,1,U_unit,unit,0.21,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation,0

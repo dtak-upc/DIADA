@@ -1,0 +1,23 @@
+{
+ "offline_s": 4.134713207000459,
+ "online_s": 303.337018102,
+ "materialize_s": 0.0,
+ "plan": [
+  "V11",
+  "noise_numeric_1",
+  "V16"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.29782359679266895,
+  "join_paths": 1
+ },
+ "n_added": 3,
+ "added_columns": [
+  "V11",
+  "noise_numeric_1",
+  "V16"
+ ]
+}

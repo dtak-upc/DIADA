@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+cdnod,pendigits,1,T1,same,9.01,,input6,input8,input5,same
+cdnod,pendigits,1,T1_small,same,7.54,,input6,input8,input5,same
+cdnod,pendigits,1,T2,region,18.76,input6+input8+input4,input6,input8,input5,relation
+cdnod,pendigits,1,T2_nolap,region_unverifiable,22.02,input6+input8+input9+input5,input6,input8,input5,relation
+cdnod,pendigits,1,T3_level,variation,12.0,input8,input6,input8,input5,relation
+cdnod,pendigits,1,T3_slope,variation,11.37,input8,input6,input8,input5,relation
+cdnod,pendigits,1,T3_flip,variation,8.82,,input6,input8,input5,same
+cdnod,pendigits,1,T3_weak,variation,8.98,,input6,input8,input5,same
+cdnod,pendigits,1,T4_blend,relationship,9.2,,input6,input8,input5,same
+cdnod,pendigits,1,T4_add,relationship,12.16,input8,input6,input8,input5,relation
+cdnod,pendigits,1,T5,none,12.67,,input6,input8,input5,same
+cdnod,pendigits,1,T_mix,mix,12.85,input6,input6,input8,input5,relation
+cdnod,pendigits,1,T4_swap,relationship,6.8,,input6,input8,input5,same
+cdnod,pendigits,1,T_saturate,region,10.47,input6+input4,input6,input8,input5,relation
+cdnod,pendigits,1,T_form,variation,3.25,input8,input6,input8,input5,relation
+cdnod,pendigits,1,U_unit,unit,8.25,input8,input6,input8,input5,relation

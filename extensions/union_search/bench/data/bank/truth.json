@@ -1,0 +1,175 @@
+{
+  "target": "Class",
+  "task": "classification",
+  "schema": [
+    "Class",
+    "age",
+    "job",
+    "marital",
+    "education",
+    "balance",
+    "housing",
+    "duration",
+    "campaign"
+  ],
+  "coverage_column": "age",
+  "group": [
+    "contact",
+    [
+      "cellular"
+    ],
+    [
+      "unknown",
+      "telephone"
+    ]
+  ],
+  "candidates": {
+    "redundant": {
+      "category": "redundant",
+      "direct": []
+    },
+    "small": {
+      "category": "redundant",
+      "direct": []
+    },
+    "coverage": {
+      "category": "values",
+      "direct": [
+        "age"
+      ],
+      "note": "age in its upper 40%"
+    },
+    "natural": {
+      "category": null,
+      "direct": null,
+      "note": "contact in ['unknown', 'telephone'] instead of ['cellular']"
+    },
+    "level": {
+      "category": "values",
+      "direct": [
+        "balance"
+      ],
+      "note": "balance x 1.5 (currency change)"
+    },
+    "rule": {
+      "category": "relations",
+      "direct": [],
+      "changed_column": "Class",
+      "note": "Class follows campaign"
+    },
+    "noise": {
+      "category": "broken",
+      "direct": []
+    },
+    "wrong": {
+      "category": "wrong_match",
+      "direct": [
+        "campaign"
+      ],
+      "note": "campaign holds day"
+    }
+  },
+  "true_source": {
+    "redundant": {
+      "Class": "Class",
+      "age": "age",
+      "job": "job",
+      "marital": "marital",
+      "education": "education",
+      "balance": "balance",
+      "housing": "housing",
+      "duration": "duration",
+      "campaign": "campaign"
+    },
+    "small": {
+      "Class": "Class",
+      "age": "age",
+      "job": "job",
+      "marital": "marital",
+      "education": "education",
+      "balance": "balance",
+      "housing": "housing",
+      "duration": "duration",
+      "campaign": "campaign"
+    },
+    "coverage": {
+      "Class": "Class",
+      "age": "age",
+      "job": "job",
+      "marital": "marital",
+      "education": "education",
+      "balance": "balance",
+      "housing": "housing",
+      "duration": "duration",
+      "campaign": "campaign"
+    },
+    "natural": {
+      "Class": "Class",
+      "age": "age",
+      "job": "job",
+      "marital": "marital",
+      "education": "education",
+      "balance": "balance",
+      "housing": "housing",
+      "duration": "duration",
+      "campaign": "campaign"
+    },
+    "level": {
+      "Class": "Class",
+      "age": "age",
+      "job": "job",
+      "marital": "marital",
+      "education": "education",
+      "balance": "balance",
+      "housing": "housing",
+      "duration": "duration",
+      "campaign": "campaign"
+    },
+    "rule": {
+      "Class": "Class",
+      "age": "age",
+      "job": "job",
+      "marital": "marital",
+      "education": "education",
+      "balance": "balance",
+      "housing": "housing",
+      "duration": "duration",
+      "campaign": "campaign"
+    },
+    "noise": {
+      "Class": "Class",
+      "age": "age",
+      "job": "job",
+      "marital": "marital",
+      "education": "education",
+      "balance": "balance",
+      "housing": "housing",
+      "duration": "duration",
+      "campaign": "campaign"
+    },
+    "wrong": {
+      "Class": "Class",
+      "age": "age",
+      "job": "job",
+      "marital": "marital",
+      "education": "education",
+      "balance": "balance",
+      "housing": "housing",
+      "duration": "duration",
+      "campaign": "day"
+    }
+  },
+  "rows": {
+    "Q": 3000,
+    "Q_test": 1000,
+    "full_test": 2000,
+    "redundant": 3000,
+    "small": 300,
+    "coverage": 3000,
+    "natural": 3000,
+    "level": 3000,
+    "rule": 3000,
+    "noise": 3000,
+    "wrong": 3000
+  }
+}

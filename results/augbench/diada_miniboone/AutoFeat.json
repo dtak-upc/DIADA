@@ -1,0 +1,27 @@
+{
+ "offline_s": 46.59241365100024,
+ "params": {
+  "join_paths_df_path": "/q/diada_miniboone/jp_autofeat.csv",
+  "base_node_id": "diada_miniboone.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "signal",
+  "features": [],
+  "data_lake_path": "/lakes/diada_miniboone",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 18.93240574900119,
+ "materialize_s": 3.4485804450014257,
+ "wall_s": 22.419379492999724,
+ "plan": [
+  "ParticleID_15",
+  "ParticleID_22"
+ ],
+ "n_added": 2,
+ "added_columns": [
+  "ParticleID_15",
+  "ParticleID_22"
+ ]
+}

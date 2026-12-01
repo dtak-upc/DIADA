@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,pendigits,0,T1,same,1.59,,input6,input8,input5,same
+ours,pendigits,0,T1_small,same,2.2,,input6,input8,input5,same
+ours,pendigits,0,T2,region,3.63,input6,input6,input8,input5,region
+ours,pendigits,0,T2_nolap,region_unverifiable,10.28,class+input12+input13+input2+input3+input4+input5+input6+input8+input9,input6,input8,input5,region_unverifiable
+ours,pendigits,0,T3_level,variation,1.96,class+input12+input3+input4+input6+input8+input9,input6,input8,input5,variation
+ours,pendigits,0,T3_slope,variation,1.91,class+input12+input2+input4+input5+input6+input8+input9,input6,input8,input5,relationship
+ours,pendigits,0,T3_flip,variation,2.05,class+input12+input2+input3+input4+input6+input8+input9,input6,input8,input5,variation
+ours,pendigits,0,T3_weak,variation,1.95,class+input12+input4+input6+input8,input6,input8,input5,variation
+ours,pendigits,0,T4_blend,relationship,1.95,class+input12+input2+input3+input4+input5+input6+input8+input9,input6,input8,input5,relationship
+ours,pendigits,0,T4_add,relationship,1.87,class+input12+input2+input3+input4+input5+input6+input8+input9,input6,input8,input5,relationship
+ours,pendigits,0,T5,none,0.37,,input6,input8,input5,none
+ours,pendigits,0,T_mix,mix,3.18,input6,input6,input8,input5,mix
+ours,pendigits,0,T4_swap,relationship,2.01,class+input12+input2+input3+input4+input5+input6+input8+input9,input6,input8,input5,relationship
+ours,pendigits,0,T_saturate,region,3.42,input6,input6,input8,input5,region
+ours,pendigits,0,T_form,variation,1.92,input4+input6+input8,input6,input8,input5,variation
+ours,pendigits,0,U_unit,unit,1.72,class+input12+input3+input4+input6+input8+input9,input6,input8,input5,variation

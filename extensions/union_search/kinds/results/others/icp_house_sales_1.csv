@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,accepted
+icp,house_sales,1,T1,same,0.23,,sqft_lot,sqft_lot15,sqft_basement,no_relation_change,64
+icp,house_sales,1,T1_small,same,0.16,,sqft_lot,sqft_lot15,sqft_basement,no_relation_change,53
+icp,house_sales,1,T2,region,0.22,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0
+icp,house_sales,1,T2_nolap,region_unverifiable,0.23,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0
+icp,house_sales,1,T3_level,variation,0.24,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0
+icp,house_sales,1,T3_slope,variation,0.21,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0
+icp,house_sales,1,T3_flip,variation,0.2,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,2
+icp,house_sales,1,T3_weak,variation,0.23,,sqft_lot,sqft_lot15,sqft_basement,no_relation_change,14
+icp,house_sales,1,T4_blend,relationship,0.23,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,4
+icp,house_sales,1,T4_add,relationship,0.18,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0
+icp,house_sales,1,T5,none,0.22,,sqft_lot,sqft_lot15,sqft_basement,no_relation_change,11
+icp,house_sales,1,T_mix,mix,0.23,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0
+icp,house_sales,1,T4_swap,relationship,0.22,,sqft_lot,sqft_lot15,sqft_basement,no_relation_change,2
+icp,house_sales,1,T_saturate,region,0.22,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0
+icp,house_sales,1,T_form,variation,0.24,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0
+icp,house_sales,1,U_unit,unit,0.2,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,relation,0

@@ -1,0 +1,8 @@
+C:\Users\marc.maynou\miniconda3\Lib\site-packages\pgmpy\estimators\__init__.py:4: FutureWarning: `pgmpy.estimators.StructureScore` is deprecated and will be removed in v1.3.0. Use `pgmpy.structure_score` instead.
+  from .StructureScore import (
+asia: done in 18s
+sachs: done in 18s
+child: done in 53s
+insurance: done in 86s
+alarm: done in 143s
+hailfinder: done in 86s

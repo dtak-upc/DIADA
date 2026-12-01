@@ -1,0 +1,409 @@
+dataset,target,task,method,score,n_features,fit_seconds
+miniboone,signal,clf,all,0.939787161002403,50,1.9137759000004735
+miniboone,signal,clf,supervised top-k,0.9384140061791967,38,3.442943500000183
+miniboone,signal,clf,DIADA neighbours,0.9253003776175763,38,1.463972399999875
+miniboone,signal,clf,DIADA component,0.939787161002403,50,1.9186730000001262
+miniboone,signal,clf,G-test neighbours,0.939787161002403,50,1.9383907999999792
+miniboone,signal,clf,G-test L1 neighbours,0.9389632681084792,49,1.9113085999997566
+miniboone,signal,clf,MI top-k,0.928046687263989,38,1.4494967999999062
+miniboone,signal,clf,random k,0.9380936033871152,38,
+miniboone,ParticleID_0,reg,all,0.8807771735942452,50,1.8400254000007408
+miniboone,ParticleID_0,reg,supervised top-k,0.8808353741966872,38,3.3291807000005065
+miniboone,ParticleID_0,reg,DIADA neighbours,0.8661660033832135,38,1.4007597999998325
+miniboone,ParticleID_0,reg,DIADA component,0.8807771735942452,50,1.8321939999996175
+miniboone,ParticleID_0,reg,G-test neighbours,0.8807771735942452,50,1.8487521999995806
+miniboone,ParticleID_0,reg,G-test L1 neighbours,0.8807771735942452,50,1.8855991000000358
+miniboone,ParticleID_0,reg,MI top-k,0.865570044797981,38,1.413995399999294
+miniboone,ParticleID_0,reg,random k,0.8678606460933637,38,
+miniboone,ParticleID_1,reg,all,0.9693675697208373,50,1.8412586999993437
+miniboone,ParticleID_1,reg,supervised top-k,0.964602365781342,17,2.6503370999989784
+miniboone,ParticleID_1,reg,DIADA neighbours,0.9502655187347717,17,0.7875825999999506
+miniboone,ParticleID_1,reg,DIADA component,0.9693675697208373,50,1.8069524000002275
+miniboone,ParticleID_1,reg,G-test neighbours,0.9693675697208373,50,1.8134440000003451
+miniboone,ParticleID_1,reg,G-test L1 neighbours,0.9693675697208373,50,1.8158400000002075
+miniboone,ParticleID_1,reg,MI top-k,0.9482173397831025,17,0.79575449999993
+miniboone,ParticleID_1,reg,random k,0.9137092117051804,17,
+miniboone,ParticleID_2,reg,all,0.8469873518721422,50,1.453998099999808
+miniboone,ParticleID_2,reg,supervised top-k,0.7956901347242585,5,1.8033064000001104
+miniboone,ParticleID_2,reg,DIADA neighbours,0.449409287775264,5,0.3571862999997393
+miniboone,ParticleID_2,reg,DIADA component,0.8469873518721422,50,1.5032740000006015
+miniboone,ParticleID_2,reg,G-test neighbours,0.8469873518721422,50,1.493219599999975
+miniboone,ParticleID_2,reg,G-test L1 neighbours,0.8469873518721422,50,1.4893800999998348
+miniboone,ParticleID_2,reg,MI top-k,0.7932499145814385,5,0.36205470000004425
+miniboone,ParticleID_2,reg,random k,0.13925519496911343,5,
+miniboone,ParticleID_3,reg,all,0.7486098952744646,50,1.8206270000000586
+miniboone,ParticleID_3,reg,supervised top-k,0.7131041821098714,15,2.5212836999999126
+miniboone,ParticleID_3,reg,DIADA neighbours,0.6272277156177393,15,0.6806341999999859
+miniboone,ParticleID_3,reg,DIADA component,0.7486098952744646,50,1.8064254000000801
+miniboone,ParticleID_3,reg,G-test neighbours,0.7486098952744646,50,1.8115434000001187
+miniboone,ParticleID_3,reg,G-test L1 neighbours,0.7486098952744646,50,1.837991299999885
+miniboone,ParticleID_3,reg,MI top-k,0.6034492086838276,15,0.6538652999997794
+miniboone,ParticleID_3,reg,random k,0.6331665435834138,15,
+miniboone,ParticleID_4,reg,all,0.786677800823432,50,1.6811367000000246
+miniboone,ParticleID_4,reg,supervised top-k,0.7351641635432903,11,2.228923499999837
+miniboone,ParticleID_4,reg,DIADA neighbours,0.6859378066239972,11,0.5302394999998796
+miniboone,ParticleID_4,reg,DIADA component,0.786677800823432,50,1.695330699999431
+miniboone,ParticleID_4,reg,G-test neighbours,0.786677800823432,50,1.701818400000775
+miniboone,ParticleID_4,reg,G-test L1 neighbours,0.786677800823432,50,1.7101004999994984
+miniboone,ParticleID_4,reg,MI top-k,0.6891296346844855,11,0.5254707000003691
+miniboone,ParticleID_4,reg,random k,0.5166495144892032,11,
+miniboone,ParticleID_5,reg,all,0.816461375157362,50,1.6978396999993492
+miniboone,ParticleID_5,reg,supervised top-k,0.8067804941762317,13,2.2938989999993282
+miniboone,ParticleID_5,reg,DIADA neighbours,0.7788533228288315,13,0.641293499999847
+miniboone,ParticleID_5,reg,DIADA component,0.816461375157362,50,1.7138088000001517
+miniboone,ParticleID_5,reg,G-test neighbours,0.816461375157362,50,1.7206676000005245
+miniboone,ParticleID_5,reg,G-test L1 neighbours,0.816461375157362,50,1.7409529999995357
+miniboone,ParticleID_5,reg,MI top-k,0.7414226862994897,13,0.5921715999993467
+miniboone,ParticleID_5,reg,random k,0.5180145174023333,13,
+miniboone,ParticleID_6,reg,all,0.692002026149509,50,1.7642311999998128
+miniboone,ParticleID_6,reg,supervised top-k,0.6774362723022592,18,2.554774900000666
+miniboone,ParticleID_6,reg,DIADA neighbours,0.6398908799608303,18,0.7585927000000083
+miniboone,ParticleID_6,reg,DIADA component,0.692002026149509,50,1.7734585999996852
+miniboone,ParticleID_6,reg,G-test neighbours,0.692002026149509,50,1.7671174999995856
+miniboone,ParticleID_6,reg,G-test L1 neighbours,0.692002026149509,50,1.7679346000004443
+miniboone,ParticleID_6,reg,MI top-k,0.6431694600407749,18,0.7575509999996939
+miniboone,ParticleID_6,reg,random k,0.5618698280436137,18,
+miniboone,ParticleID_7,reg,all,0.9248977842812056,50,1.9012375000002066
+miniboone,ParticleID_7,reg,supervised top-k,0.9212796050742997,22,2.9035209000003306
+miniboone,ParticleID_7,reg,DIADA neighbours,0.8987744740485881,22,0.9684502999998585
+miniboone,ParticleID_7,reg,DIADA component,0.9248977842812056,50,1.9015367999991213
+miniboone,ParticleID_7,reg,G-test neighbours,0.9248977842812056,50,1.918380199999774
+miniboone,ParticleID_7,reg,G-test L1 neighbours,0.9248977842812056,50,1.9243913000000248
+miniboone,ParticleID_7,reg,MI top-k,0.8939411633014238,22,0.9480464999996912
+miniboone,ParticleID_7,reg,random k,0.890000335573928,22,
+miniboone,ParticleID_8,reg,all,0.9281435354589216,50,1.9866603000000396
+miniboone,ParticleID_8,reg,supervised top-k,0.9189552767237988,18,2.8721017999996548
+miniboone,ParticleID_8,reg,DIADA neighbours,0.9053616957244601,18,0.8472427000006064
+miniboone,ParticleID_8,reg,DIADA component,0.9281435354589216,50,1.9953527999996368
+miniboone,ParticleID_8,reg,G-test neighbours,0.9281435354589216,50,1.9863019000003987
+miniboone,ParticleID_8,reg,G-test L1 neighbours,0.9281435354589216,50,2.0063123999998425
+miniboone,ParticleID_8,reg,MI top-k,0.9031236470068288,18,0.811657500000365
+miniboone,ParticleID_8,reg,random k,0.8410119238571762,18,
+miniboone,ParticleID_9,reg,all,0.6945600951444999,50,1.8042846999996982
+miniboone,ParticleID_9,reg,supervised top-k,0.6474069677352714,11,2.3746802999994543
+miniboone,ParticleID_9,reg,DIADA neighbours,0.6019305284845657,11,0.5209819000001517
+miniboone,ParticleID_9,reg,DIADA component,0.6945600951444999,50,1.78983049999988
+miniboone,ParticleID_9,reg,G-test neighbours,0.6945600951444999,50,1.832885400000123
+miniboone,ParticleID_9,reg,G-test L1 neighbours,0.6945600951444999,50,1.8572146000005887
+miniboone,ParticleID_9,reg,MI top-k,0.6025357584535562,11,0.5453800000004776
+miniboone,ParticleID_9,reg,random k,0.48833596328783235,11,
+miniboone,ParticleID_10,reg,all,0.8683655997972585,50,1.8448340000004464
+miniboone,ParticleID_10,reg,supervised top-k,0.7224442520641231,5,2.2177810000002864
+miniboone,ParticleID_10,reg,DIADA neighbours,0.6283433181531131,5,0.36160059999929217
+miniboone,ParticleID_10,reg,DIADA component,0.8683655997972585,50,1.883454800000436
+miniboone,ParticleID_10,reg,G-test neighbours,0.8683655997972585,50,1.90033350000067
+miniboone,ParticleID_10,reg,G-test L1 neighbours,0.8683655997972585,50,1.8576793000001999
+miniboone,ParticleID_10,reg,MI top-k,0.6205639333108335,5,0.3665344000000914
+miniboone,ParticleID_10,reg,random k,0.30394828517041034,5,
+miniboone,ParticleID_11,reg,all,0.8973129708575278,50,1.8027991000008114
+miniboone,ParticleID_11,reg,supervised top-k,0.8365839954189189,5,2.209383300000809
+miniboone,ParticleID_11,reg,DIADA neighbours,0.8202221642042633,5,0.38753949999954784
+miniboone,ParticleID_11,reg,DIADA component,0.8973129708575278,50,1.8012269999999262
+miniboone,ParticleID_11,reg,G-test neighbours,0.8975271809437123,49,1.7466912999998385
+miniboone,ParticleID_11,reg,G-test L1 neighbours,0.8975271809437123,49,1.802527600000758
+miniboone,ParticleID_11,reg,MI top-k,0.8024468025981218,5,0.3845593000005465
+miniboone,ParticleID_11,reg,random k,0.28365564792260134,5,
+miniboone,ParticleID_12,reg,all,0.4795658836290838,50,1.5926915999998528
+miniboone,ParticleID_12,reg,supervised top-k,0.4719131648329046,13,2.1679322999998476
+miniboone,ParticleID_12,reg,DIADA neighbours,0.39927038151653094,13,0.547930599999745
+miniboone,ParticleID_12,reg,DIADA component,0.4795658836290838,50,1.5472466999999597
+miniboone,ParticleID_12,reg,G-test neighbours,0.48021100183893217,49,1.5601754999997866
+miniboone,ParticleID_12,reg,G-test L1 neighbours,0.48021100183893217,49,1.5629964999998265
+miniboone,ParticleID_12,reg,MI top-k,0.39874387004910383,13,0.5799337999997078
+miniboone,ParticleID_12,reg,random k,0.32491849598793626,13,
+miniboone,ParticleID_13,reg,all,0.8988862358272649,50,1.7799779999995735
+miniboone,ParticleID_13,reg,supervised top-k,0.8889792045790367,11,2.3387237999995705
+miniboone,ParticleID_13,reg,DIADA neighbours,0.8845261840642087,11,0.5898729000000458
+miniboone,ParticleID_13,reg,DIADA component,0.8988862358272649,50,1.8130759000005128
+miniboone,ParticleID_13,reg,G-test neighbours,0.8988862358272649,50,1.8020908999997118
+miniboone,ParticleID_13,reg,G-test L1 neighbours,0.8988862358272649,50,1.8115711999998894
+miniboone,ParticleID_13,reg,MI top-k,0.8824398806337852,11,0.5748204999999871
+miniboone,ParticleID_13,reg,random k,0.6953850515888927,11,
+miniboone,ParticleID_14,reg,all,0.9725953448183835,50,1.9577441999999792
+miniboone,ParticleID_14,reg,supervised top-k,0.9689680384659121,17,2.826338400000168
+miniboone,ParticleID_14,reg,DIADA neighbours,0.9551113577825725,17,0.8254457000002731
+miniboone,ParticleID_14,reg,DIADA component,0.9725953448183835,50,1.9947437999999238
+miniboone,ParticleID_14,reg,G-test neighbours,0.9725953448183835,50,1.9539930000000822
+miniboone,ParticleID_14,reg,G-test L1 neighbours,0.9725953448183835,50,1.9571677000003547
+miniboone,ParticleID_14,reg,MI top-k,0.9550581800870568,17,0.8578232999998363
+miniboone,ParticleID_14,reg,random k,0.9154037688513744,17,
+miniboone,ParticleID_15,reg,all,0.9955975540291879,50,1.9364832000001115
+miniboone,ParticleID_15,reg,supervised top-k,0.9947668744608246,17,2.722287700000379
+miniboone,ParticleID_15,reg,DIADA neighbours,0.9930625953795627,17,0.8233441000002131
+miniboone,ParticleID_15,reg,DIADA component,0.9955975540291879,50,1.93092710000019
+miniboone,ParticleID_15,reg,G-test neighbours,0.9955975540291879,50,1.9443922000000384
+miniboone,ParticleID_15,reg,G-test L1 neighbours,0.9955975540291879,50,1.9266145000001416
+miniboone,ParticleID_15,reg,MI top-k,0.9882588055237148,17,0.7928210999998555
+miniboone,ParticleID_15,reg,random k,0.9876192403670015,17,
+miniboone,ParticleID_16,reg,all,0.9958717935089894,50,1.9225500000002285
+miniboone,ParticleID_16,reg,supervised top-k,0.9958554587083704,28,3.0694995000003473
+miniboone,ParticleID_16,reg,DIADA neighbours,0.9949518967446714,28,1.1380330000001777
+miniboone,ParticleID_16,reg,DIADA component,0.9958717935089894,50,1.9011812999997346
+miniboone,ParticleID_16,reg,G-test neighbours,0.9958717935089894,50,1.885283900000104
+miniboone,ParticleID_16,reg,G-test L1 neighbours,0.9958717935089894,50,1.8927638000004663
+miniboone,ParticleID_16,reg,MI top-k,0.9948947952841718,28,1.1310502000005727
+miniboone,ParticleID_16,reg,random k,0.9918753372811477,28,
+miniboone,ParticleID_17,reg,all,0.7557711217568697,50,1.571979399999691
+miniboone,ParticleID_17,reg,supervised top-k,0.563314963304274,5,1.9170690999999351
+miniboone,ParticleID_17,reg,DIADA neighbours,0.27287769261434447,5,0.3190277000003334
+miniboone,ParticleID_17,reg,DIADA component,0.7557711217568697,50,1.5695547000004808
+miniboone,ParticleID_17,reg,G-test neighbours,0.7557711217568697,50,1.5698620000002848
+miniboone,ParticleID_17,reg,G-test L1 neighbours,0.7557711217568697,50,1.5864931000005527
+miniboone,ParticleID_17,reg,MI top-k,0.3769823463851043,5,0.320636999999806
+miniboone,ParticleID_17,reg,random k,0.21129038893137894,5,
+miniboone,ParticleID_18,reg,all,0.8646973240923425,50,1.9885062999992442
+miniboone,ParticleID_18,reg,supervised top-k,0.823471515149001,10,2.57666479999898
+miniboone,ParticleID_18,reg,DIADA neighbours,0.7979857684631602,10,0.5378544999994119
+miniboone,ParticleID_18,reg,DIADA component,0.8646973240923425,50,1.985976999999366
+miniboone,ParticleID_18,reg,G-test neighbours,0.8646973240923425,50,2.0192187000002377
+miniboone,ParticleID_18,reg,G-test L1 neighbours,0.8646973240923425,50,2.0259361999997054
+miniboone,ParticleID_18,reg,MI top-k,0.7851296296172862,10,0.5283079999999245
+miniboone,ParticleID_18,reg,random k,0.6364380651963882,10,
+miniboone,ParticleID_19,reg,all,-5.8336545330384126e-05,50,1.2141438999997263
+miniboone,ParticleID_19,reg,supervised top-k,-6.872378227695819e-05,7,1.6339923999994426
+miniboone,ParticleID_19,reg,DIADA neighbours,-6.879028930750763e-05,7,0.35076389999994717
+miniboone,ParticleID_19,reg,DIADA component,-5.8336545330384126e-05,50,1.2030554000002667
+miniboone,ParticleID_19,reg,G-test neighbours,-5.8336545330384126e-05,50,1.2242461000005278
+miniboone,ParticleID_19,reg,G-test L1 neighbours,-5.8336545330384126e-05,50,1.2151500999998461
+miniboone,ParticleID_19,reg,MI top-k,-6.88459864508495e-05,7,0.36821770000005927
+miniboone,ParticleID_19,reg,random k,-6.874342089058239e-05,7,
+miniboone,ParticleID_20,reg,all,0.9314204949135153,50,1.8116883000002417
+miniboone,ParticleID_20,reg,supervised top-k,0.9177914076069255,14,2.469403600000078
+miniboone,ParticleID_20,reg,DIADA neighbours,0.9075264807756099,14,0.6407938000002105
+miniboone,ParticleID_20,reg,DIADA component,0.9314204949135153,50,1.8297877000004519
+miniboone,ParticleID_20,reg,G-test neighbours,0.9314204949135153,50,1.8394243000002461
+miniboone,ParticleID_20,reg,G-test L1 neighbours,0.9314204949135153,50,1.8129541999996945
+miniboone,ParticleID_20,reg,MI top-k,0.9135416926123606,14,0.6892321000004813
+miniboone,ParticleID_20,reg,random k,0.8361695079098271,14,
+miniboone,ParticleID_21,reg,all,0.8119847466824626,50,1.9666120000001683
+miniboone,ParticleID_21,reg,supervised top-k,0.685747381717332,5,2.359968700000536
+miniboone,ParticleID_21,reg,DIADA neighbours,0.5815868178590957,5,0.38398659999984375
+miniboone,ParticleID_21,reg,DIADA component,0.8119847466824626,50,1.9458998999998585
+miniboone,ParticleID_21,reg,G-test neighbours,0.8119847466824626,50,1.978465099999994
+miniboone,ParticleID_21,reg,G-test L1 neighbours,0.8119847466824626,50,1.9679639999994833
+miniboone,ParticleID_21,reg,MI top-k,0.624808169473262,5,0.3633155999996234
+miniboone,ParticleID_21,reg,random k,0.35403342454966963,5,
+miniboone,ParticleID_22,reg,all,0.9691031358374177,50,1.6842526000000362
+miniboone,ParticleID_22,reg,supervised top-k,0.9679416935458426,19,2.472749499999736
+miniboone,ParticleID_22,reg,DIADA neighbours,0.9646217492314748,19,0.7454382000005353
+miniboone,ParticleID_22,reg,DIADA component,0.9691031358374177,50,1.7074024999992616
+miniboone,ParticleID_22,reg,G-test neighbours,0.9691031358374177,50,1.6756550000000061
+miniboone,ParticleID_22,reg,G-test L1 neighbours,0.9691031358374177,50,1.6791438999998718
+miniboone,ParticleID_22,reg,MI top-k,0.9644405628745009,19,0.7546234000001277
+miniboone,ParticleID_22,reg,random k,0.9386107432310973,19,
+miniboone,ParticleID_23,reg,all,0.8087147903516814,50,1.7467570999997406
+miniboone,ParticleID_23,reg,supervised top-k,0.8162906002149767,19,2.5562314999997398
+miniboone,ParticleID_23,reg,DIADA neighbours,0.7777336713630131,19,0.7885869000001549
+miniboone,ParticleID_23,reg,DIADA component,0.8087147903516814,50,1.7426453999996738
+miniboone,ParticleID_23,reg,G-test neighbours,0.8087147903516814,50,1.7599436999998943
+miniboone,ParticleID_23,reg,G-test L1 neighbours,0.8087147903516814,50,1.7415597999997772
+miniboone,ParticleID_23,reg,MI top-k,0.7783261452994475,19,0.7499902999998085
+miniboone,ParticleID_23,reg,random k,0.7147051529941787,19,
+miniboone,ParticleID_24,reg,all,0.5750687141965987,50,1.4900813000003836
+miniboone,ParticleID_24,reg,supervised top-k,0.4678000264441555,6,1.8634383000007801
+miniboone,ParticleID_24,reg,DIADA neighbours,0.34879580271406396,6,0.3668257999997877
+miniboone,ParticleID_24,reg,DIADA component,0.5750687141965987,50,1.5135117999998329
+miniboone,ParticleID_24,reg,G-test neighbours,0.5750687141965987,50,1.5734792000002926
+miniboone,ParticleID_24,reg,G-test L1 neighbours,0.5750687141965987,50,1.5412482000001546
+miniboone,ParticleID_24,reg,MI top-k,0.4678000264441555,6,0.3671358000001419
+miniboone,ParticleID_24,reg,random k,0.29329311561691723,6,
+miniboone,ParticleID_25,reg,all,0.9562061611728465,50,1.725263299999824
+miniboone,ParticleID_25,reg,supervised top-k,0.9513452455158438,16,2.4483840999992026
+miniboone,ParticleID_25,reg,DIADA neighbours,0.9475926069349452,16,0.7091110999999728
+miniboone,ParticleID_25,reg,DIADA component,0.9562061611728465,50,1.6934234000000288
+miniboone,ParticleID_25,reg,G-test neighbours,0.9562061611728465,50,1.7410364000006666
+miniboone,ParticleID_25,reg,G-test L1 neighbours,0.9562061611728465,50,1.7337522999996509
+miniboone,ParticleID_25,reg,MI top-k,0.9489476138710469,16,0.7102911999991193
+miniboone,ParticleID_25,reg,random k,0.8134106903830348,16,
+miniboone,ParticleID_26,reg,all,0.6210055531553431,50,1.6657529000003706
+miniboone,ParticleID_26,reg,supervised top-k,0.5706907634146443,13,2.2612017000001288
+miniboone,ParticleID_26,reg,DIADA neighbours,0.5201955912855316,13,0.6029724999998507
+miniboone,ParticleID_26,reg,DIADA component,0.6210055531553431,50,1.646644099999321
+miniboone,ParticleID_26,reg,G-test neighbours,0.6210055531553431,50,1.64063890000034
+miniboone,ParticleID_26,reg,G-test L1 neighbours,0.6210055531553431,50,1.656532299999526
+miniboone,ParticleID_26,reg,MI top-k,0.5359822292577416,13,0.5931921999999759
+miniboone,ParticleID_26,reg,random k,0.505584772373694,13,
+miniboone,ParticleID_27,reg,all,0.8952459953779152,50,1.951839000000291
+miniboone,ParticleID_27,reg,supervised top-k,0.8878203677172211,14,2.6424470000001747
+miniboone,ParticleID_27,reg,DIADA neighbours,0.8595089103240852,14,0.7012266000001546
+miniboone,ParticleID_27,reg,DIADA component,0.8952459953779152,50,1.972716500000388
+miniboone,ParticleID_27,reg,G-test neighbours,0.8952459953779152,50,1.9065165000001798
+miniboone,ParticleID_27,reg,G-test L1 neighbours,0.8952459953779152,50,1.926175499999772
+miniboone,ParticleID_27,reg,MI top-k,0.8504101766290277,14,0.6757155000004786
+miniboone,ParticleID_27,reg,random k,0.8161828408560869,14,
+miniboone,ParticleID_28,reg,all,0.9019723147002761,50,2.02839159999985
+miniboone,ParticleID_28,reg,supervised top-k,0.8458878581896454,8,2.554193899999518
+miniboone,ParticleID_28,reg,DIADA neighbours,0.7490110311849174,8,0.46404030000030616
+miniboone,ParticleID_28,reg,DIADA component,0.9019723147002761,50,2.0145959000001312
+miniboone,ParticleID_28,reg,G-test neighbours,0.9019723147002761,50,2.0030594999998357
+miniboone,ParticleID_28,reg,G-test L1 neighbours,0.9019723147002761,50,2.0205746999999974
+miniboone,ParticleID_28,reg,MI top-k,0.7502444305986171,8,0.46697390000008454
+miniboone,ParticleID_28,reg,random k,0.49455862739029116,8,
+miniboone,ParticleID_29,reg,all,0.916952612952249,50,1.9495453999998062
+miniboone,ParticleID_29,reg,supervised top-k,0.9071116145904918,15,2.7058879999995042
+miniboone,ParticleID_29,reg,DIADA neighbours,0.8720711832935834,15,0.7236778999995295
+miniboone,ParticleID_29,reg,DIADA component,0.916952612952249,50,1.9444561999998768
+miniboone,ParticleID_29,reg,G-test neighbours,0.916952612952249,50,1.9282075999999506
+miniboone,ParticleID_29,reg,G-test L1 neighbours,0.916952612952249,50,1.9511938000005102
+miniboone,ParticleID_29,reg,MI top-k,0.8676773225004867,15,0.6991066000000501
+miniboone,ParticleID_29,reg,random k,0.8032533158017774,15,
+miniboone,ParticleID_30,reg,all,0.9564126841537555,50,2.0281316999999035
+miniboone,ParticleID_30,reg,supervised top-k,0.9490079514806506,20,2.9889579000000595
+miniboone,ParticleID_30,reg,DIADA neighbours,0.912840053787756,20,0.8945078000006106
+miniboone,ParticleID_30,reg,DIADA component,0.9564126841537555,50,2.006182699999954
+miniboone,ParticleID_30,reg,G-test neighbours,0.9564126841537555,50,1.9999563999999737
+miniboone,ParticleID_30,reg,G-test L1 neighbours,0.9564126841537555,50,1.9827868000002127
+miniboone,ParticleID_30,reg,MI top-k,0.9128814841633712,20,0.8809731999999713
+miniboone,ParticleID_30,reg,random k,0.8829907872649659,20,
+miniboone,ParticleID_31,reg,all,0.9263384241530821,50,1.9459307000006447
+miniboone,ParticleID_31,reg,supervised top-k,0.92370164003624,27,3.1402708000005077
+miniboone,ParticleID_31,reg,DIADA neighbours,0.9206519287232435,27,1.1908947000001717
+miniboone,ParticleID_31,reg,DIADA component,0.9263384241530821,50,1.9554188000001886
+miniboone,ParticleID_31,reg,G-test neighbours,0.9263384241530821,50,1.9752220999998826
+miniboone,ParticleID_31,reg,G-test L1 neighbours,0.9263384241530821,50,1.958816399999705
+miniboone,ParticleID_31,reg,MI top-k,0.9207190334614821,27,1.1738240000004225
+miniboone,ParticleID_31,reg,random k,0.8837827678197098,27,
+miniboone,ParticleID_32,reg,all,0.9287530992734742,50,1.7027424000007159
+miniboone,ParticleID_32,reg,supervised top-k,0.9251632568053688,10,2.2347283000008247
+miniboone,ParticleID_32,reg,DIADA neighbours,0.9172487480822571,10,0.5419376999998349
+miniboone,ParticleID_32,reg,DIADA component,0.9287530992734742,50,1.658890099999553
+miniboone,ParticleID_32,reg,G-test neighbours,0.9287530992734742,50,1.6745579999997062
+miniboone,ParticleID_32,reg,G-test L1 neighbours,0.9287530992734742,50,1.7049602000006416
+miniboone,ParticleID_32,reg,MI top-k,0.9222851193144063,10,0.5530634000006103
+miniboone,ParticleID_32,reg,random k,0.5357159399280651,10,
+miniboone,ParticleID_33,reg,all,0.9383204112812814,50,2.04639539999971
+miniboone,ParticleID_33,reg,supervised top-k,0.8613457150836875,7,2.4973858999992444
+miniboone,ParticleID_33,reg,DIADA neighbours,0.8500666894997216,7,0.4470430999999735
+miniboone,ParticleID_33,reg,DIADA component,0.9383204112812814,50,2.03596540000035
+miniboone,ParticleID_33,reg,G-test neighbours,0.9383204112812814,50,2.0286958000006052
+miniboone,ParticleID_33,reg,G-test L1 neighbours,0.9384653359872618,49,1.99652690000039
+miniboone,ParticleID_33,reg,MI top-k,0.856746341213585,7,0.4394337000003361
+miniboone,ParticleID_33,reg,random k,0.6462925454580164,7,
+miniboone,ParticleID_34,reg,all,0.6935756065428628,50,1.884516099999928
+miniboone,ParticleID_34,reg,supervised top-k,0.6845625319381976,19,2.741152399999919
+miniboone,ParticleID_34,reg,DIADA neighbours,0.6438760595670139,19,0.8179131999995661
+miniboone,ParticleID_34,reg,DIADA component,0.6935756065428628,50,1.856485899999825
+miniboone,ParticleID_34,reg,G-test neighbours,0.6935756065428628,50,1.8420443000004525
+miniboone,ParticleID_34,reg,G-test L1 neighbours,0.6935756065428628,50,1.8577525000000605
+miniboone,ParticleID_34,reg,MI top-k,0.6318260618220651,19,0.8831898999997065
+miniboone,ParticleID_34,reg,random k,0.618759202302356,19,
+miniboone,ParticleID_35,reg,all,0.9244813494605715,50,2.0604842000002463
+miniboone,ParticleID_35,reg,supervised top-k,0.8998590796934915,13,2.8164575999999215
+miniboone,ParticleID_35,reg,DIADA neighbours,0.79927336560038,13,0.6889522000001307
+miniboone,ParticleID_35,reg,DIADA component,0.9244813494605715,50,2.0591881000000285
+miniboone,ParticleID_35,reg,G-test neighbours,0.9244813494605715,50,2.085746700000527
+miniboone,ParticleID_35,reg,G-test L1 neighbours,0.9244813494605715,50,2.06183559999954
+miniboone,ParticleID_35,reg,MI top-k,0.7584247099570073,13,0.7051507000005586
+miniboone,ParticleID_35,reg,random k,0.6358192163681718,13,
+miniboone,ParticleID_36,reg,all,0.8358922270842919,50,1.712010299999747
+miniboone,ParticleID_36,reg,supervised top-k,0.8284511382165483,13,2.3014275999994425
+miniboone,ParticleID_36,reg,DIADA neighbours,0.8114041927371691,13,0.5747695000000022
+miniboone,ParticleID_36,reg,DIADA component,0.8358922270842919,50,1.7153188000002046
+miniboone,ParticleID_36,reg,G-test neighbours,0.8358922270842919,50,1.7078914000003351
+miniboone,ParticleID_36,reg,G-test L1 neighbours,0.8358922270842919,50,1.666674599999169
+miniboone,ParticleID_36,reg,MI top-k,0.8145119763761367,13,0.5831336000001102
+miniboone,ParticleID_36,reg,random k,0.7343961050138161,13,
+miniboone,ParticleID_37,reg,all,0.9335582792240797,50,1.6458876999995482
+miniboone,ParticleID_37,reg,supervised top-k,0.9329286189831253,19,2.3872601999992185
+miniboone,ParticleID_37,reg,DIADA neighbours,0.9321329224397417,19,0.7782035000000178
+miniboone,ParticleID_37,reg,DIADA component,0.9335582792240797,50,1.6616465999995853
+miniboone,ParticleID_37,reg,G-test neighbours,0.9335582792240797,50,1.6706500999998752
+miniboone,ParticleID_37,reg,G-test L1 neighbours,0.9335582792240797,50,1.6591208999998344
+miniboone,ParticleID_37,reg,MI top-k,0.9293489542038506,19,0.7799236000000747
+miniboone,ParticleID_37,reg,random k,0.8153487089200029,19,
+miniboone,ParticleID_38,reg,all,0.7893609491510403,50,1.8966676000000007
+miniboone,ParticleID_38,reg,supervised top-k,0.6891122808506667,4,2.2253947999997763
+miniboone,ParticleID_38,reg,DIADA neighbours,0.6210381009603508,4,0.30164199999944685
+miniboone,ParticleID_38,reg,DIADA component,0.7893609491510403,50,1.8766901000008147
+miniboone,ParticleID_38,reg,G-test neighbours,0.7893609491510403,50,1.8780423999996856
+miniboone,ParticleID_38,reg,G-test L1 neighbours,0.7893609491510403,50,1.897047399999792
+miniboone,ParticleID_38,reg,MI top-k,0.5755246288888967,4,0.3265387000001283
+miniboone,ParticleID_38,reg,random k,0.3270558279050014,4,
+miniboone,ParticleID_39,reg,all,0.9320878246273455,50,1.9428484999998545
+miniboone,ParticleID_39,reg,supervised top-k,0.930218254962,19,2.846859599999334
+miniboone,ParticleID_39,reg,DIADA neighbours,0.9258143162587793,19,0.9455267000003005
+miniboone,ParticleID_39,reg,DIADA component,0.9320878246273455,50,1.9402280999993309
+miniboone,ParticleID_39,reg,G-test neighbours,0.9320878246273455,50,1.9312187000004997
+miniboone,ParticleID_39,reg,G-test L1 neighbours,0.9320878246273455,50,1.9528842999998233
+miniboone,ParticleID_39,reg,MI top-k,0.9219246768582792,19,0.8903141000000687
+miniboone,ParticleID_39,reg,random k,0.8849808288300371,19,
+miniboone,ParticleID_40,reg,all,0.9422477517168508,50,2.136396500000046
+miniboone,ParticleID_40,reg,supervised top-k,0.927271427647344,10,2.8202774999999747
+miniboone,ParticleID_40,reg,DIADA neighbours,0.8787889120954828,10,0.5747212999995099
+miniboone,ParticleID_40,reg,DIADA component,0.9422477517168508,50,2.1184237999996185
+miniboone,ParticleID_40,reg,G-test neighbours,0.9422477517168508,50,2.1070888000003833
+miniboone,ParticleID_40,reg,G-test L1 neighbours,0.9422477517168508,50,2.1171752999998716
+miniboone,ParticleID_40,reg,MI top-k,0.9120902346397157,10,0.6510264999997162
+miniboone,ParticleID_40,reg,random k,0.7228202818276713,10,
+miniboone,ParticleID_41,reg,all,0.9324394911151004,50,2.02654689999963
+miniboone,ParticleID_41,reg,supervised top-k,0.9299569136578549,17,2.907532000000174
+miniboone,ParticleID_41,reg,DIADA neighbours,0.8704369407037259,17,0.7997719000004508
+miniboone,ParticleID_41,reg,DIADA component,0.9324394911151004,50,1.9920752999996694
+miniboone,ParticleID_41,reg,G-test neighbours,0.9324394911151004,50,2.0083885000003647
+miniboone,ParticleID_41,reg,G-test L1 neighbours,0.9324394911151004,50,2.0009691999994175
+miniboone,ParticleID_41,reg,MI top-k,0.8463702047010644,17,0.7950129999999263
+miniboone,ParticleID_41,reg,random k,0.7873712411813191,17,
+miniboone,ParticleID_42,reg,all,0.8595700154175845,50,1.7855485000000044
+miniboone,ParticleID_42,reg,supervised top-k,0.851455695029679,7,2.216163599999163
+miniboone,ParticleID_42,reg,DIADA neighbours,0.8283651592458291,7,0.433617000000595
+miniboone,ParticleID_42,reg,DIADA component,0.8595700154175845,50,1.8157203999999183
+miniboone,ParticleID_42,reg,G-test neighbours,0.8595700154175845,50,1.8156495000002906
+miniboone,ParticleID_42,reg,G-test L1 neighbours,0.8595700154175845,50,1.786847599999419
+miniboone,ParticleID_42,reg,MI top-k,0.8153893848456751,7,0.44042780000017956
+miniboone,ParticleID_42,reg,random k,0.3898901153510428,7,
+miniboone,ParticleID_43,reg,all,0.9064275318825366,50,1.6239426000001913
+miniboone,ParticleID_43,reg,supervised top-k,0.9020617321129542,12,2.1543090000004668
+miniboone,ParticleID_43,reg,DIADA neighbours,0.8995002766229878,12,0.5848912999999811
+miniboone,ParticleID_43,reg,DIADA component,0.9064275318825366,50,1.6234870999996929
+miniboone,ParticleID_43,reg,G-test neighbours,0.9064275318825366,50,1.6204730999997992
+miniboone,ParticleID_43,reg,G-test L1 neighbours,0.9064275318825366,50,1.6185417000006055
+miniboone,ParticleID_43,reg,MI top-k,0.9002730525895803,12,0.5473717000004399
+miniboone,ParticleID_43,reg,random k,0.7354942862661188,12,
+miniboone,ParticleID_44,reg,all,0.9675333257034713,50,1.3089193000005253
+miniboone,ParticleID_44,reg,supervised top-k,0.9655726802262299,13,1.8184891999999309
+miniboone,ParticleID_44,reg,DIADA neighbours,0.9343074839145245,13,0.46180960000037885
+miniboone,ParticleID_44,reg,DIADA component,0.9675333257034713,50,1.2997973999999886
+miniboone,ParticleID_44,reg,G-test neighbours,0.9675333257034713,50,1.3039751999995133
+miniboone,ParticleID_44,reg,G-test L1 neighbours,0.9675333257034713,50,1.3030792999998084
+miniboone,ParticleID_44,reg,MI top-k,0.9271790351303375,13,0.4644680999999764
+miniboone,ParticleID_44,reg,random k,0.8949184356993493,13,
+miniboone,ParticleID_45,reg,all,0.9632550227057183,50,2.007860100000471
+miniboone,ParticleID_45,reg,supervised top-k,0.9603394168130734,16,2.840205999999853
+miniboone,ParticleID_45,reg,DIADA neighbours,0.9365975083444402,16,0.7706984000005832
+miniboone,ParticleID_45,reg,DIADA component,0.9632550227057183,50,2.0151624999998603
+miniboone,ParticleID_45,reg,G-test neighbours,0.9632550227057183,50,2.037367500000073
+miniboone,ParticleID_45,reg,G-test L1 neighbours,0.9632550227057183,50,2.040100100000018
+miniboone,ParticleID_45,reg,MI top-k,0.9356816306170845,16,0.7364955000002738
+miniboone,ParticleID_45,reg,random k,0.9053889378827304,16,
+miniboone,ParticleID_46,reg,all,0.9640046840837546,50,1.9160547999999835
+miniboone,ParticleID_46,reg,supervised top-k,0.9457168123643318,12,2.5510199000000284
+miniboone,ParticleID_46,reg,DIADA neighbours,0.9249121447590646,12,0.6000797999995484
+miniboone,ParticleID_46,reg,DIADA component,0.9640046840837546,50,1.8825308999994377
+miniboone,ParticleID_46,reg,G-test neighbours,0.9640046840837546,50,1.8821611000003031
+miniboone,ParticleID_46,reg,G-test L1 neighbours,0.9640046840837546,50,1.8805762000001778
+miniboone,ParticleID_46,reg,MI top-k,0.9385432887045144,12,0.6154280999999173
+miniboone,ParticleID_46,reg,random k,0.8137214909706777,12,
+miniboone,ParticleID_47,reg,all,0.9163401030220801,50,1.9306830999994418
+miniboone,ParticleID_47,reg,supervised top-k,0.909216316225901,18,2.8176352999998926
+miniboone,ParticleID_47,reg,DIADA neighbours,0.8644414815578189,18,0.8130123000000822
+miniboone,ParticleID_47,reg,DIADA component,0.9163401030220801,50,1.9134300999994593
+miniboone,ParticleID_47,reg,G-test neighbours,0.9163401030220801,50,1.923554800000602
+miniboone,ParticleID_47,reg,G-test L1 neighbours,0.9163401030220801,50,1.9168634999996357
+miniboone,ParticleID_47,reg,MI top-k,0.8689751862094824,18,0.8324276999992435
+miniboone,ParticleID_47,reg,random k,0.8362730579137033,18,
+miniboone,ParticleID_48,reg,all,0.6715553587080718,50,1.6476093000001129
+miniboone,ParticleID_48,reg,supervised top-k,0.6469715127130945,11,2.1871664000000237
+miniboone,ParticleID_48,reg,DIADA neighbours,0.5210244355993849,11,0.5213179000002128
+miniboone,ParticleID_48,reg,DIADA component,0.6715553587080718,50,1.5875127000008433
+miniboone,ParticleID_48,reg,G-test neighbours,0.6715553587080718,50,1.59199770000032
+miniboone,ParticleID_48,reg,G-test L1 neighbours,0.6715553587080718,50,1.6235243000000992
+miniboone,ParticleID_48,reg,MI top-k,0.54242097633519,11,0.5133679000000484
+miniboone,ParticleID_48,reg,random k,0.5184766174140761,11,
+miniboone,ParticleID_49,reg,all,0.8113785152712512,50,2.119562099999712
+miniboone,ParticleID_49,reg,supervised top-k,0.401064043060665,2,2.404111499999999
+miniboone,ParticleID_49,reg,DIADA neighbours,0.23141474375996596,2,0.2824458999994022
+miniboone,ParticleID_49,reg,DIADA component,0.8113785152712512,50,2.0649665000000823
+miniboone,ParticleID_49,reg,G-test neighbours,0.8113785152712512,50,2.0415241999999125
+miniboone,ParticleID_49,reg,G-test L1 neighbours,0.8113785152712512,50,2.0875160999994478
+miniboone,ParticleID_49,reg,MI top-k,0.2773728264085614,2,0.2718339000002743
+miniboone,ParticleID_49,reg,random k,0.06464252061779108,2,

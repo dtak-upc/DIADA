@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+mmd,drive_diagnosis,1,T1,same,8.76,,NUM14,NUM17,NUM11,same
+mmd,drive_diagnosis,1,T1_small,same,3.62,,NUM14,NUM17,NUM11,same
+mmd,drive_diagnosis,1,T2,region,8.57,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T2_nolap,region_unverifiable,8.59,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T3_level,variation,8.5,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T3_slope,variation,8.57,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T3_flip,variation,8.51,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T3_weak,variation,8.64,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T4_blend,relationship,8.72,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T4_add,relationship,8.47,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T5,none,8.76,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T_mix,mix,8.86,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T4_swap,relationship,8.5,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T_saturate,region,8.47,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,T_form,variation,8.64,,NUM14,NUM17,NUM11,differs
+mmd,drive_diagnosis,1,U_unit,unit,8.79,,NUM14,NUM17,NUM11,differs

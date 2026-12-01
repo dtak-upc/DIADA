@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,appliances,1,T1,same,3.28,,T7,T9,rv2,same
+ours,appliances,1,T1_small,same,2.28,,T7,T9,rv2,same
+ours,appliances,1,T2,region,3.53,T7,T7,T9,rv2,region
+ours,appliances,1,T2_nolap,region_unverifiable,5.93,Press_mm_hg+RH_5+T1+T2+T3+T5+T7+T9,T7,T9,rv2,region_unverifiable
+ours,appliances,1,T3_level,variation,2.95,Press_mm_hg+RH_5+T1+T2+T3+T5+T7+T9,T7,T9,rv2,variation
+ours,appliances,1,T3_slope,variation,3.34,Press_mm_hg+RH_5+T1+T2+T3+T5+T7+T9,T7,T9,rv2,variation
+ours,appliances,1,T3_flip,variation,2.95,Press_mm_hg+RH_5+T1+T2+T3+T5+T7+T9,T7,T9,rv2,variation
+ours,appliances,1,T3_weak,variation,3.01,Press_mm_hg+T1+T3+T5+T7+T9,T7,T9,rv2,variation
+ours,appliances,1,T4_blend,relationship,3.08,Press_mm_hg+RH_5+T1+T2+T3+T5+T7+T9+rv1+rv2,T7,T9,rv2,relationship
+ours,appliances,1,T4_add,relationship,3.21,Press_mm_hg+RH_5+T1+T2+T3+T5+T7+T9+rv1+rv2,T7,T9,rv2,relationship
+ours,appliances,1,T5,none,0.31,,T7,T9,rv2,none
+ours,appliances,1,T_mix,mix,3.93,T7,T7,T9,rv2,mix
+ours,appliances,1,T4_swap,relationship,3.1,Press_mm_hg+RH_5+T1+T2+T3+T5+T7+T9+rv1+rv2,T7,T9,rv2,relationship
+ours,appliances,1,T_saturate,region,3.2,Press_mm_hg+T1+T2+T7,T7,T9,rv2,relationship
+ours,appliances,1,T_form,variation,3.08,T5+T7+T9,T7,T9,rv2,variation
+ours,appliances,1,U_unit,unit,2.86,T9,T7,T9,rv2,region_unverifiable

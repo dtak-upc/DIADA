@@ -1,0 +1,27 @@
+{
+ "offline_s": 0.6839673220019904,
+ "online_s": 162.0300265349979,
+ "materialize_s": 0.0,
+ "plan": [
+  "credit_amount",
+  "duration",
+  "checking_status",
+  "property_magnitude",
+  "purpose"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.6975717439293597,
+  "join_paths": 5
+ },
+ "n_added": 5,
+ "added_columns": [
+  "credit_amount",
+  "duration",
+  "checking_status",
+  "property_magnitude",
+  "purpose"
+ ]
+}

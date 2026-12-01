@@ -1,0 +1,165 @@
+{
+  "target": "price",
+  "task": "regression",
+  "schema": [
+    "price",
+    "bedrooms",
+    "bathrooms",
+    "sqft_living",
+    "grade",
+    "yr_built",
+    "lat",
+    "long"
+  ],
+  "coverage_column": "lat",
+  "group": [
+    "date_year",
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "candidates": {
+    "redundant": {
+      "category": "redundant",
+      "direct": []
+    },
+    "small": {
+      "category": "redundant",
+      "direct": []
+    },
+    "coverage": {
+      "category": "values",
+      "direct": [
+        "lat"
+      ],
+      "note": "lat in its upper 40%"
+    },
+    "natural": {
+      "category": null,
+      "direct": null,
+      "note": "date_year in [1] instead of [0]"
+    },
+    "level": {
+      "category": "values",
+      "direct": [
+        "sqft_living"
+      ],
+      "note": "sqft_living x 0.0929 (square feet -> square metres)"
+    },
+    "rule": {
+      "category": "relations",
+      "direct": [],
+      "changed_column": "price",
+      "note": "price follows yr_built"
+    },
+    "noise": {
+      "category": "broken",
+      "direct": []
+    },
+    "wrong": {
+      "category": "wrong_match",
+      "direct": [
+        "sqft_living"
+      ],
+      "note": "sqft_living holds sqft_lot"
+    }
+  },
+  "true_source": {
+    "redundant": {
+      "price": "price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft_living": "sqft_living",
+      "grade": "grade",
+      "yr_built": "yr_built",
+      "lat": "lat",
+      "long": "long"
+    },
+    "small": {
+      "price": "price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft_living": "sqft_living",
+      "grade": "grade",
+      "yr_built": "yr_built",
+      "lat": "lat",
+      "long": "long"
+    },
+    "coverage": {
+      "price": "price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft_living": "sqft_living",
+      "grade": "grade",
+      "yr_built": "yr_built",
+      "lat": "lat",
+      "long": "long"
+    },
+    "natural": {
+      "price": "price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft_living": "sqft_living",
+      "grade": "grade",
+      "yr_built": "yr_built",
+      "lat": "lat",
+      "long": "long"
+    },
+    "level": {
+      "price": "price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft_living": "sqft_living",
+      "grade": "grade",
+      "yr_built": "yr_built",
+      "lat": "lat",
+      "long": "long"
+    },
+    "rule": {
+      "price": "price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft_living": "sqft_living",
+      "grade": "grade",
+      "yr_built": "yr_built",
+      "lat": "lat",
+      "long": "long"
+    },
+    "noise": {
+      "price": "price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft_living": "sqft_living",
+      "grade": "grade",
+      "yr_built": "yr_built",
+      "lat": "lat",
+      "long": "long"
+    },
+    "wrong": {
+      "price": "price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft_living": "sqft_lot",
+      "grade": "grade",
+      "yr_built": "yr_built",
+      "lat": "lat",
+      "long": "long"
+    }
+  },
+  "rows": {
+    "Q": 3000,
+    "Q_test": 1000,
+    "full_test": 2000,
+    "redundant": 3000,
+    "small": 300,
+    "coverage": 3000,
+    "natural": 3000,
+    "level": 3000,
+    "rule": 3000,
+    "noise": 3000,
+    "wrong": 3000
+  }
+}

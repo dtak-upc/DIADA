@@ -1,0 +1,38 @@
+{
+ "offline_s": 13.149639193001349,
+ "online_s": 19.175216143998114,
+ "runtime_s": 17.491503641002055,
+ "plan": [
+  "table_2_6.csv.nextwordregress_median",
+  "table_2_6.csv.titleno_min",
+  "table_2_6.csv.wordno_min",
+  "table_2_4.csv.lastsacclen_min",
+  "table_2_5.csv.p2stfixation_median",
+  "table_2_5.csv.firstsacclen_min",
+  "table_2_6.csv.regressdur_min",
+  "table_1_3.csv.p1stfixation_median"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 8,
+ "added_columns": [
+  "table_1_3.csv.p1stfixation_median",
+  "table_2_4.csv.lastsacclen_min",
+  "table_2_5.csv.p2stfixation_median",
+  "table_2_5.csv.firstsacclen_min",
+  "table_2_6.csv.nextwordregress_median",
+  "table_2_6.csv.titleno_min",
+  "table_2_6.csv.wordno_min",
+  "table_2_6.csv.regressdur_min"
+ ]
+}

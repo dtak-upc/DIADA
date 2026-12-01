@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+corr,nasa,0,T1,same,0.03,,sensor_8,sensor_13,sensor_3,same
+corr,nasa,0,T1_small,same,0.03,,sensor_8,sensor_13,sensor_3,same
+corr,nasa,0,T2,region,0.05,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_5+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+corr,nasa,0,T2_nolap,region_unverifiable,0.05,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_5+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+corr,nasa,0,T3_level,variation,0.03,,sensor_8,sensor_13,sensor_3,same
+corr,nasa,0,T3_slope,variation,0.03,sensor_13+sensor_8,sensor_8,sensor_13,sensor_3,variation
+corr,nasa,0,T3_flip,variation,0.03,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+corr,nasa,0,T3_weak,variation,0.03,sensor_13+sensor_14+sensor_8,sensor_8,sensor_13,sensor_3,variation
+corr,nasa,0,T4_blend,relationship,0.04,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+corr,nasa,0,T4_add,relationship,0.03,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+corr,nasa,0,T5,none,0.05,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_5+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,none
+corr,nasa,0,T_mix,mix,0.04,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_5+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+corr,nasa,0,T4_swap,relationship,0.03,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+corr,nasa,0,T_saturate,region,0.05,class+sensor_11+sensor_13+sensor_14+sensor_2+sensor_3+sensor_4+sensor_5+sensor_7+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+corr,nasa,0,T_form,variation,0.03,sensor_13+sensor_8,sensor_8,sensor_13,sensor_3,variation
+corr,nasa,0,U_unit,unit,0.03,,sensor_8,sensor_13,sensor_3,same

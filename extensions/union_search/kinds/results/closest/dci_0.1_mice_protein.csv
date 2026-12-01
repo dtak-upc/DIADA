@@ -1,0 +1,17 @@
+base,seed,candidate,truth,y,nodes,setting,answer,columns,seconds
+mice_protein,0,T1,same,pNR1_N,,0.1,no_relation_change,,4.56
+mice_protein,0,T1_small,same,pNR1_N,,0.1,no_relation_change,,0.69
+mice_protein,0,T2,region,pNR1_N,,0.1,variation,AMPKA_N+NR1_N+RRP1_N+SHH_N,0.83
+mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,,0.1,no_relation_change,,1.32
+mice_protein,0,T3_level,variation,pNR1_N,,0.1,no_relation_change,,1.29
+mice_protein,0,T3_slope,variation,pNR1_N,,0.1,variation,NR1_N+pNR1_N,1.42
+mice_protein,0,T3_flip,variation,pNR1_N,,0.1,variation,AMPKA_N+NR1_N+pNR1_N,1.49
+mice_protein,0,T3_weak,variation,pNR1_N,,0.1,none,AMPKA_N+pNR1_N,1.34
+mice_protein,0,T4_blend,relationship,pNR1_N,,0.1,relationship,BRAF_N+pNR1_N,1.4
+mice_protein,0,T4_add,relationship,pNR1_N,,0.1,relationship,pELK_N+pNR1_N,1.39
+mice_protein,0,T5,none,pNR1_N,,0.1,none,AMPKA_N+BRAF_N+ERBB4_N+NR1_N+SHH_N+Ubiquitin_N+pAKT_N+pELK_N+pNR1_N,1.78
+mice_protein,0,T_mix,mix,pNR1_N,,0.1,no_relation_change,,1.27
+mice_protein,0,T4_swap,relationship,pNR1_N,,0.1,relationship,BRAF_N+NR1_N+pNR1_N,1.43
+mice_protein,0,T_saturate,region,pNR1_N,,0.1,relationship,AMPKA_N+NR1_N,1.55
+mice_protein,0,T_form,variation,pNR1_N,,0.1,no_relation_change,,1.32
+mice_protein,0,U_unit,unit,pNR1_N,,0.1,variation,AMPKA_N+NR1_N+pNR1_N,1.13

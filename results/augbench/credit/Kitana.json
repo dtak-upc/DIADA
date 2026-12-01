@@ -1,0 +1,38 @@
+{
+ "offline_s": 0.572681690000536,
+ "params": {
+  "join_paths_df_path": "/q/credit/jp_kitana.csv",
+  "query_table_path": "/q/credit/credit.csv",
+  "base_node_id": "credit.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "class",
+  "features": [
+   "employment",
+   "residence_since",
+   "num_dependents"
+  ],
+  "data_lake_path": "/lakes/credit",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "buyer_sep": ",",
+  "splits_path": "/q/credit/splits.json"
+ },
+ "online_s": 0.36845253899991803,
+ "materialize_s": 0.15494992299954902,
+ "wall_s": 3.583840947000681,
+ "plan": [
+  "existing_credits",
+  "age",
+  "duration",
+  "installment_commitment",
+  "credit_amount"
+ ],
+ "n_added": 5,
+ "added_columns": [
+  "existing_credits",
+  "age",
+  "duration",
+  "installment_commitment",
+  "credit_amount"
+ ]
+}

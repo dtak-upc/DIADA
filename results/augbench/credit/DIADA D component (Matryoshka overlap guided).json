@@ -1,0 +1,20 @@
+{
+ "offline_s": 6.432072345000051,
+ "discovery_s": 0.7744351899928006,
+ "materialize_s": 0.024878260999685153,
+ "label_s": 0.11551873600183171,
+ "compose_s": 0.05649792499752948,
+ "online_s": 0.9713301119918469,
+ "edges": 3,
+ "input_columns": 10,
+ "target_neighbours": [
+  "table_1_2.other_payment_plans",
+  "table_2_5.checking_status"
+ ],
+ "freyja_joins": 2,
+ "n_added": 2,
+ "added_columns": [
+  "table_1_2.other_payment_plans",
+  "table_2_5.checking_status"
+ ]
+}

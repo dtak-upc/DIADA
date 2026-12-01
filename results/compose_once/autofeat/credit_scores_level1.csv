@@ -1,0 +1,11 @@
+lake,max_level,method,n_features,accuracy,sd,columns
+credit,1,base only,3,0.6859999999999999,0.020672042311618177,residence_since num_dependents employment
+credit,1,base + every lake column,9,0.6590000000000001,0.02115025610562041,residence_since num_dependents employment housing other_parties job own_telephone existing_credits other_payment_plans
+credit,1,base + Matryoshka,9,0.6593333333333333,0.022573337271116,residence_since num_dependents employment other_payment_plans housing other_parties job own_telephone existing_credits
+credit,1,base + DIADA C neighbours,5,0.6753333333333333,0.017172329163188324,residence_since num_dependents employment housing other_payment_plans
+credit,1,base + DIADA C component,8,0.6556666666666667,0.00910433352249845,residence_since num_dependents employment existing_credits housing job other_payment_plans own_telephone
+credit,1,base + G-test neighbours,4,0.693,0.019899748742132375,residence_since num_dependents employment housing
+credit,1,base + DIADA D neighbours,7,0.66,0.015275252316519466,residence_since num_dependents employment housing job other_payment_plans own_telephone
+credit,1,base + DIADA D component,9,0.6589999999999999,0.022000000000000006,residence_since num_dependents employment existing_credits housing job other_parties other_payment_plans own_telephone
+credit,1,base + DIADA E neighbours,6,0.6663333333333334,0.022020192753218315,residence_since num_dependents employment housing other_payment_plans own_telephone
+credit,1,base + DIADA E component,9,0.6589999999999999,0.022000000000000006,residence_since num_dependents employment existing_credits housing job other_parties other_payment_plans own_telephone

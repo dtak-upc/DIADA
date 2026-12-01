@@ -1,0 +1,47 @@
+flats seed 2: 
+flats seed 0: 
+flats seed 1: 
+house_sales seed 1: 
+house_sales seed 0: 
+house_sales seed 2: 
+appliances seed 1: 
+appliances seed 0: T2=variation
+avocado_sales seed 0: T2=region_unverifiable T2_T4=region_unverifiable T2_T3=region_unverifiable
+avocado_sales seed 1: T2=region_unverifiable T2_T4=region_unverifiable T2_T3=region_unverifiable
+appliances seed 2: 
+avocado_sales seed 2: T2=region_unverifiable T2_T4=region_unverifiable T2_T3=region_unverifiable
+covertype seed 0: 
+covertype seed 1: 
+covertype seed 2: 
+dry_beans seed 0: T2=variation T2_T3=relationship
+dry_beans seed 1: 
+dry_beans seed 2: T2_T3=relationship
+nasa seed 0: 
+nasa seed 1: 
+online_popularity seed 0: 
+online_popularity seed 1: 
+nasa seed 2: 
+online_popularity seed 2: 
+pendigits seed 0: T3_slope=relationship
+pendigits seed 1: T3_slope=relationship
+pendigits seed 2: T3_slope=relationship
+label      none  region  region_unverifiable  relationship  same  variation
+candidate                                                                  
+T1            0       0                    0             0    27          0
+T1_small      0       0                    0             0    27          0
+T2            0      22                    3             0     0          2
+T2_nolap      0       0                   27             0     0          0
+T3_flip       0       0                    0             0     0         27
+T3_level      0       0                    0             0     0         27
+T3_slope      0       0                    0             3     0         24
+T3_weak       0       0                    0             0     0         27
+T4_add        0       0                    0            27     0          0
+T4_blend      0       0                    0            27     0          0
+T5           27       0                    0             0     0          0
+label        none  region_unverifiable  relationship  variation
+candidate                                                      
+T2_T3           0                    3             2         22
+T2_T4           0                    3            24          0
+T2_T5          27                    0             0          0
+T2_nolap_T4     0                   27             0          0
+main accuracy 0.9730639730639731 hard accuracy 0.9259259259259259 median s 3.9

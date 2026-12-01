@@ -1,0 +1,11 @@
+lake,max_level,method,n_features,accuracy,sd,columns
+eyemove,9,base only,3,0.5148532315721236,0.007981139863494736,meanFixDur timePrtctg firstfixDur
+eyemove,9,base + every lake column,24,0.5324657884953043,0.008457529138245677,meanFixDur timePrtctg firstfixDur firstPassFixDur lineNo assgNo lineNo_dup1 pupilDiamMax P1stFixation leavingPos totalFixDur prevFixDur nextFixDur pupilDiamLag regressLen lastSaccLen landingPos firstSaccLen P2stFixation regressDur prevFixPos titleNo wordNo nextWordRegress
+eyemove,9,base + Matryoshka (its joined values),21,0.5158179990283498,0.007780309421523716,meanFixDur timePrtctg firstfixDur mk::table_1_1.csv.nextfixdur_min mk::table_1_1.csv.nextfixdur_min__1_4_1 mk::table_1_1.csv.prevfixdur_min mk::table_1_2.csv.firstpassfixdur_min mk::table_1_2.csv.assgno_min mk::table_1_3.csv.leavingpos_min mk::table_1_3.csv.pupildiammax_min mk::table_1_3.csv.p1stfixation_median mk::table_1_3.csv.pupildiammax_min__3_4_2 mk::table_1_3.csv.leavingpos_min__3_4_1 mk::table_1_3.csv.p1stfixation_median__3_4_0 mk::table_2_4.csv.pupildiamlag_min mk::table_2_5.csv.p2stfixation_median mk::table_2_5.csv.landingpos_min mk::table_2_6.csv.titleno_min mk::table_2_6.csv.wordno_min mk::table_2_6.csv.nextwordregress_median mk::table_2_6.csv.regressdur_min
+eyemove,9,base + DIADA C neighbours,3,0.5148532315721236,0.007981139863494736,meanFixDur timePrtctg firstfixDur
+eyemove,9,base + DIADA C component,3,0.5148532315721236,0.007981139863494736,meanFixDur timePrtctg firstfixDur
+eyemove,9,base + G-test neighbours,3,0.5148532315721236,0.007981139863494736,meanFixDur timePrtctg firstfixDur
+eyemove,9,base + DIADA D neighbours,4,0.5083698710101217,0.012877110606158091,meanFixDur timePrtctg firstfixDur leavingPos
+eyemove,9,base + DIADA D component,13,0.5879763901092113,0.011022959017184869,meanFixDur timePrtctg firstfixDur P1stFixation assgNo firstPassFixDur leavingPos lineNo lineNo_dup1 nextFixDur prevFixDur pupilDiamMax totalFixDur
+eyemove,9,base + DIADA E neighbours,4,0.5083698710101217,0.012877110606158091,meanFixDur timePrtctg firstfixDur leavingPos
+eyemove,9,base + DIADA E component,13,0.5879763901092113,0.011022959017184869,meanFixDur timePrtctg firstfixDur P1stFixation assgNo firstPassFixDur leavingPos lineNo lineNo_dup1 nextFixDur prevFixDur pupilDiamMax totalFixDur

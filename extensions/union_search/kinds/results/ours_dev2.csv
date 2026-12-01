@@ -1,0 +1,406 @@
+base,seed,candidate,truth,hard,label,labels,ok,roots,separators,shifted,q_edges,t_edges,t_alive,xy_in_q,x,y,w,seconds
+flats,0,T1,same,False,same,same,True,,,0,3,2,3,True,size,price,year,0.42
+flats,0,T1_small,same,False,same,same,True,,,0,3,0,3,True,size,price,year,0.51
+flats,0,T2,region,False,region,region,True,size,,3,3,3,3,True,size,price,year,0.6
+flats,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,price+rooms,size,3,3,3,3,True,size,price,year,0.47
+flats,0,T3_level,variation,False,variation,variation,True,price,,1,3,3,3,True,size,price,year,0.65
+flats,0,T3_slope,variation,False,variation,variation,True,price,,1,3,3,3,True,size,price,year,0.87
+flats,0,T3_flip,variation,False,variation,variation,True,,,0,3,2,3,True,size,price,year,0.71
+flats,0,T3_weak,variation,False,variation,variation,True,,,0,3,1,3,True,size,price,year,0.56
+flats,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,3,2,4,True,size,price,year,0.47
+flats,0,T4_add,relationship,False,relationship,relationship+variation,True,price,,1,3,2,4,True,size,price,year,0.71
+flats,0,T5,none,False,none,none,True,,,0,3,0,0,True,size,price,year,0.14
+flats,0,T2_T4,relationship,True,relationship,relationship+variation,True,size+price,,3,3,3,4,True,size,price,year,0.74
+flats,0,T2_T3,variation,True,variation,variation,True,size+price,,3,3,3,3,True,size,price,year,0.71
+flats,0,T2_T5,none,True,none,none,True,,,0,3,0,0,True,size,price,year,0.14
+flats,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,price+rooms,size,3,3,2,4,True,size,price,year,0.7
+flats,1,T1,same,False,same,same,True,,,0,3,3,3,True,size,price,year,0.44
+flats,1,T1_small,same,False,same,same,True,,,0,3,0,3,True,size,price,year,0.61
+flats,1,T2,region,False,region,region,True,size,,3,3,3,3,True,size,price,year,0.66
+flats,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,price+rooms,size,3,3,3,3,True,size,price,year,0.43
+flats,1,T3_level,variation,False,variation,variation,True,price,,1,3,3,3,True,size,price,year,0.94
+flats,1,T3_slope,variation,False,variation,variation,True,price,,1,3,3,3,True,size,price,year,0.68
+flats,1,T3_flip,variation,False,variation,variation,True,,,0,3,2,3,True,size,price,year,0.73
+flats,1,T3_weak,variation,False,variation,variation,True,,,0,3,1,3,True,size,price,year,0.54
+flats,1,T4_blend,relationship,False,relationship,relationship,True,,,0,3,3,4,True,size,price,year,0.7
+flats,1,T4_add,relationship,False,relationship,relationship+variation,True,price,,1,3,2,4,True,size,price,year,0.68
+flats,1,T5,none,False,none,none,True,,,0,3,0,0,True,size,price,year,0.11
+flats,1,T2_T4,relationship,True,relationship,relationship+variation,True,size+price,,3,3,3,4,True,size,price,year,0.8
+flats,1,T2_T3,variation,True,variation,variation,True,size+price,,3,3,3,3,True,size,price,year,0.77
+flats,1,T2_T5,none,True,none,none,True,,,0,3,0,0,True,size,price,year,0.15
+flats,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,price+rooms,size,3,3,2,4,True,size,price,year,0.56
+flats,2,T1,same,False,same,same,True,,,0,3,2,3,True,size,price,year,0.54
+flats,2,T1_small,same,False,same,same,True,,,0,3,0,3,True,size,price,year,0.48
+flats,2,T2,region,False,region,region,True,size,,3,3,3,3,True,size,price,year,0.72
+flats,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,price+rooms,size,3,3,3,3,True,size,price,year,0.6
+flats,2,T3_level,variation,False,variation,variation,True,price,,1,3,2,3,True,size,price,year,0.6
+flats,2,T3_slope,variation,False,variation,variation,True,price,,1,3,3,3,True,size,price,year,0.58
+flats,2,T3_flip,variation,False,variation,variation,True,,,0,3,3,3,True,size,price,year,0.49
+flats,2,T3_weak,variation,False,variation,variation,True,,,0,3,1,3,True,size,price,year,0.47
+flats,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,3,3,4,True,size,price,year,0.68
+flats,2,T4_add,relationship,False,relationship,relationship+variation,True,price,,1,3,2,4,True,size,price,year,0.64
+flats,2,T5,none,False,none,none,True,,,0,3,0,0,True,size,price,year,0.13
+flats,2,T2_T4,relationship,True,relationship,relationship+variation,True,size+price,,3,3,3,4,True,size,price,year,0.75
+flats,2,T2_T3,variation,True,variation,variation,True,size+price,,3,3,3,3,True,size,price,year,0.64
+flats,2,T2_T5,none,True,none,none,True,,,0,3,0,0,True,size,price,year,0.1
+flats,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,price+rooms,size,3,3,3,4,True,size,price,year,0.56
+house_sales,0,T1,same,False,same,same,True,,,0,21,17,15,True,sqft_lot,sqft_lot15,sqft_basement,2.79
+house_sales,0,T1_small,same,False,same,same,True,,,0,21,8,13,True,sqft_lot,sqft_lot15,sqft_basement,3.04
+house_sales,0,T2,region,False,region,region,True,sqft_lot,,6,21,18,22,True,sqft_lot,sqft_lot15,sqft_basement,4.7
+house_sales,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,sqft_lot15,sqft_lot,6,21,18,24,True,sqft_lot,sqft_lot15,sqft_basement,4.77
+house_sales,0,T3_level,variation,False,variation,variation,True,sqft_lot15,,1,21,15,18,True,sqft_lot,sqft_lot15,sqft_basement,3.11
+house_sales,0,T3_slope,variation,False,variation,variation,True,sqft_lot15,,1,21,20,18,True,sqft_lot,sqft_lot15,sqft_basement,3.0
+house_sales,0,T3_flip,variation,False,variation,variation,True,,,0,21,17,18,True,sqft_lot,sqft_lot15,sqft_basement,3.04
+house_sales,0,T3_weak,variation,False,variation,variation,True,,,0,21,14,17,True,sqft_lot,sqft_lot15,sqft_basement,2.47
+house_sales,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,21,18,18,True,sqft_lot,sqft_lot15,sqft_basement,3.25
+house_sales,0,T4_add,relationship,False,relationship,relationship+variation,True,sqft_lot15,,1,21,18,18,True,sqft_lot,sqft_lot15,sqft_basement,3.12
+house_sales,0,T5,none,False,none,none,True,,,0,21,2,1,True,sqft_lot,sqft_lot15,sqft_basement,0.65
+house_sales,0,T2_T4,relationship,True,relationship,relationship+variation,True,sqft_lot+sqft_lot15,,6,21,18,22,True,sqft_lot,sqft_lot15,sqft_basement,5.48
+house_sales,0,T2_T3,variation,True,variation,variation,True,sqft_lot+sqft_lot15,,6,21,18,20,True,sqft_lot,sqft_lot15,sqft_basement,4.81
+house_sales,0,T2_T5,none,True,none,none,True,,,0,21,1,0,True,sqft_lot,sqft_lot15,sqft_basement,0.67
+house_sales,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,sqft_lot15,sqft_lot,6,21,16,23,True,sqft_lot,sqft_lot15,sqft_basement,4.98
+house_sales,1,T1,same,False,same,same,True,,,0,18,17,16,True,sqft_lot,sqft_lot15,sqft_basement,2.99
+house_sales,1,T1_small,same,False,same,same,True,,,0,18,6,13,True,sqft_lot,sqft_lot15,sqft_basement,3.21
+house_sales,1,T2,region,False,region,region,True,sqft_lot,,6,18,19,23,True,sqft_lot,sqft_lot15,sqft_basement,4.58
+house_sales,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,sqft_lot15,sqft_lot,6,18,16,18,True,sqft_lot,sqft_lot15,sqft_basement,4.14
+house_sales,1,T3_level,variation,False,variation,variation,True,sqft_lot15,,1,18,16,17,True,sqft_lot,sqft_lot15,sqft_basement,3.38
+house_sales,1,T3_slope,variation,False,variation,variation,True,sqft_lot15,,1,18,20,18,True,sqft_lot,sqft_lot15,sqft_basement,3.22
+house_sales,1,T3_flip,variation,False,variation,variation,True,,,0,18,23,18,True,sqft_lot,sqft_lot15,sqft_basement,2.99
+house_sales,1,T3_weak,variation,False,variation,variation,True,,,0,18,19,19,True,sqft_lot,sqft_lot15,sqft_basement,2.46
+house_sales,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,18,19,18,True,sqft_lot,sqft_lot15,sqft_basement,2.93
+house_sales,1,T4_add,relationship,False,relationship,relationship+variation,True,sqft_lot15,,1,18,20,19,True,sqft_lot,sqft_lot15,sqft_basement,3.23
+house_sales,1,T5,none,False,none,none,True,,,0,18,1,0,True,sqft_lot,sqft_lot15,sqft_basement,0.64
+house_sales,1,T2_T4,relationship,True,relationship,relationship+variation,True,sqft_lot+sqft_lot15,,6,18,17,21,True,sqft_lot,sqft_lot15,sqft_basement,4.88
+house_sales,1,T2_T3,variation,True,variation,variation,True,sqft_lot+sqft_lot15,,6,18,16,18,True,sqft_lot,sqft_lot15,sqft_basement,4.45
+house_sales,1,T2_T5,none,True,none,none,True,,,0,18,0,0,True,sqft_lot,sqft_lot15,sqft_basement,0.41
+house_sales,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,sqft_lot15,sqft_lot,6,18,14,20,True,sqft_lot,sqft_lot15,sqft_basement,4.92
+house_sales,2,T1,same,False,same,same,True,,,0,14,25,19,True,sqft_lot,sqft_lot15,sqft_basement,2.8
+house_sales,2,T1_small,same,False,same,same,True,,,0,14,5,12,True,sqft_lot,sqft_lot15,sqft_basement,2.61
+house_sales,2,T2,region,False,region,region,True,sqft_lot,,5,14,15,20,True,sqft_lot,sqft_lot15,sqft_basement,4.91
+house_sales,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,sqft_lot15,sqft_lot,6,14,16,21,True,sqft_lot,sqft_lot15,sqft_basement,4.98
+house_sales,2,T3_level,variation,False,variation,variation,True,sqft_lot15,,1,14,18,17,True,sqft_lot,sqft_lot15,sqft_basement,2.64
+house_sales,2,T3_slope,variation,False,variation,variation,True,sqft_lot15,,1,14,20,18,True,sqft_lot,sqft_lot15,sqft_basement,2.82
+house_sales,2,T3_flip,variation,False,variation,variation,True,,,0,14,14,15,True,sqft_lot,sqft_lot15,sqft_basement,3.34
+house_sales,2,T3_weak,variation,False,variation,variation,True,,,0,14,17,17,True,sqft_lot,sqft_lot15,sqft_basement,3.03
+house_sales,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,14,16,17,True,sqft_lot,sqft_lot15,sqft_basement,2.91
+house_sales,2,T4_add,relationship,False,relationship,relationship+variation,True,sqft_lot15,,1,14,15,14,True,sqft_lot,sqft_lot15,sqft_basement,2.94
+house_sales,2,T5,none,False,none,none,True,,,0,14,4,0,True,sqft_lot,sqft_lot15,sqft_basement,0.43
+house_sales,2,T2_T4,relationship,True,relationship,relationship+variation,True,sqft_lot+sqft_lot15,,5,14,18,19,True,sqft_lot,sqft_lot15,sqft_basement,4.21
+house_sales,2,T2_T3,variation,True,variation,variation,True,sqft_lot+sqft_lot15,,6,14,16,18,True,sqft_lot,sqft_lot15,sqft_basement,4.9
+house_sales,2,T2_T5,none,True,none,none,True,,,0,14,0,0,True,sqft_lot,sqft_lot15,sqft_basement,0.54
+house_sales,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,sqft_lot15,sqft_lot,6,14,17,19,True,sqft_lot,sqft_lot15,sqft_basement,4.54
+appliances,0,T1,same,False,same,same,True,,,0,25,24,26,True,T7,T9,rv2,5.28
+appliances,0,T1_small,same,False,same,same,True,,,0,25,10,24,True,T7,T9,rv2,4.02
+appliances,0,T2,region,False,variation,variation,False,T7+Press_mm_hg,,8,25,26,27,True,T7,T9,rv2,5.8
+appliances,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,T9+Press_mm_hg+T2+T5+RH_5+T1+T3,T7,8,25,29,29,True,T7,T9,rv2,9.03
+appliances,0,T3_level,variation,False,variation,variation,True,T9,,1,25,23,26,True,T7,T9,rv2,5.05
+appliances,0,T3_slope,variation,False,variation,variation,True,T9,,1,25,17,25,True,T7,T9,rv2,5.73
+appliances,0,T3_flip,variation,False,variation,variation,True,,,0,25,21,25,True,T7,T9,rv2,5.42
+appliances,0,T3_weak,variation,False,variation,variation,True,,,0,25,16,25,True,T7,T9,rv2,6.04
+appliances,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,25,22,28,True,T7,T9,rv2,6.98
+appliances,0,T4_add,relationship,False,relationship,relationship+variation,True,T9,,1,25,19,27,True,T7,T9,rv2,6.76
+appliances,0,T5,none,False,none,none,True,,,0,25,0,0,True,T7,T9,rv2,0.62
+appliances,0,T2_T4,relationship,True,relationship,relationship+variation,True,T7+T9,,8,25,27,30,True,T7,T9,rv2,6.45
+appliances,0,T2_T3,variation,True,variation,variation,True,T7+T9,,8,25,26,27,True,T7,T9,rv2,5.5
+appliances,0,T2_T5,none,True,none,none,True,,,0,25,0,0,True,T7,T9,rv2,0.59
+appliances,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,T9+Press_mm_hg+T2+T5+RH_5+T1+T3,T7,8,25,29,31,True,T7,T9,rv2,10.3
+appliances,1,T1,same,False,same,same,True,,,0,22,26,26,True,T7,T9,rv2,4.92
+appliances,1,T1_small,same,False,same,same,True,,,0,22,10,22,True,T7,T9,rv2,4.22
+appliances,1,T2,region,False,region,region,True,T7,,8,22,26,26,True,T7,T9,rv2,5.8
+appliances,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,T9+Press_mm_hg+T2+T5+RH_5+T1+T3,T7,8,22,29,29,True,T7,T9,rv2,9.25
+appliances,1,T3_level,variation,False,variation,variation,True,T9,,1,22,26,27,True,T7,T9,rv2,5.52
+appliances,1,T3_slope,variation,False,variation,variation,True,T9,,1,22,25,26,True,T7,T9,rv2,5.57
+appliances,1,T3_flip,variation,False,variation,variation,True,,,0,22,22,23,True,T7,T9,rv2,5.78
+appliances,1,T3_weak,variation,False,variation,variation,True,,,0,22,18,24,True,T7,T9,rv2,5.47
+appliances,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,22,25,27,True,T7,T9,rv2,6.4
+appliances,1,T4_add,relationship,False,relationship,relationship+variation,True,T9,,1,22,25,27,True,T7,T9,rv2,6.56
+appliances,1,T5,none,False,none,none,True,,,0,22,0,0,True,T7,T9,rv2,0.68
+appliances,1,T2_T4,relationship,True,relationship,relationship+variation,True,T7+T9,,8,22,23,27,True,T7,T9,rv2,6.42
+appliances,1,T2_T3,variation,True,variation,variation,True,T7+T9,,8,22,26,26,True,T7,T9,rv2,5.31
+appliances,1,T2_T5,none,True,none,none,True,,,0,22,0,1,True,T7,T9,rv2,0.68
+appliances,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,T9+Press_mm_hg+T2+T5+RH_5+T1+T3,T7,8,22,30,31,True,T7,T9,rv2,10.28
+appliances,2,T1,same,False,same,same,True,,,0,23,17,24,True,T7,T9,rv2,4.93
+appliances,2,T1_small,same,False,same,same,True,,,0,23,10,22,True,T7,T9,rv2,4.3
+appliances,2,T2,region,False,region,region,True,T7,,8,23,26,26,True,T7,T9,rv2,5.58
+appliances,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,T9+Press_mm_hg+T2+T5+RH_5+T1+T3,T7,8,23,27,28,True,T7,T9,rv2,9.19
+appliances,2,T3_level,variation,False,variation,variation,True,T9,,1,23,24,25,True,T7,T9,rv2,4.71
+appliances,2,T3_slope,variation,False,variation,variation,True,T9,,1,23,24,26,True,T7,T9,rv2,5.9
+appliances,2,T3_flip,variation,False,variation,variation,True,,,0,23,21,25,True,T7,T9,rv2,5.16
+appliances,2,T3_weak,variation,False,variation,variation,True,,,0,23,15,23,True,T7,T9,rv2,5.78
+appliances,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,23,22,26,True,T7,T9,rv2,5.36
+appliances,2,T4_add,relationship,False,relationship,relationship+variation,True,T9,,1,23,23,26,True,T7,T9,rv2,6.12
+appliances,2,T5,none,False,none,none,True,,,0,23,0,0,True,T7,T9,rv2,0.59
+appliances,2,T2_T4,relationship,True,relationship,relationship+variation,True,T7+T9,,8,23,25,28,True,T7,T9,rv2,5.81
+appliances,2,T2_T3,variation,True,variation,variation,True,T7+T9,,8,23,23,25,True,T7,T9,rv2,5.48
+appliances,2,T2_T5,none,True,none,none,True,,,0,23,0,1,True,T7,T9,rv2,0.63
+appliances,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,T9+Press_mm_hg+T2+T5+RH_5+T1+T3,T7,8,23,29,31,True,T7,T9,rv2,10.82
+avocado_sales,0,T1,same,False,same,same,True,,,0,31,30,31,True,Total Volume,4225,day,2.81
+avocado_sales,0,T1_small,same,False,same,same,True,,,0,31,19,30,True,Total Volume,4225,day,2.92
+avocado_sales,0,T2,region,False,region_unverifiable,region_unverifiable,False,Total Volume,type,9,31,25,31,True,Total Volume,4225,day,4.19
+avocado_sales,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags,Total Volume+type,9,31,24,32,True,Total Volume,4225,day,6.6
+avocado_sales,0,T3_level,variation,False,variation,variation,True,4225,,1,31,34,34,True,Total Volume,4225,day,3.12
+avocado_sales,0,T3_slope,variation,False,variation,variation,True,4225,,1,31,31,31,True,Total Volume,4225,day,2.87
+avocado_sales,0,T3_flip,variation,False,variation,variation,True,,,0,31,31,32,True,Total Volume,4225,day,3.36
+avocado_sales,0,T3_weak,variation,False,variation,variation,True,,,0,31,27,33,True,Total Volume,4225,day,3.5
+avocado_sales,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,31,29,33,True,Total Volume,4225,day,3.43
+avocado_sales,0,T4_add,relationship,False,relationship,relationship+variation,True,4225,,1,31,34,34,True,Total Volume,4225,day,3.3
+avocado_sales,0,T5,none,False,none,none,True,,,0,31,0,1,True,Total Volume,4225,day,0.63
+avocado_sales,0,T2_T4,relationship,True,region_unverifiable,region_unverifiable,False,Total Volume+4225,type,9,31,24,32,True,Total Volume,4225,day,5.1
+avocado_sales,0,T2_T3,variation,True,region_unverifiable,region_unverifiable,False,Total Volume+4225,type,9,31,27,31,True,Total Volume,4225,day,5.03
+avocado_sales,0,T2_T5,none,True,none,none,True,,,0,31,0,0,True,Total Volume,4225,day,0.83
+avocado_sales,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags,Total Volume+type,9,31,21,32,True,Total Volume,4225,day,5.91
+avocado_sales,1,T1,same,False,same,same,True,,,0,31,29,32,True,Total Volume,4225,day,3.22
+avocado_sales,1,T1_small,same,False,same,same,True,,,0,31,17,30,True,Total Volume,4225,day,3.17
+avocado_sales,1,T2,region,False,region_unverifiable,region_unverifiable,False,Total Volume,type,9,31,26,32,True,Total Volume,4225,day,4.66
+avocado_sales,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags,Total Volume+type,9,31,23,32,True,Total Volume,4225,day,5.49
+avocado_sales,1,T3_level,variation,False,variation,variation,True,4225,,1,31,33,33,True,Total Volume,4225,day,3.19
+avocado_sales,1,T3_slope,variation,False,variation,variation,True,4225,,1,31,35,35,True,Total Volume,4225,day,3.54
+avocado_sales,1,T3_flip,variation,False,variation,variation,True,,,0,31,32,34,True,Total Volume,4225,day,3.04
+avocado_sales,1,T3_weak,variation,False,variation,variation,True,,,0,31,28,32,True,Total Volume,4225,day,3.07
+avocado_sales,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,31,28,33,True,Total Volume,4225,day,3.65
+avocado_sales,1,T4_add,relationship,False,relationship,relationship+variation,True,4225,,1,31,32,33,True,Total Volume,4225,day,3.36
+avocado_sales,1,T5,none,False,none,none,True,,,0,31,0,2,True,Total Volume,4225,day,0.78
+avocado_sales,1,T2_T4,relationship,True,region_unverifiable,region_unverifiable,False,Total Volume+4225,type,9,31,24,33,True,Total Volume,4225,day,4.38
+avocado_sales,1,T2_T3,variation,True,region_unverifiable,region_unverifiable,False,Total Volume+4225,type,9,31,27,32,True,Total Volume,4225,day,4.2
+avocado_sales,1,T2_T5,none,True,none,none,True,,,0,31,0,2,True,Total Volume,4225,day,0.83
+avocado_sales,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,4225+4770+AveragePrice+Total Bags+Large Bags,Total Volume+type,9,31,23,33,True,Total Volume,4225,day,5.79
+avocado_sales,2,T1,same,False,same,same,True,,,0,36,34,36,True,Total Volume,4225,day,2.8
+avocado_sales,2,T1_small,same,False,same,same,True,,,0,36,18,33,True,Total Volume,4225,day,3.57
+avocado_sales,2,T2,region,False,region_unverifiable,region_unverifiable,False,Total Volume,type,9,36,25,36,True,Total Volume,4225,day,4.42
+avocado_sales,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags,Total Volume+type,9,36,23,35,True,Total Volume,4225,day,6.36
+avocado_sales,2,T3_level,variation,False,variation,variation,True,4225,,1,36,31,36,True,Total Volume,4225,day,3.07
+avocado_sales,2,T3_slope,variation,False,variation,variation,True,4225,,1,36,30,36,True,Total Volume,4225,day,3.42
+avocado_sales,2,T3_flip,variation,False,variation,variation,True,,,0,36,32,36,True,Total Volume,4225,day,3.53
+avocado_sales,2,T3_weak,variation,False,variation,variation,True,,,0,36,28,36,True,Total Volume,4225,day,2.94
+avocado_sales,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,36,30,37,True,Total Volume,4225,day,3.36
+avocado_sales,2,T4_add,relationship,False,relationship,relationship+variation,True,4225,,1,36,32,37,True,Total Volume,4225,day,3.16
+avocado_sales,2,T5,none,False,none,none,True,,,0,36,0,0,True,Total Volume,4225,day,0.89
+avocado_sales,2,T2_T4,relationship,True,region_unverifiable,region_unverifiable,False,Total Volume+4225,type,9,36,27,37,True,Total Volume,4225,day,4.66
+avocado_sales,2,T2_T3,variation,True,region_unverifiable,region_unverifiable,False,Total Volume+4225,type,9,36,29,36,True,Total Volume,4225,day,4.35
+avocado_sales,2,T2_T5,none,True,none,none,True,,,0,36,0,0,True,Total Volume,4225,day,0.82
+avocado_sales,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags,Total Volume+type,9,36,22,37,True,Total Volume,4225,day,6.44
+covertype,0,T1,same,False,same,same,True,,,0,11,13,13,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.3
+covertype,0,T1_small,same,False,same,same,True,,,0,11,8,11,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.1
+covertype,0,T2,region,False,region,region,True,Hillshade_3pm,,5,11,14,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.06
+covertype,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Hillshade_9am+Hillshade_Noon+Aspect,Hillshade_3pm,4,11,11,12,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.87
+covertype,0,T3_level,variation,False,variation,variation,True,Hillshade_9am,,1,11,13,13,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.7
+covertype,0,T3_slope,variation,False,variation,variation,True,Hillshade_9am,,1,11,12,12,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.88
+covertype,0,T3_flip,variation,False,variation,variation,True,,,0,11,11,11,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.8
+covertype,0,T3_weak,variation,False,variation,variation,True,,,0,11,12,12,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.59
+covertype,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,11,12,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.17
+covertype,0,T4_add,relationship,False,relationship,relationship+variation,True,Hillshade_9am,,1,11,12,13,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.92
+covertype,0,T5,none,False,none,none,True,,,0,11,0,0,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,0.45
+covertype,0,T2_T4,relationship,True,relationship,relationship+variation,True,Hillshade_3pm+Hillshade_9am,,4,11,13,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.98
+covertype,0,T2_T3,variation,True,variation,variation,True,Hillshade_3pm+Hillshade_9am,,4,11,11,12,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.58
+covertype,0,T2_T5,none,True,none,none,True,,,0,11,0,0,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,0.39
+covertype,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Hillshade_9am+Hillshade_Noon+Aspect,Hillshade_3pm,4,11,12,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.93
+covertype,1,T1,same,False,same,same,True,,,0,14,11,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,2.98
+covertype,1,T1_small,same,False,same,same,True,,,0,14,7,13,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.48
+covertype,1,T2,region,False,region,region,True,Hillshade_3pm,,4,14,12,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.26
+covertype,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Hillshade_9am+Hillshade_Noon+Aspect,Hillshade_3pm,4,14,12,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.85
+covertype,1,T3_level,variation,False,variation,variation,True,Hillshade_9am,,1,14,12,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.44
+covertype,1,T3_slope,variation,False,variation,variation,True,Hillshade_9am,,1,14,12,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.06
+covertype,1,T3_flip,variation,False,variation,variation,True,,,0,14,13,15,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.65
+covertype,1,T3_weak,variation,False,variation,variation,True,,,0,14,12,15,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,2.81
+covertype,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,14,13,17,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.18
+covertype,1,T4_add,relationship,False,relationship,relationship+variation,True,Hillshade_9am,,1,14,14,17,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.29
+covertype,1,T5,none,False,none,none,True,,,0,14,0,0,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,0.38
+covertype,1,T2_T4,relationship,True,relationship,relationship+variation,True,Hillshade_3pm+Hillshade_9am,,4,14,13,16,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.24
+covertype,1,T2_T3,variation,True,variation,variation,True,Hillshade_3pm+Hillshade_9am,,4,14,12,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.04
+covertype,1,T2_T5,none,True,none,none,True,,,0,14,0,0,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,0.41
+covertype,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Hillshade_9am+Hillshade_Noon+Aspect,Hillshade_3pm,4,14,14,16,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.23
+covertype,2,T1,same,False,same,same,True,,,0,12,11,12,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,2.7
+covertype,2,T1_small,same,False,same,same,True,,,0,12,9,12,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.99
+covertype,2,T2,region,False,region,region,True,Hillshade_3pm,,4,12,13,15,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.01
+covertype,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Hillshade_9am+Hillshade_Noon+Aspect,Hillshade_3pm,4,12,11,13,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.82
+covertype,2,T3_level,variation,False,variation,variation,True,Hillshade_9am,,1,12,11,12,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.89
+covertype,2,T3_slope,variation,False,variation,variation,True,Hillshade_9am,,1,12,11,12,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.85
+covertype,2,T3_flip,variation,False,variation,variation,True,,,0,12,12,13,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.56
+covertype,2,T3_weak,variation,False,variation,variation,True,,,0,12,10,13,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.54
+covertype,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,12,13,16,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,3.98
+covertype,2,T4_add,relationship,False,relationship,relationship+variation,True,Hillshade_9am,,1,12,13,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.1
+covertype,2,T5,none,False,none,none,True,,,0,12,0,0,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,0.35
+covertype,2,T2_T4,relationship,True,relationship,relationship+variation,True,Hillshade_3pm+Hillshade_9am,,4,12,14,17,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.25
+covertype,2,T2_T3,variation,True,variation,variation,True,Hillshade_3pm+Hillshade_9am,,4,12,12,14,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,5.26
+covertype,2,T2_T5,none,True,none,none,True,,,0,12,0,0,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,0.42
+covertype,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Hillshade_9am+Hillshade_Noon+Aspect,Hillshade_3pm,4,12,14,15,True,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,4.92
+dry_beans,0,T1,same,False,same,same,True,,,0,41,39,42,True,ShapeFactor2,Compactness,Solidity,3.81
+dry_beans,0,T1_small,same,False,same,same,True,,,0,41,29,41,True,ShapeFactor2,Compactness,Solidity,3.91
+dry_beans,0,T2,region,False,variation,variation,False,ShapeFactor2,,10,41,44,44,True,ShapeFactor2,Compactness,Solidity,5.4
+dry_beans,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Perimeter+roundness+MajorAxisLength+Class+MinorAxisLength+ConvexArea,ShapeFactor2,10,41,39,44,True,ShapeFactor2,Compactness,Solidity,6.37
+dry_beans,0,T3_level,variation,False,variation,variation,True,Compactness,,1,41,40,41,True,ShapeFactor2,Compactness,Solidity,4.4
+dry_beans,0,T3_slope,variation,False,variation,variation,True,Compactness,,1,41,38,41,True,ShapeFactor2,Compactness,Solidity,4.54
+dry_beans,0,T3_flip,variation,False,variation,variation,True,,,0,41,38,41,True,ShapeFactor2,Compactness,Solidity,5.06
+dry_beans,0,T3_weak,variation,False,variation,variation,True,,,0,41,37,41,True,ShapeFactor2,Compactness,Solidity,4.99
+dry_beans,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,41,43,44,True,ShapeFactor2,Compactness,Solidity,6.22
+dry_beans,0,T4_add,relationship,False,relationship,relationship+variation,True,Compactness,,1,41,40,43,True,ShapeFactor2,Compactness,Solidity,8.36
+dry_beans,0,T5,none,False,none,none,True,,,0,41,0,0,True,ShapeFactor2,Compactness,Solidity,1.05
+dry_beans,0,T2_T4,relationship,True,relationship,relationship+variation,True,ShapeFactor2+Compactness,,10,41,41,44,True,ShapeFactor2,Compactness,Solidity,5.63
+dry_beans,0,T2_T3,variation,True,relationship,relationship+variation,False,ShapeFactor2+Compactness,,10,41,43,44,True,ShapeFactor2,Compactness,Solidity,6.22
+dry_beans,0,T2_T5,none,True,none,none,True,,,0,41,0,0,True,ShapeFactor2,Compactness,Solidity,1.31
+dry_beans,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Compactness+Perimeter+roundness+MajorAxisLength+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,10,41,42,45,True,ShapeFactor2,Compactness,Solidity,7.87
+dry_beans,1,T1,same,False,same,same,True,,,0,38,38,38,True,ShapeFactor2,Compactness,Solidity,4.19
+dry_beans,1,T1_small,same,False,same,same,True,,,0,38,29,38,True,ShapeFactor2,Compactness,Solidity,3.8
+dry_beans,1,T2,region,False,region,region,True,ShapeFactor2,,10,38,41,41,True,ShapeFactor2,Compactness,Solidity,4.67
+dry_beans,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Perimeter+roundness+MajorAxisLength+Class+ConvexArea,ShapeFactor2,10,38,36,40,True,ShapeFactor2,Compactness,Solidity,5.34
+dry_beans,1,T3_level,variation,False,variation,variation,True,Compactness,,1,38,38,38,True,ShapeFactor2,Compactness,Solidity,4.47
+dry_beans,1,T3_slope,variation,False,variation,variation,True,Compactness,,1,38,37,38,True,ShapeFactor2,Compactness,Solidity,5.21
+dry_beans,1,T3_flip,variation,False,variation,variation,True,,,0,38,39,39,True,ShapeFactor2,Compactness,Solidity,6.85
+dry_beans,1,T3_weak,variation,False,variation,variation,True,,,0,38,39,39,True,ShapeFactor2,Compactness,Solidity,6.3
+dry_beans,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,38,40,41,True,ShapeFactor2,Compactness,Solidity,4.83
+dry_beans,1,T4_add,relationship,False,relationship,relationship+variation,True,Compactness,,1,38,41,41,True,ShapeFactor2,Compactness,Solidity,5.11
+dry_beans,1,T5,none,False,none,none,True,,,0,38,0,1,True,ShapeFactor2,Compactness,Solidity,0.9
+dry_beans,1,T2_T4,relationship,True,relationship,relationship+variation,True,ShapeFactor2+Compactness,,10,38,40,42,True,ShapeFactor2,Compactness,Solidity,6.56
+dry_beans,1,T2_T3,variation,True,variation,variation,True,ShapeFactor2+Compactness,,10,38,38,41,True,ShapeFactor2,Compactness,Solidity,5.89
+dry_beans,1,T2_T5,none,True,none,none,True,,,0,38,0,0,True,ShapeFactor2,Compactness,Solidity,1.11
+dry_beans,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Compactness+Perimeter+roundness+MajorAxisLength+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,10,38,39,43,True,ShapeFactor2,Compactness,Solidity,7.58
+dry_beans,2,T1,same,False,same,same,True,,,0,38,39,39,True,ShapeFactor2,Compactness,Solidity,4.33
+dry_beans,2,T1_small,same,False,same,same,True,,,0,38,31,38,True,ShapeFactor2,Compactness,Solidity,4.02
+dry_beans,2,T2,region,False,region,region,True,ShapeFactor2,,10,38,39,39,True,ShapeFactor2,Compactness,Solidity,5.0
+dry_beans,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Perimeter+roundness+MajorAxisLength+Class+MinorAxisLength+ConvexArea,ShapeFactor2,10,38,40,43,True,ShapeFactor2,Compactness,Solidity,5.73
+dry_beans,2,T3_level,variation,False,variation,variation,True,Compactness,,1,38,38,38,True,ShapeFactor2,Compactness,Solidity,5.59
+dry_beans,2,T3_slope,variation,False,variation,variation,True,Compactness,,1,38,38,38,True,ShapeFactor2,Compactness,Solidity,7.2
+dry_beans,2,T3_flip,variation,False,variation,variation,True,,,0,38,38,38,True,ShapeFactor2,Compactness,Solidity,7.4
+dry_beans,2,T3_weak,variation,False,variation,variation,True,,,0,38,39,39,True,ShapeFactor2,Compactness,Solidity,5.78
+dry_beans,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,38,40,42,True,ShapeFactor2,Compactness,Solidity,5.84
+dry_beans,2,T4_add,relationship,False,relationship,relationship+variation,True,Compactness,,1,38,44,44,True,ShapeFactor2,Compactness,Solidity,6.12
+dry_beans,2,T5,none,False,none,none,True,,,0,38,0,0,True,ShapeFactor2,Compactness,Solidity,0.91
+dry_beans,2,T2_T4,relationship,True,relationship,relationship+variation,True,ShapeFactor2+Compactness,,10,38,40,43,True,ShapeFactor2,Compactness,Solidity,5.99
+dry_beans,2,T2_T3,variation,True,relationship,relationship+variation,False,ShapeFactor2+Compactness,,10,38,42,42,True,ShapeFactor2,Compactness,Solidity,5.02
+dry_beans,2,T2_T5,none,True,none,none,True,,,0,38,0,1,True,ShapeFactor2,Compactness,Solidity,0.79
+dry_beans,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Compactness+Perimeter+roundness+MajorAxisLength+Class+ConvexArea+AspectRation,ShapeFactor2,10,38,39,42,True,ShapeFactor2,Compactness,Solidity,10.42
+nasa,0,T1,same,False,same,same,True,,,0,10,11,11,True,sensor_8,sensor_13,sensor_3,4.6
+nasa,0,T1_small,same,False,same,same,True,,,0,10,2,10,True,sensor_8,sensor_13,sensor_3,3.01
+nasa,0,T2,region,False,region,region,True,sensor_8,,8,10,21,21,True,sensor_8,sensor_13,sensor_3,5.74
+nasa,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,sensor_13+sensor_14,sensor_8,9,10,27,27,True,sensor_8,sensor_13,sensor_3,6.36
+nasa,0,T3_level,variation,False,variation,variation,True,sensor_13,,1,10,9,11,True,sensor_8,sensor_13,sensor_3,6.26
+nasa,0,T3_slope,variation,False,variation,variation,True,sensor_13,,1,10,10,11,True,sensor_8,sensor_13,sensor_3,5.6
+nasa,0,T3_flip,variation,False,variation,variation,True,,,0,10,12,13,True,sensor_8,sensor_13,sensor_3,5.9
+nasa,0,T3_weak,variation,False,variation,variation,True,,,0,10,7,12,True,sensor_8,sensor_13,sensor_3,4.96
+nasa,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,10,10,11,True,sensor_8,sensor_13,sensor_3,5.49
+nasa,0,T4_add,relationship,False,relationship,relationship+variation,True,sensor_13,,1,10,12,13,True,sensor_8,sensor_13,sensor_3,5.28
+nasa,0,T5,none,False,none,none,True,,,0,10,0,1,True,sensor_8,sensor_13,sensor_3,0.38
+nasa,0,T2_T4,relationship,True,relationship,relationship+variation,True,sensor_8+sensor_13,,7,10,22,22,True,sensor_8,sensor_13,sensor_3,5.43
+nasa,0,T2_T3,variation,True,variation,variation,True,sensor_8+sensor_13,,8,10,24,24,True,sensor_8,sensor_13,sensor_3,7.32
+nasa,0,T2_T5,none,True,none,none,True,,,0,10,0,0,True,sensor_8,sensor_13,sensor_3,0.44
+nasa,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,sensor_13+sensor_14,sensor_8,9,10,29,29,True,sensor_8,sensor_13,sensor_3,8.48
+nasa,1,T1,same,False,same,same,True,,,0,10,9,12,True,sensor_8,sensor_13,sensor_3,4.51
+nasa,1,T1_small,same,False,same,same,True,,,0,10,2,10,True,sensor_8,sensor_13,sensor_3,4.05
+nasa,1,T2,region,False,region,region,True,sensor_8,,9,10,23,23,True,sensor_8,sensor_13,sensor_3,10.07
+nasa,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,sensor_13+sensor_14,sensor_8,9,10,24,24,True,sensor_8,sensor_13,sensor_3,5.47
+nasa,1,T3_level,variation,False,variation,variation,True,sensor_13,,1,10,8,10,True,sensor_8,sensor_13,sensor_3,5.25
+nasa,1,T3_slope,variation,False,variation,variation,True,sensor_13,,1,10,8,11,True,sensor_8,sensor_13,sensor_3,5.02
+nasa,1,T3_flip,variation,False,variation,variation,True,,,0,10,12,14,True,sensor_8,sensor_13,sensor_3,5.2
+nasa,1,T3_weak,variation,False,variation,variation,True,,,0,10,8,11,True,sensor_8,sensor_13,sensor_3,4.11
+nasa,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,10,11,13,True,sensor_8,sensor_13,sensor_3,4.92
+nasa,1,T4_add,relationship,False,relationship,relationship+variation,True,sensor_13,,1,10,17,17,True,sensor_8,sensor_13,sensor_3,4.97
+nasa,1,T5,none,False,none,none,True,,,0,10,0,0,True,sensor_8,sensor_13,sensor_3,0.41
+nasa,1,T2_T4,relationship,True,relationship,relationship+variation,True,sensor_8+sensor_13,,8,10,26,26,True,sensor_8,sensor_13,sensor_3,9.84
+nasa,1,T2_T3,variation,True,variation,variation,True,sensor_8+sensor_13,,8,10,21,21,True,sensor_8,sensor_13,sensor_3,7.78
+nasa,1,T2_T5,none,True,none,none,True,,,0,10,0,0,True,sensor_8,sensor_13,sensor_3,0.41
+nasa,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,sensor_13+sensor_14+class,sensor_8,9,10,26,26,True,sensor_8,sensor_13,sensor_3,6.26
+nasa,2,T1,same,False,same,same,True,,,0,10,12,13,True,sensor_8,sensor_13,sensor_3,5.36
+nasa,2,T1_small,same,False,same,same,True,,,0,10,1,10,True,sensor_8,sensor_13,sensor_3,3.07
+nasa,2,T2,region,False,region,region,True,sensor_8,,8,10,20,20,True,sensor_8,sensor_13,sensor_3,6.83
+nasa,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,sensor_13+sensor_14,sensor_8,9,10,25,25,True,sensor_8,sensor_13,sensor_3,7.06
+nasa,2,T3_level,variation,False,variation,variation,True,sensor_13,,1,10,11,12,True,sensor_8,sensor_13,sensor_3,7.58
+nasa,2,T3_slope,variation,False,variation,variation,True,sensor_13,,1,10,12,13,True,sensor_8,sensor_13,sensor_3,5.03
+nasa,2,T3_flip,variation,False,variation,variation,True,,,0,10,12,14,True,sensor_8,sensor_13,sensor_3,5.49
+nasa,2,T3_weak,variation,False,variation,variation,True,,,0,10,5,10,True,sensor_8,sensor_13,sensor_3,5.42
+nasa,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,10,9,11,True,sensor_8,sensor_13,sensor_3,6.05
+nasa,2,T4_add,relationship,False,relationship,relationship+variation,True,sensor_13,,1,10,15,15,True,sensor_8,sensor_13,sensor_3,5.78
+nasa,2,T5,none,False,none,none,True,,,0,10,0,0,True,sensor_8,sensor_13,sensor_3,0.53
+nasa,2,T2_T4,relationship,True,relationship,relationship+variation,True,sensor_8+sensor_13,,9,10,23,23,True,sensor_8,sensor_13,sensor_3,7.19
+nasa,2,T2_T3,variation,True,variation,variation,True,sensor_8+sensor_13,,8,10,18,18,True,sensor_8,sensor_13,sensor_3,7.91
+nasa,2,T2_T5,none,True,none,none,True,,,0,10,0,0,True,sensor_8,sensor_13,sensor_3,0.48
+nasa,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,sensor_13+sensor_14,sensor_8,9,10,25,25,True,sensor_8,sensor_13,sensor_3,5.52
+online_popularity,0,T1,same,False,same,same,True,,,0,4,7,7,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.31
+online_popularity,0,T1_small,same,False,same,same,True,,,0,4,3,4,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,4.62
+online_popularity,0,T2,region,False,region,region,True,n_unique_tokens,,3,4,5,5,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.74
+online_popularity,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,n_non_stop_unique_tokens+n_non_stop_words,n_unique_tokens,3,4,6,6,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.68
+online_popularity,0,T3_level,variation,False,variation,variation,True,n_non_stop_unique_tokens,,1,4,8,8,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.73
+online_popularity,0,T3_slope,variation,False,variation,variation,True,n_non_stop_unique_tokens,,1,4,8,8,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.3
+online_popularity,0,T3_flip,variation,False,variation,variation,True,,,0,4,7,7,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.9
+online_popularity,0,T3_weak,variation,False,variation,variation,True,,,0,4,4,5,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.94
+online_popularity,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,4,11,11,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,4.04
+online_popularity,0,T4_add,relationship,False,relationship,relationship+variation,True,n_non_stop_unique_tokens,,1,4,9,9,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.51
+online_popularity,0,T5,none,False,none,none,True,,,0,4,0,0,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,0.39
+online_popularity,0,T2_T4,relationship,True,relationship,relationship+variation,True,n_unique_tokens+n_non_stop_unique_tokens,,3,4,6,6,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,4.4
+online_popularity,0,T2_T3,variation,True,variation,variation,True,n_unique_tokens+n_non_stop_unique_tokens,,3,4,7,6,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,5.06
+online_popularity,0,T2_T5,none,True,none,none,True,,,0,4,1,0,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,0.56
+online_popularity,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,n_non_stop_unique_tokens+n_non_stop_words,n_unique_tokens,3,4,8,7,True,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,3.68
+online_popularity,1,T1,same,False,same,same,True,,,0,4,6,6,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,2.86
+online_popularity,1,T1_small,same,False,same,same,True,,,0,4,6,7,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.26
+online_popularity,1,T2,region,False,region,region,True,n_unique_tokens,,3,4,4,4,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.44
+online_popularity,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,n_non_stop_unique_tokens+n_non_stop_words,n_unique_tokens,3,4,5,5,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.23
+online_popularity,1,T3_level,variation,False,variation,variation,True,n_non_stop_unique_tokens,,1,4,8,8,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.57
+online_popularity,1,T3_slope,variation,False,variation,variation,True,n_non_stop_unique_tokens,,1,4,6,6,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.28
+online_popularity,1,T3_flip,variation,False,variation,variation,True,,,0,4,7,7,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.59
+online_popularity,1,T3_weak,variation,False,variation,variation,True,,,0,4,6,7,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.6
+online_popularity,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,4,6,7,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.29
+online_popularity,1,T4_add,relationship,False,relationship,relationship+variation,True,n_non_stop_unique_tokens,,1,4,10,10,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.7
+online_popularity,1,T5,none,False,none,none,True,,,0,4,1,0,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,0.35
+online_popularity,1,T2_T4,relationship,True,relationship,relationship+variation,True,n_unique_tokens+n_non_stop_unique_tokens,,3,4,9,9,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.09
+online_popularity,1,T2_T3,variation,True,variation,variation,True,n_unique_tokens+n_non_stop_unique_tokens,,3,4,5,5,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.42
+online_popularity,1,T2_T5,none,True,none,none,True,,,0,4,0,0,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,0.36
+online_popularity,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,n_non_stop_unique_tokens+n_non_stop_words,n_unique_tokens,3,4,7,7,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.04
+online_popularity,2,T1,same,False,same,same,True,,,0,10,10,9,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.05
+online_popularity,2,T1_small,same,False,same,same,True,,,0,10,3,7,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.39
+online_popularity,2,T2,region,False,region,region,True,n_unique_tokens,,3,10,5,8,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.79
+online_popularity,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,n_non_stop_unique_tokens+n_non_stop_words,n_unique_tokens,3,10,5,8,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.68
+online_popularity,2,T3_level,variation,False,variation,variation,True,n_non_stop_unique_tokens,,1,10,8,10,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.66
+online_popularity,2,T3_slope,variation,False,variation,variation,True,n_non_stop_unique_tokens,,1,10,9,9,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.08
+online_popularity,2,T3_flip,variation,False,variation,variation,True,,,0,10,8,10,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.54
+online_popularity,2,T3_weak,variation,False,variation,variation,True,,,0,10,5,9,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.55
+online_popularity,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,10,8,11,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.46
+online_popularity,2,T4_add,relationship,False,relationship,relationship+variation,True,n_non_stop_unique_tokens,,1,10,12,12,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.37
+online_popularity,2,T5,none,False,none,none,True,,,0,10,0,0,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,0.6
+online_popularity,2,T2_T4,relationship,True,relationship,relationship+variation,True,n_unique_tokens+n_non_stop_unique_tokens,,3,10,5,9,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,4.11
+online_popularity,2,T2_T3,variation,True,variation,variation,True,n_unique_tokens+n_non_stop_unique_tokens,,3,10,6,8,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.35
+online_popularity,2,T2_T5,none,True,none,none,True,,,0,10,2,0,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,0.39
+online_popularity,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,n_non_stop_unique_tokens+n_non_stop_words,n_unique_tokens,3,10,8,9,True,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,3.8
+pendigits,0,T1,same,False,same,same,True,,,0,34,34,36,True,input6,input8,input5,3.37
+pendigits,0,T1_small,same,False,same,same,True,,,0,34,16,32,True,input6,input8,input5,4.23
+pendigits,0,T2,region,False,region,region,True,input6,,10,34,25,36,True,input6,input8,input5,7.63
+pendigits,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,input8+input2+input13+input3+input12+class+input4+input9+input5,input6,10,34,24,34,True,input6,input8,input5,21.38
+pendigits,0,T3_level,variation,False,variation,variation,True,input8,,1,34,31,34,True,input6,input8,input5,3.49
+pendigits,0,T3_slope,variation,False,relationship,relationship+variation,False,input8,,1,34,32,36,True,input6,input8,input5,3.37
+pendigits,0,T3_flip,variation,False,variation,variation,True,,,0,34,35,36,True,input6,input8,input5,4.24
+pendigits,0,T3_weak,variation,False,variation,variation,True,,,0,34,31,34,True,input6,input8,input5,3.45
+pendigits,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,34,36,36,True,input6,input8,input5,3.42
+pendigits,0,T4_add,relationship,False,relationship,relationship+variation,True,input8,,1,34,33,37,True,input6,input8,input5,3.12
+pendigits,0,T5,none,False,none,none,True,,,0,34,0,0,True,input6,input8,input5,0.77
+pendigits,0,T2_T4,relationship,True,relationship,relationship+variation,True,input6+input8,,10,34,26,36,True,input6,input8,input5,6.33
+pendigits,0,T2_T3,variation,True,variation,variation,True,input6+input8,,10,34,21,34,True,input6,input8,input5,6.2
+pendigits,0,T2_T5,none,True,none,none,True,,,0,34,0,1,True,input6,input8,input5,0.73
+pendigits,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,input8+input2+input3+input12+class+input4+input9+input5,input6,10,34,28,37,True,input6,input8,input5,15.67
+pendigits,1,T1,same,False,same,same,True,,,0,31,34,37,True,input6,input8,input5,3.54
+pendigits,1,T1_small,same,False,same,same,True,,,0,31,18,28,True,input6,input8,input5,4.6
+pendigits,1,T2,region,False,region,region,True,input6,,10,31,28,34,True,input6,input8,input5,6.37
+pendigits,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,input8+input2+input13+input3+input12+class+input4+input9+input5,input6,10,31,26,32,True,input6,input8,input5,16.08
+pendigits,1,T3_level,variation,False,variation,variation,True,input8,,1,31,31,34,True,input6,input8,input5,3.06
+pendigits,1,T3_slope,variation,False,relationship,relationship+variation,False,input8,,1,31,33,36,True,input6,input8,input5,3.78
+pendigits,1,T3_flip,variation,False,variation,variation,True,,,0,31,32,35,True,input6,input8,input5,3.41
+pendigits,1,T3_weak,variation,False,variation,variation,True,,,0,31,29,34,True,input6,input8,input5,3.42
+pendigits,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,31,32,34,True,input6,input8,input5,3.64
+pendigits,1,T4_add,relationship,False,relationship,relationship+variation,True,input8,,1,31,39,40,True,input6,input8,input5,4.0
+pendigits,1,T5,none,False,none,none,True,,,0,31,0,0,True,input6,input8,input5,0.64
+pendigits,1,T2_T4,relationship,True,relationship,relationship+variation,True,input6+input8,,10,31,26,33,True,input6,input8,input5,5.53
+pendigits,1,T2_T3,variation,True,variation,variation,True,input6+input8,,10,31,25,34,True,input6,input8,input5,5.22
+pendigits,1,T2_T5,none,True,none,none,True,,,0,31,0,1,True,input6,input8,input5,0.56
+pendigits,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,input8+input2+input13+input3+input12+class+input4+input9+input5,input6,10,31,23,33,True,input6,input8,input5,15.97
+pendigits,2,T1,same,False,same,same,True,,,0,31,33,35,True,input6,input8,input5,3.04
+pendigits,2,T1_small,same,False,same,same,True,,,0,31,14,29,True,input6,input8,input5,3.99
+pendigits,2,T2,region,False,region,region,True,input6,,10,31,25,33,True,input6,input8,input5,6.05
+pendigits,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,input8+input2+input13+input3+input12+class+input4+input9+input5,input6,10,31,23,32,True,input6,input8,input5,15.92
+pendigits,2,T3_level,variation,False,variation,variation,True,input8,,1,31,31,33,True,input6,input8,input5,3.5
+pendigits,2,T3_slope,variation,False,relationship,relationship+variation,False,input8,,1,31,35,36,True,input6,input8,input5,3.41
+pendigits,2,T3_flip,variation,False,variation,variation,True,,,0,31,32,35,True,input6,input8,input5,3.31
+pendigits,2,T3_weak,variation,False,variation,variation,True,,,0,31,27,33,True,input6,input8,input5,3.82
+pendigits,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,31,34,37,True,input6,input8,input5,3.38
+pendigits,2,T4_add,relationship,False,relationship,relationship+variation,True,input8,,1,31,31,34,True,input6,input8,input5,3.21
+pendigits,2,T5,none,False,none,none,True,,,0,31,0,0,True,input6,input8,input5,0.63
+pendigits,2,T2_T4,relationship,True,relationship,relationship+variation,True,input6+input8,,10,31,24,33,True,input6,input8,input5,5.33
+pendigits,2,T2_T3,variation,True,variation,variation,True,input6+input8,,10,31,26,33,True,input6,input8,input5,6.3
+pendigits,2,T2_T5,none,True,none,none,True,,,0,31,0,0,True,input6,input8,input5,0.65
+pendigits,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,input8+input2+input13+input3+input12+class+input4+input9+input5,input6,10,31,28,34,True,input6,input8,input5,15.61

@@ -1,0 +1,51 @@
+{
+ "offline_s": 3.1465829539997685,
+ "params": {
+  "join_paths_df_path": "/q/diada_diamonds/jp_autofeat.csv",
+  "base_node_id": "diada_diamonds.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "price",
+  "features": [],
+  "data_lake_path": "/lakes/diada_diamonds",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "regression"
+ },
+ "online_s": 7.445535797000048,
+ "materialize_s": 1.7540794369997457,
+ "wall_s": 9.208590216000175,
+ "plan": [
+  "color_shuffled_1",
+  "clarity",
+  "y",
+  "depth",
+  "table",
+  "z",
+  "color",
+  "carat",
+  "x",
+  "noise_categorical_1",
+  "table_shuffled_2",
+  "carat_shuffled_1",
+  "cut",
+  "noise_numeric_2"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "color_shuffled_1",
+  "clarity",
+  "y",
+  "depth",
+  "table",
+  "z",
+  "color",
+  "carat",
+  "x",
+  "noise_categorical_1",
+  "table_shuffled_2",
+  "carat_shuffled_1",
+  "cut",
+  "noise_numeric_2"
+ ]
+}

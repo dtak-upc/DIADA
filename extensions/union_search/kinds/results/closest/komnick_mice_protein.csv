@@ -1,0 +1,17 @@
+base,seed,candidate,truth,y,x,nodes,seconds,C,P,A,undirected_at_C
+mice_protein,0,T1,same,pNR1_N,NR1_N,,0.84,,,,0
+mice_protein,0,T1_small,same,pNR1_N,NR1_N,,0.2,,,,0
+mice_protein,0,T2,region,pNR1_N,NR1_N,,0.32,NR1_N,pAKT_N+pELK_N,pAKT_N+pELK_N,0
+mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,NR1_N,,0.48,NR1_N,pAKT_N+AMPKA_N,pAKT_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N,0
+mice_protein,0,T3_level,variation,pNR1_N,NR1_N,,0.6,,,,0
+mice_protein,0,T3_slope,variation,pNR1_N,NR1_N,,0.47,,,,0
+mice_protein,0,T3_flip,variation,pNR1_N,NR1_N,,0.51,,,,0
+mice_protein,0,T3_weak,variation,pNR1_N,NR1_N,,0.34,,,,0
+mice_protein,0,T4_blend,relationship,pNR1_N,NR1_N,,0.94,,,,0
+mice_protein,0,T4_add,relationship,pNR1_N,NR1_N,,0.61,,,,0
+mice_protein,0,T5,none,pNR1_N,NR1_N,,0.1,,,,0
+mice_protein,0,T_mix,mix,pNR1_N,NR1_N,,1.29,,,,0
+mice_protein,0,T4_swap,relationship,pNR1_N,NR1_N,,0.53,,,,0
+mice_protein,0,T_saturate,region,pNR1_N,NR1_N,,0.43,NR1_N,,,0
+mice_protein,0,T_form,variation,pNR1_N,NR1_N,,0.97,pNR1_N,,,0
+mice_protein,0,U_unit,unit,pNR1_N,NR1_N,,0.74,pNR1_N,AMPKA_N,NR1_N+BRAF_N+SHH_N+ERBB4_N+pELK_N+Ubiquitin_N+AMPKA_N,0

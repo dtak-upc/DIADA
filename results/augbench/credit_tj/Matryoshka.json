@@ -1,0 +1,30 @@
+{
+ "offline_s": 7.222040547003417,
+ "online_s": 19.958982262000063,
+ "runtime_s": 18.491658627001016,
+ "plan": [
+  "table_2_5.csv.duration_min",
+  "table_2_4.csv.age_min",
+  "table_2_3.csv.installmentcommitment_min",
+  "table_2_5.csv.creditamount_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 4,
+ "added_columns": [
+  "table_2_3.csv.installmentcommitment_min",
+  "table_2_4.csv.age_min",
+  "table_2_5.csv.duration_min",
+  "table_2_5.csv.creditamount_min"
+ ]
+}

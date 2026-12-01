@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,dry_beans,1,T1,same,0.96,,ShapeFactor2,Compactness,Solidity,raw,0.40223893277027517,0.052419670721516126
+disde,dry_beans,1,T1_small,same,0.69,,ShapeFactor2,Compactness,Solidity,raw,0.5808350561089102,0.32994401887134883
+disde,dry_beans,1,T2,region,1.13,,ShapeFactor2,Compactness,Solidity,raw,3.7556789752219295,102.36663210144212
+disde,dry_beans,1,T2_nolap,region_unverifiable,0.87,,ShapeFactor2,Compactness,Solidity,raw,105.8673006460467,28.794695005530567
+disde,dry_beans,1,T3_level,variation,0.97,,ShapeFactor2,Compactness,Solidity,raw,202.91688252836548,0.30790287881235623
+disde,dry_beans,1,T3_slope,variation,0.97,,ShapeFactor2,Compactness,Solidity,raw,121.41102793648534,2.1100880359271805
+disde,dry_beans,1,T3_flip,variation,0.99,,ShapeFactor2,Compactness,Solidity,raw,4507.6677146090215,76.2478688076671
+disde,dry_beans,1,T3_weak,variation,1.05,,ShapeFactor2,Compactness,Solidity,raw,1027.5003133215278,27.555462686195906
+disde,dry_beans,1,T4_blend,relationship,1.09,,ShapeFactor2,Compactness,Solidity,raw,536.8016015238024,4.1637783828721195
+disde,dry_beans,1,T4_add,relationship,0.94,,ShapeFactor2,Compactness,Solidity,raw,1754.7062023833455,2.9587644707644776
+disde,dry_beans,1,T5,none,1.03,,ShapeFactor2,Compactness,Solidity,raw,2532.235669567205,196.77486538636816
+disde,dry_beans,1,T_mix,mix,0.91,,ShapeFactor2,Compactness,Solidity,raw,0.006227763377161046,0.16088189758688548
+disde,dry_beans,1,T4_swap,relationship,0.95,,ShapeFactor2,Compactness,Solidity,raw,2186.310763583698,12.129992307923755
+disde,dry_beans,1,T_saturate,region,0.93,,ShapeFactor2,Compactness,Solidity,raw,0.07248848262848245,0.31865315236339825
+disde,dry_beans,1,T_form,variation,0.94,,ShapeFactor2,Compactness,Solidity,raw,0.4435916252780736,0.04464975465043488
+disde,dry_beans,1,U_unit,unit,0.96,,ShapeFactor2,Compactness,Solidity,raw,14753082.878991634,32915.867050039895

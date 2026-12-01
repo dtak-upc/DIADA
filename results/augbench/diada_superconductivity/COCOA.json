@@ -1,0 +1,19 @@
+{
+ "offline_s": 2.6194827029994485,
+ "params": {
+  "distinct_tokens_table": "ab_diada_superconductivity_cocoa_distinct_tokens",
+  "main_tokenized_table": "ab_diada_superconductivity_cocoa_main_tokenized",
+  "max_column_table": "ab_diada_superconductivity_cocoa_max_column",
+  "order_index_table": "ab_diada_superconductivity_cocoa_ordered_index",
+  "query_table_path": "/q/diada_superconductivity/diada_superconductivity.csv",
+  "query_column": "rownum",
+  "target_column": "critical_temp",
+  "top_k_joinable": 20,
+  "top_k_correlated": 20
+ },
+ "wall_s": 1.529479328999514,
+ "n_added": 1,
+ "added_columns": [
+  "rank_target"
+ ]
+}

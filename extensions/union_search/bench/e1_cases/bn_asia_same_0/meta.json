@@ -1,0 +1,1 @@
+{"source": "bnlearn", "base": "bn_asia", "seed": 0, "x": "either", "y": "either", "w": "", "nodes": ["either"], "candidates": {"t": "same"}, "columns": ["either", "dysp", "lung", "tub", "xray", "bronc", "smoke", "asia"], "graphs": {"t": [["lung", "either"], ["tub", "either"], ["dysp", "bronc"], ["lung", "smoke"], ["bronc", "smoke"]]}}

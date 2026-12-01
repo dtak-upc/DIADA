@@ -1,0 +1,17 @@
+test,rows,seconds,answer
+gsq,250,0.03,relation
+fisherz,250,0.03,relation
+kci,250,1.9,relation
+gsq,500,0.08,relation
+fisherz,500,0.04,relation
+kci,500,18.99,relation
+gsq,1000,0.05,relation
+fisherz,1000,0.04,relation
+kci,1000,217.11,relation
+gsq,2000,0.06,relation
+fisherz,2000,0.03,relation
+kci,2000,300.0,timeout
+gsq,2122,0.1,relation
+fisherz,2122,0.06,relation
+gsq,2122,0.09,relation
+fisherz,2122,0.05,relation

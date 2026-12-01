@@ -1,0 +1,18 @@
+{
+ "composition_seconds": {
+  "DIADA": 0.07318380000015168,
+  "G-test": 0.03291620000072726,
+  "G-test L1": 0.5407838999999512,
+  "MI table": 0.028768700000000536
+ },
+ "edges": {
+  "DIADA": 29,
+  "G-test": 119,
+  "G-test L1": 99
+ },
+ "targets": [
+  "Class",
+  "V9",
+  "V7"
+ ]
+}

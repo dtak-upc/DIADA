@@ -1,0 +1,36 @@
+seed,candidate,direct,n_same,n_unsure,n_range,A_ok,hidden_raw,hidden_rule,changed,B_ok,verdict
+0,T1_same,[],0,4,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, rooms-size)"
+0,T2_bigger,['size'],0,3,0,True,['zone'],[],"[('rooms', 'size')]",False,relations changed (weaker: -; stronger: rooms-size); values differ in ['size']
+0,T3_pricier,['price'],1,3,0,True,"['rooms', 'size', 'zone']",[],[],True,"same relations, different values in ['price']"
+0,T4_regulated,['price'],0,2,0,True,"['rooms', 'size', 'year', 'zone']",[],"[('price', 'rooms'), ('price', 'size'), ('price', 'year')]",True,"relations changed (weaker: price-rooms, price-size; stronger: price-year); values differ in ['price']"
+0,T5_noise,[],0,0,0,True,"['price', 'rooms', 'size', 'zone']","['price', 'rooms', 'size', 'zone']","[('price', 'rooms'), ('price', 'size'), ('price', 'zone'), ('rooms', 'size')]",True,"suspicious: relations broken, values unchanged (noise / scrambled rows?)"
+0,T6_misalign,['rooms'],0,2,0,True,"['price', 'size']",[],"[('price', 'rooms'), ('rooms', 'size')]",True,suspicious: ['rooms'] lost all relations and changed values (wrong match?)
+0,T7_small,[],0,4,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, rooms-size)"
+1,T1_same,[],1,3,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone)"
+1,T2_bigger,['size'],0,2,1,True,['zone'],[],"[('price', 'rooms')]",False,relations changed (weaker: -; stronger: price-rooms); values differ in ['size']
+1,T3_pricier,['price'],0,4,0,True,"['rooms', 'size', 'zone']",[],[],True,"same relations, different values in ['price']"
+1,T4_regulated,"['price', 'zone']",1,1,0,False,"['rooms', 'size', 'year']",[],"[('price', 'rooms'), ('price', 'size'), ('price', 'year')]",True,"relations changed (weaker: price-rooms, price-size; stronger: price-year); values differ in ['price', 'zone']"
+1,T5_noise,[],0,0,0,True,"['price', 'rooms', 'size', 'zone']","['price', 'rooms', 'size', 'zone']","[('price', 'rooms'), ('price', 'size'), ('price', 'zone'), ('rooms', 'size')]",True,"suspicious: relations broken, values unchanged (noise / scrambled rows?)"
+1,T6_misalign,['rooms'],0,2,0,True,"['price', 'size']",[],"[('price', 'rooms'), ('rooms', 'size')]",True,suspicious: ['rooms'] lost all relations and changed values (wrong match?)
+1,T7_small,[],0,4,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, rooms-size)"
+2,T1_same,[],1,4,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, size-zone)"
+2,T2_bigger,['size'],0,2,1,True,['zone'],[],"[('price', 'rooms')]",False,relations changed (weaker: -; stronger: price-rooms); values differ in ['size']
+2,T3_pricier,['price'],0,4,0,True,"['rooms', 'size', 'zone']",[],[],True,"same relations, different values in ['price']"
+2,T4_regulated,['price'],0,2,0,True,"['rooms', 'size', 'year', 'zone']",[],"[('price', 'rooms'), ('price', 'size'), ('price', 'year')]",True,"relations changed (weaker: price-rooms, price-size; stronger: price-year); values differ in ['price']"
+2,T5_noise,[],0,0,0,True,"['price', 'rooms', 'size', 'zone']","['price', 'rooms', 'size', 'zone']","[('price', 'rooms'), ('price', 'size'), ('price', 'zone'), ('rooms', 'size')]",True,"suspicious: relations broken, values unchanged (noise / scrambled rows?)"
+2,T6_misalign,['rooms'],0,2,0,True,"['price', 'size', 'year']",['year'],"[('price', 'rooms'), ('rooms', 'size')]",True,suspicious: ['rooms'] lost all relations and changed values (wrong match?)
+2,T7_small,[],0,4,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, rooms-size)"
+3,T1_same,[],0,5,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, rooms-size, size-zone)"
+3,T2_bigger,['size'],0,4,1,True,['zone'],[],[],True,"same relations, different values in ['size']"
+3,T3_pricier,['price'],1,4,0,True,"['rooms', 'size', 'zone']",[],[],True,"same relations, different values in ['price']"
+3,T4_regulated,['price'],0,2,0,True,"['rooms', 'size', 'year', 'zone']",[],"[('price', 'rooms'), ('price', 'size'), ('price', 'year'), ('price', 'zone')]",True,"relations changed (weaker: price-rooms, price-size; stronger: price-year, price-zone); values differ in ['price']"
+3,T5_noise,[],0,1,0,True,"['price', 'rooms', 'size', 'zone']","['price', 'rooms', 'size', 'zone']","[('price', 'rooms'), ('price', 'size'), ('price', 'zone'), ('rooms', 'size')]",True,"suspicious: relations broken, values unchanged (noise / scrambled rows?)"
+3,T6_misalign,['rooms'],0,3,0,True,"['price', 'size']",[],"[('price', 'rooms'), ('rooms', 'size')]",True,suspicious: ['rooms'] lost all relations and changed values (wrong match?)
+3,T7_small,[],0,5,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, rooms-size, size-zone)"
+4,T1_same,[],0,4,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, rooms-size)"
+4,T2_bigger,['size'],0,2,1,True,['zone'],[],"[('price', 'rooms')]",False,relations changed (weaker: -; stronger: price-rooms); values differ in ['size']
+4,T3_pricier,['price'],0,4,0,True,"['rooms', 'size', 'zone']",[],[],True,"same relations, different values in ['price']"
+4,T4_regulated,['price'],0,2,0,True,"['rooms', 'size', 'year', 'zone']",[],"[('price', 'rooms'), ('price', 'size'), ('price', 'year')]",True,"relations changed (weaker: price-rooms, price-size; stronger: price-year); values differ in ['price']"
+4,T5_noise,[],0,0,0,True,"['price', 'rooms', 'size', 'zone']","['price', 'rooms', 'size', 'zone']","[('price', 'rooms'), ('price', 'size'), ('price', 'zone'), ('rooms', 'size')]",True,"suspicious: relations broken, values unchanged (noise / scrambled rows?)"
+4,T6_misalign,['rooms'],0,2,0,True,"['price', 'size']",[],"[('price', 'rooms'), ('rooms', 'size')]",True,suspicious: ['rooms'] lost all relations and changed values (wrong match?)
+4,T7_small,[],0,4,0,True,[],[],[],True,"redundant (unsure: price-rooms, price-size, price-zone, rooms-size)"

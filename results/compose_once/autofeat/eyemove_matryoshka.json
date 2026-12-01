@@ -1,0 +1,26 @@
+{
+ "index_rows": 121858,
+ "index_tables": 7,
+ "index_size": "101.1 MiB",
+ "augment_seconds": 16.207068928999433,
+ "plan": [
+  "table_2_5.csv.p2stfixation_median",
+  "table_1_3.csv.leavingpos_min",
+  "table_1_3.csv.pupildiammax_min__3_4_2",
+  "table_2_5.csv.landingpos_min",
+  "table_2_6.csv.titleno_min",
+  "table_1_3.csv.leavingpos_min__3_4_1",
+  "table_1_3.csv.pupildiammax_min",
+  "table_1_1.csv.nextfixdur_min__1_4_1",
+  "table_1_3.csv.p1stfixation_median",
+  "table_2_6.csv.wordno_min",
+  "table_1_2.csv.firstpassfixdur_min",
+  "table_2_4.csv.pupildiamlag_min",
+  "table_2_6.csv.nextwordregress_median",
+  "table_2_6.csv.regressdur_min",
+  "table_1_2.csv.assgno_min",
+  "table_1_1.csv.nextfixdur_min",
+  "table_1_1.csv.prevfixdur_min",
+  "table_1_3.csv.p1stfixation_median__3_4_0"
+ ]
+}

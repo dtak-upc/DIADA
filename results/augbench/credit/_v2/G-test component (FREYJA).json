@@ -1,0 +1,26 @@
+{
+ "offline_s": 0.3195216289996097,
+ "discovery_s": 0.35604025199972966,
+ "materialize_s": 0.2953983550000885,
+ "label_s": 0.07585780499994144,
+ "compose_s": 0.4092932839998866,
+ "online_s": 1.1365896959996462,
+ "edges": 18,
+ "input_columns": 21,
+ "target_neighbours": [
+  "table_1_1.Key_1_1",
+  "table_1_2.Key_0_0"
+ ],
+ "freyja_joins": 5,
+ "n_added": 8,
+ "added_columns": [
+  "table_1_1.Key_1_1",
+  "table_1_2.Key_0_0",
+  "table_1_2.own_telephone",
+  "table_2_5.checking_status",
+  "table_2_5.credit_amount",
+  "table_2_5.duration",
+  "table_2_5.purpose",
+  "table_2_5.savings_status"
+ ]
+}

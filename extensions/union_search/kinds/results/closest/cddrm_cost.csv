@@ -1,0 +1,10 @@
+method,grows,columns,rows_each,seconds,answer
+cddrm,rows,10,500,4.4,||drift=False
+cddrm,rows,10,1000,5.0,|c7|drift=False
+cddrm,rows,10,2000,4.6,c7||drift=False
+cddrm,rows,10,4000,5.0,||drift=False
+cddrm,rows,10,8000,4.6,||drift=False
+cddrm,columns,5,2000,1.1,c3||drift=True
+cddrm,columns,10,2000,5.2,||drift=False
+cddrm,columns,20,2000,21.3,||drift=False
+cddrm,columns,40,2000,86.8,||drift=False

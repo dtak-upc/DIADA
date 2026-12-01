@@ -1,0 +1,19 @@
+{
+ "offline_s": 28.836123267999938,
+ "online_s": 266.74059235800087,
+ "materialize_s": 0.0,
+ "plan": [
+  "NUM21"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.8168295662110576,
+  "join_paths": 1
+ },
+ "n_added": 1,
+ "added_columns": [
+  "NUM21"
+ ]
+}

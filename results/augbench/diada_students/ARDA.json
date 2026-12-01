@@ -1,0 +1,42 @@
+{
+ "offline_s": 2.0206235949999893,
+ "params": {
+  "join_paths_df_path": "/q/diada_students/jp_arda.csv",
+  "query_table_path": "/q/diada_students/diada_students.csv",
+  "base_node_id": "diada_students.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "Target",
+  "features": [],
+  "data_lake_path": "/lakes/diada_students",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": false
+ },
+ "online_s": 134.39904556599998,
+ "materialize_s": 0.20809759499996971,
+ "wall_s": 95.75982041700001,
+ "plan": [
+  "Tuition fees up to date",
+  "Curricular units 2nd sem (grade)",
+  "Curricular units 1st sem (approved)",
+  "Scholarship holder",
+  "Curricular units 2nd sem (evaluations)",
+  "Curricular units 2nd sem (approved)",
+  "Curricular units 1st sem (grade)",
+  "Age at enrollment",
+  "Curricular units 1st sem (evaluations)"
+ ],
+ "n_added": 9,
+ "added_columns": [
+  "Tuition fees up to date",
+  "Curricular units 2nd sem (grade)",
+  "Curricular units 1st sem (approved)",
+  "Scholarship holder",
+  "Curricular units 2nd sem (evaluations)",
+  "Curricular units 2nd sem (approved)",
+  "Curricular units 1st sem (grade)",
+  "Age at enrollment",
+  "Curricular units 1st sem (evaluations)"
+ ]
+}

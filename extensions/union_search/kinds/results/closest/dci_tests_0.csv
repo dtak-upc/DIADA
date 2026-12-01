@@ -1,0 +1,53 @@
+case,family,truth,seed,method,found,seconds
+same,control,same,0,dci_default,,4.1
+same,control,same,0,dci_weak,,0.27
+same,control,same,0,dci_stability,,20.67
+same,control,same,0,ours,same: ,2.21
+slope_doubled,linear,relation,0,dci_default,,0.35
+slope_doubled,linear,relation,0,dci_weak,x|y,1.53
+slope_doubled,linear,relation,0,dci_stability,x|y,53.16
+slope_doubled,linear,relation,0,ours,variation: x+y,1.28
+slope_flipped,linear,relation,0,dci_default,x|y,0.35
+slope_flipped,linear,relation,0,dci_weak,x|y,1.04
+slope_flipped,linear,relation,0,dci_stability,x|y,52.33
+slope_flipped,linear,relation,0,ours,variation: a+x+y,1.31
+slope_halved,linear,relation,0,dci_default,,0.21
+slope_halved,linear,relation,0,dci_weak,x|y,1.0
+slope_halved,linear,relation,0,dci_stability,x|y,45.09
+slope_halved,linear,relation,0,ours,same: ,1.42
+link_added,linear,relation,0,dci_default,,0.23
+link_added,linear,relation,0,dci_weak,w|y,0.89
+link_added,linear,relation,0,dci_stability,w|y,45.51
+link_added,linear,relation,0,ours,relationship: w+y,1.33
+link_removed,linear,relation,0,dci_default,,0.23
+link_removed,linear,relation,0,dci_weak,x|y,1.03
+link_removed,linear,relation,0,dci_stability,x|y,45.6
+link_removed,linear,relation,0,ours,variation: x+y,1.28
+level_shift,mean,relation,0,dci_default,,0.15
+level_shift,mean,relation,0,dci_weak,,0.98
+level_shift,mean,relation,0,dci_stability,,45.73
+level_shift,mean,relation,0,ours,variation: x+y,1.3
+root_shift,values,values,0,dci_default,,0.23
+root_shift,values,values,0,dci_weak,,1.02
+root_shift,values,values,0,dci_stability,,45.23
+root_shift,values,values,0,ours,region: a,1.0
+root_spread,values,values,0,dci_default,,0.82
+root_spread,values,values,0,dci_weak,,0.83
+root_spread,values,values,0,dci_stability,,36.92
+root_spread,values,values,0,ours,region: a,1.04
+square_flipped,nonlinear,relation,0,dci_default,,0.13
+square_flipped,nonlinear,relation,0,dci_weak,,0.17
+square_flipped,nonlinear,relation,0,dci_stability,,13.09
+square_flipped,nonlinear,relation,0,ours,variation: x+y,1.08
+line_to_square,nonlinear,relation,0,dci_default,,0.13
+line_to_square,nonlinear,relation,0,dci_weak,x|y,0.87
+line_to_square,nonlinear,relation,0,dci_stability,x|y,36.58
+line_to_square,nonlinear,relation,0,ours,variation: x+y,1.02
+line_to_steps,nonlinear,relation,0,dci_default,,0.12
+line_to_steps,nonlinear,relation,0,dci_weak,x|y,0.83
+line_to_steps,nonlinear,relation,0,dci_stability,x|y,35.17
+line_to_steps,nonlinear,relation,0,ours,variation: x+y,1.07
+product_flipped,nonlinear,relation,0,dci_default,,0.22
+product_flipped,nonlinear,relation,0,dci_weak,,0.12
+product_flipped,nonlinear,relation,0,dci_stability,,13.34
+product_flipped,nonlinear,relation,0,ours,same: ,1.24

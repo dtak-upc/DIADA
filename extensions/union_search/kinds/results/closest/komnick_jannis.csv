@@ -1,0 +1,17 @@
+base,seed,candidate,truth,y,x,nodes,seconds,C,P,A,undirected_at_C
+jannis,0,T1,same,V25,V17,,0.3,,,,0
+jannis,0,T1_small,same,V25,V17,,0.15,,,,0
+jannis,0,T2,region,V25,V17,,0.38,V17+V25,V10+V24,V10+V24+V4,0
+jannis,0,T2_nolap,region_unverifiable,V25,V17,,0.38,V17+V25,V11+V19+V24+V4,V11+V19+V24+V4,0
+jannis,0,T3_level,variation,V25,V17,,0.31,V25,V17+V10+V24+V4,V17+V11+V19+V10+V24+V4,0
+jannis,0,T3_slope,variation,V25,V17,,0.19,V25,V17+V10+V24,V17+V10+V24,0
+jannis,0,T3_flip,variation,V25,V17,,0.26,,,,0
+jannis,0,T3_weak,variation,V25,V17,,0.28,,,,0
+jannis,0,T4_blend,relationship,V25,V17,,0.32,,,,0
+jannis,0,T4_add,relationship,V25,V17,,0.33,V25,V17+V10+V24+V4,V17+V11+V19+V10+V24+V4,0
+jannis,0,T5,none,V25,V17,,0.21,,,,0
+jannis,0,T_mix,mix,V25,V17,,0.29,V17+V25,V10+V24,V10+V24,0
+jannis,0,T4_swap,relationship,V25,V17,,0.22,V40,,,0
+jannis,0,T_saturate,region,V25,V17,,0.2,V17,,,0
+jannis,0,T_form,variation,V25,V17,,0.21,V25,V17,V17,0
+jannis,0,U_unit,unit,V25,V17,,0.33,V25,V17+V10+V24,V17+V11+V19+V10+V24,0

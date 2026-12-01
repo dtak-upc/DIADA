@@ -1,0 +1,37 @@
+{
+ "offline_s": 6.545582878003188,
+ "discovery_s": 1.2855962099783937,
+ "materialize_s": 32.52060382899799,
+ "label_s": 5.363354851000622,
+ "compose_s": 6.302503545997752,
+ "online_s": 45.47205843597476,
+ "edges": 84,
+ "input_columns": 47,
+ "target_neighbours": [
+  "table_1_1.Soil_Type8",
+  "table_1_3.Soil_Type16",
+  "table_1_3.Soil_Type17"
+ ],
+ "freyja_joins": 12,
+ "n_added": 18,
+ "added_columns": [
+  "table_1_1.Hillshade_3pm",
+  "table_1_1.Soil_Type25",
+  "table_1_1.Soil_Type8",
+  "table_1_3.Soil_Type16",
+  "table_1_3.Soil_Type17",
+  "table_1_3.Soil_Type31",
+  "table_1_3.Wilderness_Area3",
+  "table_2_11.Key_1_3",
+  "table_2_4.Slope",
+  "table_2_4.Soil_Type19",
+  "table_2_4.Soil_Type9",
+  "table_2_4.Vertical_Distance_To_Hydrology",
+  "table_2_5.Hillshade_9am",
+  "table_2_5.Soil_Type2",
+  "table_2_5.Soil_Type28",
+  "table_2_5.Soil_Type6",
+  "table_2_6.Soil_Type3",
+  "table_2_6.Soil_Type34"
+ ]
+}

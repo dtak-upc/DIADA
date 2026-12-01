@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,gain
+proxy,flats,1,T1,same,0.45,,size,price,year,values,0.0014092629671937547
+proxy,flats,1,T1_small,same,0.01,,size,price,year,values,0.0003229107955851074
+proxy,flats,1,T2,region,0.02,,size,price,year,values,0.0010605300053678397
+proxy,flats,1,T2_nolap,region_unverifiable,0.02,,size,price,year,values,0.0012602398995049668
+proxy,flats,1,T3_level,variation,0.02,,size,price,year,relation,-0.10026394053954361
+proxy,flats,1,T3_slope,variation,0.01,,size,price,year,relation,-0.07066449286129468
+proxy,flats,1,T3_flip,variation,0.01,,size,price,year,relation,-0.6556499625606516
+proxy,flats,1,T3_weak,variation,0.01,,size,price,year,relation,-0.034125880232376726
+proxy,flats,1,T4_blend,relationship,0.01,,size,price,year,relation,-0.18866124740049942
+proxy,flats,1,T4_add,relationship,0.02,,size,price,year,relation,-0.23835613281768744
+proxy,flats,1,T5,none,0.02,,size,price,year,relation,-0.1259845345661331
+proxy,flats,1,T_mix,mix,0.02,,size,price,year,values,0.0013134891325687164
+proxy,flats,1,T4_swap,relationship,0.02,,size,price,year,relation,-0.41890959178612164
+proxy,flats,1,T_saturate,region,0.02,,size,price,year,relation,-0.38368682819464767
+proxy,flats,1,T_form,variation,0.01,,size,price,year,relation,-0.018373006869955022
+proxy,flats,1,U_unit,unit,0.01,,size,price,year,relation,-298.72548618835793

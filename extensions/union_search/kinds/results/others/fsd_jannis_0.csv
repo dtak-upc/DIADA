@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,jannis,0,T1,same,15.3,,V17,V25,V4,same
+fsd,jannis,0,T1_small,same,14.85,,V17,V25,V4,same
+fsd,jannis,0,T2,region,15.28,V17+V25+V40+V11+V19+V10+V24+V4+V38,V17,V25,V4,differs
+fsd,jannis,0,T2_nolap,region_unverifiable,15.4,V17+V25+V11+V19+V10+V24+V4+V38,V17,V25,V4,differs
+fsd,jannis,0,T3_level,variation,16.16,V17+V25,V17,V25,V4,differs
+fsd,jannis,0,T3_slope,variation,16.76,V17+V25+V40+V11+V19,V17,V25,V4,differs
+fsd,jannis,0,T3_flip,variation,16.52,V17+V25+V40+V11+V19+V10+V38,V17,V25,V4,differs
+fsd,jannis,0,T3_weak,variation,16.43,V17+V25+V40+V11+V19+V10+V38,V17,V25,V4,differs
+fsd,jannis,0,T4_blend,relationship,17.13,V17+V25+V40+V11+V19+V10+V4,V17,V25,V4,differs
+fsd,jannis,0,T4_add,relationship,17.06,V17+V25+V11+V4,V17,V25,V4,differs
+fsd,jannis,0,T5,none,17.04,V17+V25+V40+V11+V19+V10+V24,V17,V25,V4,differs
+fsd,jannis,0,T_mix,mix,16.8,V17+V25+V11+V19+V10+V24+V4+V38,V17,V25,V4,differs
+fsd,jannis,0,T4_swap,relationship,15.98,V17+V25+V40+V11+V19+V10+V4+V38,V17,V25,V4,differs
+fsd,jannis,0,T_saturate,region,15.95,V17+V11+V19+V10+V24+V4,V17,V25,V4,differs
+fsd,jannis,0,T_form,variation,15.32,V17+V25,V17,V25,V4,differs
+fsd,jannis,0,U_unit,unit,15.17,V17+V25+V40+V11+V19+V10+V4+V38,V17,V25,V4,differs

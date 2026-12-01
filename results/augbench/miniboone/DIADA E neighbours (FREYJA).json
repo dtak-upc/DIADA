@@ -1,0 +1,22 @@
+{
+ "offline_s": 2.9115930569996635,
+ "discovery_s": 0.26373653099972216,
+ "materialize_s": 4.313182733001668,
+ "label_s": 0.941094030999011,
+ "compose_s": 1.5745117159985966,
+ "online_s": 7.0925250109989975,
+ "edges": 76,
+ "input_columns": 48,
+ "target_neighbours": [
+  "table_1_3.ParticleID_1",
+  "table_1_3.ParticleID_17",
+  "table_1_3.ParticleID_32"
+ ],
+ "freyja_joins": 12,
+ "n_added": 3,
+ "added_columns": [
+  "table_1_3.ParticleID_1",
+  "table_1_3.ParticleID_17",
+  "table_1_3.ParticleID_32"
+ ]
+}

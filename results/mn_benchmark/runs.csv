@@ -1,0 +1,19 @@
+dataset,rows,method,seconds,columns,edges,real,real_kept,real_kept_pct,injected,injected_kept,noise_shuffled_kept,spurious_kept,spurious_together_pct,spurious_apart_from_target,false_edges,screen_seconds,candidates
+students,4424,DIADA V0,3.751,121,327,32,27,87.1,89,7,7,0,100.0,True,10,,
+students,4424,G-test level 1,4.121,121,269,32,31,100.0,89,0,0,0,100.0,True,0,,
+students,4424,PC-stable,1056.603,121,111,32,24,77.4,89,0,0,0,100.0,True,12,,
+students,4424,DIADA V1 (two-sided),5.6,121,369,32,31,100.0,89,7,7,0,100.0,True,12,,
+students,4424,DIADA V1.cmi_exact,6.675,121,153,32,31,100.0,89,7,7,0,100.0,True,11,,
+students,4424,DIADA V1.cmi_sample,14.445,121,154,32,31,100.0,89,7,7,0,100.0,True,11,,
+jannis,57580,DIADA V0,21.324,207,630,55,26,48.1,152,0,0,0,100.0,True,0,,
+jannis,57580,PC-stable max1,45.43,207,914,55,27,50.0,152,1,1,0,100.0,True,15,,
+jannis,57580,DIADA V0 + PC-stable max1,39.061,207,577,55,26,48.1,152,0,0,0,100.0,True,0,23.598,630.0
+students,4424,DIADA V0 + PC-stable max1,5.348,121,203,32,26,83.9,89,0,0,0,100.0,True,0,3.92,327.0
+jannis,57580,DIADA V1 (two-sided),33.605,207,676,55,27,50.0,152,0,0,0,100.0,True,0,,
+jannis,57580,DIADA V1.cmi_exact,42.812,207,149,55,27,50.0,152,0,0,0,100.0,True,0,,
+jannis,57580,DIADA V1.cmi_exact m0.1,39.487,207,183,55,27,50.0,152,0,0,0,100.0,True,0,,
+students,4424,DIADA V1.cmi_exact m0.1,7.243,121,189,32,31,100.0,89,7,7,0,100.0,True,11,,
+bank,45211,PC-stable max1,2.701,65,154,17,16,100.0,48,0,0,0,100.0,True,4,,
+bank,45211,DIADA V0,1.33,65,71,17,11,68.8,48,0,0,0,100.0,True,0,,
+bank,45211,DIADA V1 (two-sided),1.46,65,73,17,12,75.0,48,0,0,0,100.0,True,0,,
+bank,45211,DIADA V1.cmi_exact,1.723,65,42,17,12,75.0,48,0,0,0,100.0,True,0,,

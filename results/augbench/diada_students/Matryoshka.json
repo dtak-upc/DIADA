@@ -1,0 +1,48 @@
+{
+ "offline_s": 55.73221156300002,
+ "online_s": 32.39918193699998,
+ "runtime_s": 30.88357298500003,
+ "plan": [
+  "students.csv.curricularunits2ndsemapproved_median",
+  "students.csv.curricularunits2ndsemenrolled_median",
+  "students.csv.tuitionfeesuptodate_median",
+  "students.csv.curricularunits2ndsemcredited_median",
+  "students.csv.curricularunits2ndsemevaluations_median",
+  "students.csv.curricularunits1stsemapproved_median",
+  "students.csv.scholarshipholder_median",
+  "students.csv.curricularunits2ndsemgrade_min",
+  "students.csv.ageatenrollment_median",
+  "students.csv.debtor_median",
+  "students.csv.mothersoccupation_median",
+  "students.csv.inflationrateshuffled2_min",
+  "students.csv.curricularunits1stsemevaluations_median"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 13,
+ "added_columns": [
+  "students.csv.curricularunits2ndsemapproved_median",
+  "students.csv.curricularunits2ndsemenrolled_median",
+  "students.csv.tuitionfeesuptodate_median",
+  "students.csv.curricularunits2ndsemcredited_median",
+  "students.csv.curricularunits2ndsemevaluations_median",
+  "students.csv.curricularunits1stsemapproved_median",
+  "students.csv.scholarshipholder_median",
+  "students.csv.curricularunits2ndsemgrade_min",
+  "students.csv.ageatenrollment_median",
+  "students.csv.debtor_median",
+  "students.csv.mothersoccupation_median",
+  "students.csv.inflationrateshuffled2_min",
+  "students.csv.curricularunits1stsemevaluations_median"
+ ]
+}

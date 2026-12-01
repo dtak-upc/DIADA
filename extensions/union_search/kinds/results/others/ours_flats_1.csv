@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,flats,1,T1,same,0.38,,size,price,year,same
+ours,flats,1,T1_small,same,0.37,,size,price,year,same
+ours,flats,1,T2,region,0.47,size,size,price,year,region
+ours,flats,1,T2_nolap,region_unverifiable,0.34,price+rooms+size,size,price,year,region_unverifiable
+ours,flats,1,T3_level,variation,0.5,price+size,size,price,year,variation
+ours,flats,1,T3_slope,variation,0.38,price+size,size,price,year,variation
+ours,flats,1,T3_flip,variation,0.43,price+rooms+size,size,price,year,variation
+ours,flats,1,T3_weak,variation,0.39,price+size,size,price,year,variation
+ours,flats,1,T4_blend,relationship,0.39,price+year,size,price,year,relationship
+ours,flats,1,T4_add,relationship,0.41,price+size+year,size,price,year,relationship
+ours,flats,1,T5,none,0.09,,size,price,year,none
+ours,flats,1,T_mix,mix,0.58,size,size,price,year,mix
+ours,flats,1,T4_swap,relationship,0.46,price+rooms+size+year,size,price,year,relationship
+ours,flats,1,T_saturate,region,0.53,size,size,price,year,region
+ours,flats,1,T_form,variation,0.52,price+size,size,price,year,variation
+ours,flats,1,U_unit,unit,0.37,price,size,price,year,region_unverifiable

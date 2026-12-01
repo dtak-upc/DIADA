@@ -1,0 +1,51 @@
+{
+ "offline_s": 4.194916059999741,
+ "params": {
+  "join_paths_df_path": "/q/diada_appliances/jp_autofeat.csv",
+  "base_node_id": "diada_appliances.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "Appliances",
+  "features": [],
+  "data_lake_path": "/lakes/diada_appliances",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "regression"
+ },
+ "online_s": 5.775600880999264,
+ "materialize_s": 0.8016506240001036,
+ "wall_s": 6.583177877999333,
+ "plan": [
+  "T1",
+  "RH_9",
+  "T3",
+  "T2",
+  "T9",
+  "T7",
+  "T6",
+  "T8",
+  "T4",
+  "RH_8",
+  "T5",
+  "T_out",
+  "RH_out",
+  "RH_6"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "T1",
+  "RH_9",
+  "T3",
+  "T2",
+  "T9",
+  "T7",
+  "T6",
+  "T8",
+  "T4",
+  "RH_8",
+  "T5",
+  "T_out",
+  "RH_out",
+  "RH_6"
+ ]
+}

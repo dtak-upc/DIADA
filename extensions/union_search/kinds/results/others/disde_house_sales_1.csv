@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,house_sales,1,T1,same,1.06,,sqft_lot,sqft_lot15,sqft_basement,raw,0.004561697673248515,0.042504269461764874
+disde,house_sales,1,T1_small,same,0.74,,sqft_lot,sqft_lot15,sqft_basement,raw,0.4900026326294597,0.2351750337511408
+disde,house_sales,1,T2,region,1.03,,sqft_lot,sqft_lot15,sqft_basement,raw,50.839645233250565,894.425096880085
+disde,house_sales,1,T2_nolap,region_unverifiable,0.84,,sqft_lot,sqft_lot15,sqft_basement,raw,922.5501739435207,189.08041255284758
+disde,house_sales,1,T3_level,variation,1.19,,sqft_lot,sqft_lot15,sqft_basement,raw,1.9163603874053208,0.32790046089273406
+disde,house_sales,1,T3_slope,variation,1.18,,sqft_lot,sqft_lot15,sqft_basement,raw,0.6301120074208646,0.10740771478971771
+disde,house_sales,1,T3_flip,variation,1.23,,sqft_lot,sqft_lot15,sqft_basement,raw,5.184323219982944,0.44181264359162586
+disde,house_sales,1,T3_weak,variation,1.25,,sqft_lot,sqft_lot15,sqft_basement,raw,1.2067374720759767,0.28550010526310904
+disde,house_sales,1,T4_blend,relationship,1.27,,sqft_lot,sqft_lot15,sqft_basement,raw,1.7920380538497274,0.14897543073320582
+disde,house_sales,1,T4_add,relationship,1.08,,sqft_lot,sqft_lot15,sqft_basement,raw,5.700443627084464,0.6018483749486853
+disde,house_sales,1,T5,none,1.15,,sqft_lot,sqft_lot15,sqft_basement,raw,4.938382533495064,0.2586838347928515
+disde,house_sales,1,T_mix,mix,1.21,,sqft_lot,sqft_lot15,sqft_basement,raw,2.105075209230456,0.6283374498754403
+disde,house_sales,1,T4_swap,relationship,1.06,,sqft_lot,sqft_lot15,sqft_basement,raw,4.756486709996998,0.06992684773863433
+disde,house_sales,1,T_saturate,region,1.09,,sqft_lot,sqft_lot15,sqft_basement,raw,0.031300881397578854,0.5866722066710313
+disde,house_sales,1,T_form,variation,1.14,,sqft_lot,sqft_lot15,sqft_basement,raw,0.40463365579093524,0.023373570024276945
+disde,house_sales,1,U_unit,unit,1.02,,sqft_lot,sqft_lot15,sqft_basement,raw,834.4060110408699,26.175383435062884

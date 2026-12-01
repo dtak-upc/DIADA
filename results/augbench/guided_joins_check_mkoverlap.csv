@@ -1,0 +1,91 @@
+lake,source,hop,left_table,left_column,right_table,right_column,freyja_score,p,bridge,agreement
+credit,mkoverlap,1,query_credit,Key_0_0,table_1_2,Key_0_0,1.0,2.787202643289254e-28,table_1_2.Key_1_2 = table_2_5.Key_1_2,1.0
+credit,mkoverlap,2,table_1_2,Key_1_2,table_2_5,Key_1_2,1.0,2.787202643289254e-28,,1.0
+steel,mkoverlap,1,query_steel,Key_0_0,table_1_3,Key_0_0,1.0,1.9661166558803277e-19,,1.0
+steel,mkoverlap,1,query_steel,Key_0_0,table_1_2,Key_0_0,1.0,4.909742289105282e-12,,1.0
+steel,mkoverlap,1,query_steel,Key_0_0,table_1_1,Key_0_0,1.0,2.346571268776119e-07,,1.0
+steel,mkoverlap,2,table_1_1,Key_1_1,table_2_6,Key_1_1,1.0,5.107985413597674e-41,,1.0
+steel,mkoverlap,2,table_1_2,Key_1_2,table_2_9,Key_1_2,1.0,1.0967413505391299e-39,,1.0
+steel,mkoverlap,2,table_1_3,Key_1_3,table_2_12,Key_1_3,1.0,1.5358593378270417e-34,,1.0
+steel,mkoverlap,2,table_1_3,Key_1_3,table_2_11,Key_1_3,1.0,1.126005840761621e-33,,1.0
+steel,mkoverlap,2,table_1_3,Key_1_3,table_2_10,Key_1_3,1.0,6.031490077626796e-33,,1.0
+steel,mkoverlap,2,table_1_2,Key_1_2,table_2_8,Key_1_2,1.0,2.9211118338387495e-32,,1.0
+steel,mkoverlap,2,table_1_1,Key_1_1,table_2_5,Key_1_1,1.0,3.697183582446263e-18,,1.0
+steel,mkoverlap,2,table_1_1,Key_1_1,table_2_4,Key_1_1,1.0,2.4561425692328333e-17,,1.0
+steel,mkoverlap,2,table_1_2,Key_1_2,table_2_7,Key_1_2,1.0,1.8734415428902933e-13,,1.0
+steel,mkoverlap,3,table_2_4,Key_2_4,table_3_15,Key_2_4,1.0,3.709258332445339e-88,,1.0
+steel,mkoverlap,3,table_2_4,Key_2_4,table_3_14,Key_2_4,1.0,2.0401084895388934e-39,,1.0
+steel,mkoverlap,3,table_2_4,Key_2_4,table_3_13,Key_2_4,1.0,4.820027685694077e-37,,1.0
+eyemove,mkoverlap,1,query_eyemove,Key_0_0,table_1_1,Key_0_0,1.0,9.295807741067892e-20,table_1_1.Key_1_1 = table_2_6.Key_1_1,1.0
+eyemove,mkoverlap,2,table_1_1,Key_1_1,table_2_6,Key_1_1,1.0,9.295807741067892e-20,,1.0
+eyemove,mkoverlap,2,table_1_1,Key_1_1,table_2_5,Key_1_1,1.0,1.2009112635952268e-05,,1.0
+bioresponse,mkoverlap,1,query_bioresponse,Key_0_0,table_1_3,Key_0_0,1.0,3.514990371947068e-29,table_1_3.Key_1_3 = table_2_11.Key_1_3,1.0
+bioresponse,mkoverlap,1,query_bioresponse,Key_0_0,table_1_1,Key_0_0,1.0,2.0831851295748016e-28,,1.0
+bioresponse,mkoverlap,1,query_bioresponse,Key_0_0,table_1_2,Key_0_0,1.0,1.2994088223559682e-11,,1.0
+bioresponse,mkoverlap,2,table_1_2,Key_1_2,table_2_9,Key_1_2,1.0,7.166819909617625e-36,table_2_9.Key_2_9 = table_3_29.Key_2_9,1.0
+bioresponse,mkoverlap,2,table_1_3,Key_1_3,table_2_11,Key_1_3,1.0,3.514990371947068e-29,,1.0
+bioresponse,mkoverlap,2,table_1_3,Key_1_3,table_2_12,Key_1_3,1.0,4.68160050177396e-25,,1.0
+bioresponse,mkoverlap,2,table_1_2,Key_1_2,table_2_8,Key_1_2,1.0,3.748283943735395e-22,table_2_8.Key_2_8 = table_3_27.Key_2_8,1.0
+bioresponse,mkoverlap,2,table_1_1,Key_1_1,table_2_4,Key_1_1,1.0,8.143599730281531e-15,,1.0
+bioresponse,mkoverlap,2,table_1_1,Key_1_1,table_2_5,Key_1_1,1.0,3.5033685278312313e-14,,1.0
+bioresponse,mkoverlap,2,table_1_3,Key_1_3,table_2_10,Key_1_3,1.0,1.0535181712584674e-13,,1.0
+bioresponse,mkoverlap,2,table_1_1,Key_1_1,table_2_6,Key_1_1,1.0,4.360550194256437e-11,,1.0
+bioresponse,mkoverlap,2,table_1_2,Key_1_2,table_2_7,Key_1_2,1.0,1.884838192164829e-07,,1.0
+bioresponse,mkoverlap,3,table_2_12,Key_2_12,table_3_38,Key_2_12,1.0,2.829509133399518e-57,,1.0
+bioresponse,mkoverlap,3,table_2_12,Key_2_12,table_3_39,Key_2_12,1.0,1.0946612210830419e-48,,1.0
+bioresponse,mkoverlap,3,table_2_11,Key_2_11,table_3_35,Key_2_11,1.0,6.076698921728946e-39,,1.0
+bioresponse,mkoverlap,3,table_2_9,Key_2_9,table_3_29,Key_2_9,1.0,7.166819909617625e-36,,1.0
+bioresponse,mkoverlap,3,table_2_12,Key_2_12,table_3_37,Key_2_12,1.0,3.200265956273988e-35,,1.0
+bioresponse,mkoverlap,3,table_2_11,Key_2_11,table_3_36,Key_2_11,1.0,7.173674385363361e-32,,1.0
+bioresponse,mkoverlap,3,table_2_9,Key_2_9,table_3_28,Key_2_9,1.0,7.701435607685712e-31,,1.0
+bioresponse,mkoverlap,3,table_2_10,Key_2_10,table_3_31,Key_2_10,1.0,2.04362698718249e-28,,1.0
+bioresponse,mkoverlap,3,table_2_6,Key_2_6,table_3_19,Key_2_6,1.0,5.644737961676093e-26,,1.0
+bioresponse,mkoverlap,3,table_2_9,Key_2_9,table_3_30,Key_2_9,1.0,8.524514548373233e-24,,1.0
+bioresponse,mkoverlap,3,table_2_10,Key_2_10,table_3_33,Key_2_10,1.0,2.235758045042905e-23,,1.0
+bioresponse,mkoverlap,3,table_2_4,Key_2_4,table_3_14,Key_2_4,1.0,1.2509390132317657e-22,,1.0
+bioresponse,mkoverlap,3,table_2_8,Key_2_8,table_3_27,Key_2_8,1.0,3.748283943735395e-22,,1.0
+bioresponse,mkoverlap,3,table_2_11,Key_2_11,table_3_34,Key_2_11,1.0,5.5555211582317925e-22,,1.0
+bioresponse,mkoverlap,3,table_2_7,Key_2_7,table_3_22,Key_2_7,1.0,2.2745744314027322e-20,,1.0
+bioresponse,mkoverlap,3,table_2_6,Key_2_6,table_3_21,Key_2_6,1.0,6.439640089507066e-20,,1.0
+bioresponse,mkoverlap,3,table_2_10,Key_2_10,table_3_32,Key_2_10,1.0,2.952007780664423e-16,,1.0
+bioresponse,mkoverlap,3,table_2_8,Key_2_8,table_3_25,Key_2_8,1.0,1.4696467903608734e-15,,1.0
+bioresponse,mkoverlap,3,table_2_8,Key_2_8,table_3_26,Key_2_8,1.0,2.233204812916935e-11,,1.0
+bioresponse,mkoverlap,3,table_2_4,Key_2_4,table_3_13,Key_2_4,1.0,3.328751010645956e-09,,1.0
+bioresponse,mkoverlap,3,table_2_6,Key_2_6,table_3_20,Key_2_6,1.0,3.779671061032115e-08,,1.0
+bioresponse,mkoverlap,3,table_2_7,Key_2_7,table_3_24,Key_2_7,1.0,4.282118130807769e-08,,1.0
+school,mkoverlap,1,query_school,DBN,2013_NYC_School_Survey,DBN,1.0,0.0,,
+school,mkoverlap,1,query_school,DBN,Schools_Progress_Report_2012-2013,DBN,0.9599774520856821,1.5810462001242797e-148,,
+school,mkoverlap,1,query_school,DBN,math,DBN,0.6296505073280722,1.5824639875748958e-31,,
+school,mkoverlap,1,query_school,DBN,sat,DBN,0.23675310033821872,5.503341061915989e-26,,
+school,mkoverlap,1,query_school,DBN,gender,DBN,0.617249154453213,5.63361797255087e-26,,
+school,mkoverlap,1,query_school,DBN,esl,DBN,0.6296505073280722,3.951078494420756e-24,,
+school,mkoverlap,1,query_school,DBN,pe,DBN,0.8500563697857948,9.564205307899628e-23,,
+school,mkoverlap,1,query_school,DBN,crime,DBN,0.8246899661781285,3.5808765972341717e-22,,
+school,mkoverlap,1,query_school,DBN,ap,DBN,0.14092446448703494,1.2602616589448904e-19,,
+school,mkoverlap,1,query_school,DBN,qr,DBN,0.8444193912063134,2.7268765632996267e-16,,
+school,mkoverlap,1,query_school,DBN,transfer,DBN,0.02987598647125141,1.0158342949948246e-07,,
+school,mkoverlap,2,2013_NYC_School_Survey,School Name,oss,LOCATION NAME,0.7916431394692264,1.0157642835604817e-23,,
+school,mkoverlap,3,oss,DBN,yabc,DBN,0.012621916236374068,8.624871127112311e-05,,
+jannis,mkoverlap,1,query_jannis,Key_0_0,table_1_3,Key_0_0,1.0,3.219827473120103e-176,table_1_3.Key_1_3 = table_2_12.Key_1_3,1.0
+jannis,mkoverlap,1,query_jannis,Key_0_0,table_1_2,Key_0_0,1.0,4.780828786738581e-62,table_1_2.Key_1_2 = table_2_8.Key_1_2,1.0
+jannis,mkoverlap,2,table_1_3,Key_1_3,table_2_12,Key_1_3,1.0,3.219827473120103e-176,,1.0
+jannis,mkoverlap,2,table_1_3,Key_1_3,table_2_11,Key_1_3,1.0,5.083394295254912e-132,,1.0
+jannis,mkoverlap,2,table_1_3,Key_1_3,table_2_10,Key_1_3,1.0,1.7385917389837646e-79,,1.0
+jannis,mkoverlap,2,table_1_2,Key_1_2,table_2_8,Key_1_2,1.0,4.780828786738581e-62,,1.0
+jannis,mkoverlap,2,table_1_2,Key_1_2,table_2_9,Key_1_2,1.0,2.455512299606258e-52,,1.0
+jannis,mkoverlap,2,table_1_2,Key_1_2,table_2_7,Key_1_2,1.0,1.0935352571362278e-10,,1.0
+miniboone,mkoverlap,1,query_miniboone,Key_0_0,table_1_2,Key_0_0,1.0,0.0,,1.0
+miniboone,mkoverlap,1,query_miniboone,Key_0_0,table_1_3,Key_0_0,1.0,3.206904102172683e-309,,1.0
+miniboone,mkoverlap,1,query_miniboone,Key_0_0,table_1_1,Key_0_0,1.0,1.373999148621164e-223,,1.0
+miniboone,mkoverlap,2,table_1_3,Key_1_3,table_2_12,Key_1_3,1.0,0.0,,1.0
+miniboone,mkoverlap,2,table_1_1,Key_1_1,table_2_5,Key_1_1,1.0,0.0,,1.0
+miniboone,mkoverlap,2,table_1_3,Key_1_3,table_2_11,Key_1_3,1.0,9.146098905876575e-309,,1.0
+miniboone,mkoverlap,2,table_1_3,Key_1_3,table_2_10,Key_1_3,1.0,2.7460032502553945e-280,,1.0
+miniboone,mkoverlap,2,table_1_1,Key_1_1,table_2_4,Key_1_1,1.0,1.3373546784304367e-215,,1.0
+miniboone,mkoverlap,2,table_1_2,Key_1_2,table_2_9,Key_1_2,1.0,5.0285668373758e-198,,1.0
+miniboone,mkoverlap,2,table_1_2,Key_1_2,table_2_8,Key_1_2,1.0,2.5106312252580534e-132,,1.0
+miniboone,mkoverlap,2,table_1_1,Key_1_1,table_2_6,Key_1_1,1.0,2.661673261778259e-113,,1.0
+miniboone,mkoverlap,2,table_1_2,Key_1_2,table_2_7,Key_1_2,1.0,2.847921058694254e-85,,1.0
+miniboone,mkoverlap,3,table_2_4,Key_2_4,table_3_13,Key_2_4,1.0,0.0,,1.0
+miniboone,mkoverlap,3,table_2_4,Key_2_4,table_3_15,Key_2_4,1.0,0.0,,1.0
+miniboone,mkoverlap,3,table_2_4,Key_2_4,table_3_14,Key_2_4,1.0,1.5045730961441135e-233,,1.0

@@ -1,0 +1,36 @@
+{
+ "offline_s": 412.95812062799814,
+ "online_s": 57.2606463230004,
+ "runtime_s": 55.883010978999664,
+ "plan": [
+  "table_2_12.csv.v2_min",
+  "table_2_11.csv.v20_min",
+  "table_2_12.csv.v15_min",
+  "table_2_11.csv.v12_min",
+  "table_2_9.csv.v26_min",
+  "table_2_9.csv.v5_min",
+  "table_2_10.csv.v24_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 7,
+ "added_columns": [
+  "table_2_10.csv.v24_min",
+  "table_2_11.csv.v20_min",
+  "table_2_11.csv.v12_min",
+  "table_2_12.csv.v2_min",
+  "table_2_12.csv.v15_min",
+  "table_2_9.csv.v26_min",
+  "table_2_9.csv.v5_min"
+ ]
+}

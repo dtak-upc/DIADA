@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,auc
+c2st,avocado_sales,0,T1,same,1.59,,Total Volume,4225,day,same,0.5124153333333333
+c2st,avocado_sales,0,T1_small,same,1.39,,Total Volume,4225,day,same,0.4816288888888889
+c2st,avocado_sales,0,T2,region,1.6,Total Volume,Total Volume,4225,day,differs,0.9541516666666666
+c2st,avocado_sales,0,T2_nolap,region_unverifiable,1.3,Total Volume,Total Volume,4225,day,differs,0.9999916666666667
+c2st,avocado_sales,0,T3_level,variation,1.63,Total Volume+4225+Small Bags+4770+AveragePrice+Total Bags,Total Volume,4225,day,differs,0.9442631111111112
+c2st,avocado_sales,0,T3_slope,variation,1.54,Total Volume+4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags,Total Volume,4225,day,differs,0.9198117777777778
+c2st,avocado_sales,0,T3_flip,variation,1.68,Total Volume+4225+Small Bags+Total Bags,Total Volume,4225,day,differs,0.9835111666666667
+c2st,avocado_sales,0,T3_weak,variation,1.7,Total Volume+4225+4770+AveragePrice+Total Bags+day,Total Volume,4225,day,differs,0.6507912222222222
+c2st,avocado_sales,0,T4_blend,relationship,1.68,Total Volume+4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags+day,Total Volume,4225,day,differs,0.8747980000000002
+c2st,avocado_sales,0,T4_add,relationship,1.9,Total Volume+4225+Small Bags+Total Bags+day,Total Volume,4225,day,differs,0.9096312222222224
+c2st,avocado_sales,0,T5,none,1.83,Total Volume+4225+Small Bags+XLarge Bags+type+4770+Total Bags+Large Bags,Total Volume,4225,day,differs,0.9932317777777777
+c2st,avocado_sales,0,T_mix,mix,1.61,Total Volume+4225+Total Bags,Total Volume,4225,day,differs,0.7302837777777779
+c2st,avocado_sales,0,T4_swap,relationship,1.74,Total Volume+4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags+day,Total Volume,4225,day,differs,0.9096412222222222
+c2st,avocado_sales,0,T_saturate,region,1.54,Total Volume,Total Volume,4225,day,differs,0.957721
+c2st,avocado_sales,0,T_form,variation,1.62,Total Volume+4225+Total Bags+day,Total Volume,4225,day,differs,0.731721111111111
+c2st,avocado_sales,0,U_unit,unit,2.32,Total Volume+4225+Small Bags+4770+AveragePrice+Total Bags+Large Bags,Total Volume,4225,day,differs,0.9832615555555556

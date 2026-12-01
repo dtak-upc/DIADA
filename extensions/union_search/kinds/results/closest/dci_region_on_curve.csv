@@ -1,0 +1,11 @@
+rel,seed,dci,ours
+linear relation,0,-,region
+linear relation,1,-,region
+linear relation,2,-,region
+linear relation,3,-,region
+linear relation,4,-,region
+curved relation,0,a|y,region
+curved relation,1,x|y,region
+curved relation,2,a|y,region
+curved relation,3,a|y,region
+curved relation,4,x|y,region

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+datadiff,covertype,1,T1,same,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+datadiff,covertype,1,T1_small,same,0.01,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+datadiff,covertype,1,T2,region,0.05,Horizontal_Distance_To_Roadways,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+datadiff,covertype,1,T2_nolap,region_unverifiable,0.06,Horizontal_Distance_To_Roadways,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+datadiff,covertype,1,T3_level,variation,0.02,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,unit
+datadiff,covertype,1,T3_slope,variation,0.03,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+datadiff,covertype,1,T3_flip,variation,0.03,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+datadiff,covertype,1,T3_weak,variation,0.03,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+datadiff,covertype,1,T4_blend,relationship,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+datadiff,covertype,1,T4_add,relationship,0.03,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+datadiff,covertype,1,T5,none,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+datadiff,covertype,1,T_mix,mix,0.05,Hillshade_3pm+Horizontal_Distance_To_Roadways,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+datadiff,covertype,1,T4_swap,relationship,0.02,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+datadiff,covertype,1,T_saturate,region,0.06,Horizontal_Distance_To_Roadways,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+datadiff,covertype,1,T_form,variation,0.04,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+datadiff,covertype,1,U_unit,unit,0.03,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,unit

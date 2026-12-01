@@ -1,0 +1,27 @@
+{
+ "offline_s": 1.2580491090000123,
+ "online_s": 118.45625567000002,
+ "materialize_s": 0.0,
+ "plan": [
+  "input14",
+  "input10",
+  "input11",
+  "input5",
+  "input7"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.09872517799427812,
+  "join_paths": 1
+ },
+ "n_added": 5,
+ "added_columns": [
+  "input14",
+  "input10",
+  "input11",
+  "input5",
+  "input7"
+ ]
+}

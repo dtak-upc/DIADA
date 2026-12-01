@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,online_popularity,0,T1,same,0.9,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,0.021919892900767474,0.017437151418780366
+disde,online_popularity,0,T1_small,same,0.7,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,0.09976440504633173,0.07650013931339603
+disde,online_popularity,0,T2,region,0.89,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,0.5512161280507977,5.810685192421705
+disde,online_popularity,0,T2_nolap,region_unverifiable,0.67,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,6.060784729588048,3.439506579921555
+disde,online_popularity,0,T3_level,variation,0.91,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,0.7142234684276004,0.05345804350149091
+disde,online_popularity,0,T3_slope,variation,0.83,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,3.3335404077141084,0.24286871131426246
+disde,online_popularity,0,T3_flip,variation,0.89,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,38.16953520066896,2.9390685773880274
+disde,online_popularity,0,T3_weak,variation,0.92,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,13.889804572363792,0.3873179105380803
+disde,online_popularity,0,T4_blend,relationship,0.88,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,18.230966030956658,0.9651215987561496
+disde,online_popularity,0,T4_add,relationship,0.83,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,29.890299800067908,1.7234273271338265
+disde,online_popularity,0,T5,none,0.92,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,19.661969697990376,10.417702881764068
+disde,online_popularity,0,T_mix,mix,0.9,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,0.22110059673366877,0.26458535062582694
+disde,online_popularity,0,T4_swap,relationship,0.91,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,25.260898539452327,0.7255523876745684
+disde,online_popularity,0,T_saturate,region,0.84,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,0.012503050829023187,0.15369744906096694
+disde,online_popularity,0,T_form,variation,0.88,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,0.4169537453891962,0.039315315360566906
+disde,online_popularity,0,U_unit,unit,0.91,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,raw,21181.880911306493,103.36262527369914

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,avocado_sales,1,T1,same,1.7,,Total Volume,4225,day,same
+ours,avocado_sales,1,T1_small,same,1.67,,Total Volume,4225,day,same
+ours,avocado_sales,1,T2,region,2.44,Total Volume+type,Total Volume,4225,day,region_unverifiable
+ours,avocado_sales,1,T2_nolap,region_unverifiable,3.8,4225+4770+AveragePrice+Large Bags+Small Bags+Total Bags+Total Volume+XLarge Bags+type,Total Volume,4225,day,region_unverifiable
+ours,avocado_sales,1,T3_level,variation,1.56,4225+4770+Total Volume,Total Volume,4225,day,variation
+ours,avocado_sales,1,T3_slope,variation,1.68,4225+Total Volume,Total Volume,4225,day,variation
+ours,avocado_sales,1,T3_flip,variation,1.69,4225+4770+Large Bags+Small Bags+Total Bags+Total Volume+XLarge Bags+type,Total Volume,4225,day,variation
+ours,avocado_sales,1,T3_weak,variation,1.67,4225+4770+Small Bags+Total Bags+Total Volume+type,Total Volume,4225,day,variation
+ours,avocado_sales,1,T4_blend,relationship,1.8,4225+4770+Large Bags+Small Bags+Total Bags+Total Volume+day+type,Total Volume,4225,day,relationship
+ours,avocado_sales,1,T4_add,relationship,1.6,4225+4770+Large Bags+Small Bags+Total Bags+Total Volume+day,Total Volume,4225,day,relationship
+ours,avocado_sales,1,T5,none,0.33,,Total Volume,4225,day,none
+ours,avocado_sales,1,T_mix,mix,3.01,Total Volume,Total Volume,4225,day,region
+ours,avocado_sales,1,T4_swap,relationship,1.75,4225+4770+Large Bags+Small Bags+Total Bags+Total Volume+XLarge Bags+day+type,Total Volume,4225,day,relationship
+ours,avocado_sales,1,T_saturate,region,2.5,Total Volume+type,Total Volume,4225,day,region_unverifiable
+ours,avocado_sales,1,T_form,variation,1.73,4225+Total Bags+Total Volume,Total Volume,4225,day,variation
+ours,avocado_sales,1,U_unit,unit,1.66,4225+4770+Large Bags+Small Bags+Total Bags+Total Volume+XLarge Bags+type,Total Volume,4225,day,variation

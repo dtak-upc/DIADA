@@ -1,0 +1,209 @@
+{
+ "lake": "bioresponse",
+ "profile_s": 2.931826583000202,
+ "online_s": 0.8610362740009805,
+ "queries": 20,
+ "tables": 40,
+ "reached": 19,
+ "joins": [
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_3_25",
+   "right_column": "Key_2_8",
+   "rank": 1,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_11",
+   "right_column": "Key_1_3",
+   "rank": 2,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_6",
+   "right_column": "Key_2_6",
+   "rank": 4,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_3",
+   "right_column": "Key_0_0",
+   "rank": 5,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_3_13",
+   "right_column": "Key_3_13",
+   "rank": 6,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_3_20",
+   "right_column": "Key_2_6",
+   "rank": 7,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_3_23",
+   "right_column": "Key_2_7",
+   "rank": 8,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_1_1",
+   "right_column": "Key_0_0",
+   "rank": 9,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 1,
+   "left_table": "query_bioresponse",
+   "left_column": "Key_0_0",
+   "right_table": "table_2_8",
+   "right_column": "Key_1_2",
+   "rank": 10,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_37",
+   "right_column": "Key_3_37",
+   "rank": 1,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_21",
+   "right_column": "Key_3_21",
+   "rank": 2,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_15",
+   "right_column": "Key_3_15",
+   "rank": 3,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_38",
+   "right_column": "Key_3_38",
+   "rank": 4,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_36",
+   "right_column": "Key_3_36",
+   "rank": 5,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_16",
+   "right_column": "Key_3_16",
+   "rank": 6,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_17",
+   "right_column": "Key_3_17",
+   "rank": 7,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_31",
+   "right_column": "Key_3_31",
+   "rank": 8,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_27",
+   "right_column": "Key_3_27",
+   "rank": 9,
+   "score": 0.661145495268229,
+   "right_unique": true
+  },
+  {
+   "hop": 2,
+   "left_table": "table_3_25",
+   "left_column": "Key_3_25",
+   "right_table": "table_3_32",
+   "right_column": "Key_3_32",
+   "rank": 10,
+   "score": 0.661145495268229,
+   "right_unique": true
+  }
+ ],
+ "config": {
+  "top_k": 10,
+  "hops": 4,
+  "workers": 4,
+  "varchar_only": false,
+  "query_table": "key only",
+  "query_columns": "non-float, not the join column",
+  "model": "gradient_boosting_ne100_lr0.05_md3_ss0.8_msl10.pkl"
+ }
+}

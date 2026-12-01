@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+dci,online_popularity,1,T1,same,0.2,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T1_small,same,0.11,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T2,region,1.27,global_sentiment_polarity+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,variation
+dci,online_popularity,1,T2_nolap,region_unverifiable,1.15,kw_avg_max+n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens+num_keywords,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,variation
+dci,online_popularity,1,T3_level,variation,1.13,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T3_slope,variation,0.26,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T3_flip,variation,1.02,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T3_weak,variation,0.2,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T4_blend,relationship,0.19,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T4_add,relationship,0.22,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T5,none,0.22,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T_mix,mix,1.13,n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,variation
+dci,online_popularity,1,T4_swap,relationship,0.23,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,T_saturate,region,1.17,n_non_stop_unique_tokens+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,variation
+dci,online_popularity,1,T_form,variation,0.23,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,no_relation_change
+dci,online_popularity,1,U_unit,unit,1.08,n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,variation

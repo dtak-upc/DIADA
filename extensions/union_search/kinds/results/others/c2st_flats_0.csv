@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,auc
+c2st,flats,0,T1,same,1.21,,size,price,year,same,0.5094339999999999
+c2st,flats,0,T1_small,same,0.67,,size,price,year,same,0.48781722222222224
+c2st,flats,0,T2,region,0.74,size,size,price,year,differs,0.9395541666666667
+c2st,flats,0,T2_nolap,region_unverifiable,0.3,size,size,price,year,differs,1.0
+c2st,flats,0,T3_level,variation,0.82,size+price,size,price,year,differs,0.6773948888888889
+c2st,flats,0,T3_slope,variation,0.85,size+price+year,size,price,year,differs,0.6254391666666667
+c2st,flats,0,T3_flip,variation,0.81,size+price,size,price,year,differs,0.8145556666666667
+c2st,flats,0,T3_weak,variation,0.8,size+price+rooms,size,price,year,differs,0.5725517777777778
+c2st,flats,0,T4_blend,relationship,0.79,size+price+year,size,price,year,differs,0.7492719444444444
+c2st,flats,0,T4_add,relationship,0.81,size+price+year,size,price,year,differs,0.7110180555555556
+c2st,flats,0,T5,none,0.78,size+price+rooms,size,price,year,differs,0.7266828888888889
+c2st,flats,0,T_mix,mix,0.8,size+price,size,price,year,differs,0.7578131111111112
+c2st,flats,0,T4_swap,relationship,0.8,size+price+year,size,price,year,differs,0.8314084444444445
+c2st,flats,0,T_saturate,region,0.75,size,size,price,year,differs,0.9354937777777778
+c2st,flats,0,T_form,variation,0.82,size+price,size,price,year,differs,0.7299224444444444
+c2st,flats,0,U_unit,unit,0.56,price,size,price,year,differs,0.9999998888888888

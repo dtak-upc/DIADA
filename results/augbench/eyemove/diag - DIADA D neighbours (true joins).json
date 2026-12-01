@@ -1,0 +1,15 @@
+{
+ "compose_s": 0.4952590100001544,
+ "n_added": 9,
+ "added_columns": [
+  "table_1_3.leavingPos",
+  "table_2_4.regressLen",
+  "table_2_5.P2stFixation",
+  "table_2_5.landingPos",
+  "table_2_6.nextWordRegress",
+  "table_2_6.prevFixPos",
+  "table_2_6.regressDur",
+  "table_2_6.titleNo",
+  "table_2_6.wordNo"
+ ]
+}

@@ -1,0 +1,137 @@
+base,seed,candidate,truth,y,nodes,answer,columns
+cadrift_none,0,t,none,y,,relation,x1+x2+x4+x5+x7+x8+x9
+cadrift_none,1,t,none,y,,relation,x0+x1+x3+x4+x5+x6+x7+x8+x9+y
+cadrift_none,10,t,none,y,,relation,x0+x1+x2+x3+x4+x5+x6+x8+y
+cadrift_none,11,t,none,y,,values,x0+x3+x4+x5+x6+y
+cadrift_none,12,t,none,y,,relation,x0+x2+x8+x9
+cadrift_none,13,t,none,y,,values,x0+x6+x8
+cadrift_none,15,t,none,y,,values,x2
+cadrift_none,16,t,none,y,,values,x0+x7+x8+x9+y
+cadrift_none,17,t,none,y,,values,x0+x2+x4+x5+x6+x7+y
+cadrift_none,19,t,none,y,,values,x4+x5
+cadrift_none,3,t,none,y,,values,x1+x2+x4+x5+x7+y
+cadrift_none,4,t,none,y,,values,x0+x1+x2+x5+x8+x9
+cadrift_none,5,t,none,y,,values,x7+x8+y
+cadrift_none,6,t,none,y,,relation,x2+x3+x4+x5+x8
+cadrift_real,0,t,real,y,x4,relation,x0+x1+x2+x3+x4+x5+x7+x8+x9+y
+cadrift_real,1,t,real,y,x1,relation,x0+x1+x4+x6+x7+x8+x9+y
+cadrift_real,10,t,real,y,x4,relation,x0+x1+x2+x3+x4+x5+x6+y
+cadrift_real,11,t,real,y,x1,relation,x0+x1+x2+x3+x4+x5+x8+y
+cadrift_real,12,t,real,y,x6,relation,x0+x1+x2+x5+x6+x8+x9+y
+cadrift_real,13,t,real,y,x2,relation,x0+x2+x3+x7+x8
+cadrift_real,15,t,real,y,x1,relation,x0+x1+x2+x4+x5+x6+x7+x8+x9+y
+cadrift_real,16,t,real,y,x4,relation,x0+x1+x3+x4+x6+x7+x8+x9+y
+cadrift_real,17,t,real,y,x9,values,x0+x2+x4+x6+x7+x9
+cadrift_real,19,t,real,y,x8,relation,x3+x8+x9+y
+cadrift_real,3,t,real,y,x7,relation,x1+x4+x5+x7+x8+y
+cadrift_real,4,t,real,y,x7,values,x4+x7
+cadrift_real,5,t,real,y,x6,relation,x0+x2+x3+x4+x5+x6+x7+x8+y
+cadrift_real,6,t,real,y,x2,relation,x1+x2+x3+x4+x5+x8+y
+cadrift_severe,0,t,severe,y,y,values,x0+x2+x3+x4+x5+x7+x8+y
+cadrift_severe,1,t,severe,y,y,relation,x0+x1+x3+x4+x5+x6+x7+x8+x9+y
+cadrift_severe,10,t,severe,y,y,relation,x0+x1+x2+x3+x4+x5+x6+y
+cadrift_severe,11,t,severe,y,y,values,x0+x1+x2+x3+x4+x8
+cadrift_severe,12,t,severe,y,y,relation,x0+x1+x2+x5+x6+x8+x9+y
+cadrift_severe,13,t,severe,y,y,values,x0+x3+x6+x7+x8
+cadrift_severe,15,t,severe,y,y,relation,x0+x2+x4+x5+x6+x7+x8+x9+y
+cadrift_severe,16,t,severe,y,y,relation,x0+x4+x7+x8+x9+y
+cadrift_severe,17,t,severe,y,y,relation,x0+x2+x4+x6+x7+y
+cadrift_severe,19,t,severe,y,y,relation,x3+x4+x6+x8+x9+y
+cadrift_severe,3,t,severe,y,y,relation,x1+x2+x4+x5+x7+x8+y
+cadrift_severe,4,t,severe,y,y,values,x2+x7
+cadrift_severe,5,t,severe,y,y,values,x3+x7+x8+y
+cadrift_severe,6,t,severe,y,y,relation,x2+x3+x4+x5+x8+y
+cadrift_virtual,0,t,virtual,y,x2,relation,x0+x1+x2+x4+x5+x7+x8+y
+cadrift_virtual,1,t,virtual,y,x8,relation,x0+x1+x3+x4+x6+x7+x8+x9+y
+cadrift_virtual,10,t,virtual,y,x5,relation,x0+x1+x2+x4+x5+x6+x7+x8+y
+cadrift_virtual,11,t,virtual,y,x0,relation,x0+x1+x2+x3+x4+x5+x6+x8+x9+y
+cadrift_virtual,12,t,virtual,y,x2,values,x2+x5+x9
+cadrift_virtual,13,t,virtual,y,x8,values,x0+x3+x6+x7+x8+x9
+cadrift_virtual,15,t,virtual,y,x5,relation,x0+x1+x2+x4+x5+x6+x7+x8+x9+y
+cadrift_virtual,16,t,virtual,y,x8,relation,x0+x1+x2+x3+x4+x6+x7+x8+x9+y
+cadrift_virtual,17,t,virtual,y,x7,relation,x0+x1+x2+x3+x4+x6+x7+x9+y
+cadrift_virtual,19,t,virtual,y,x9,relation,x3+x4+x5+x6+x8+x9+y
+cadrift_virtual,3,t,virtual,y,x4,values,x1+x2+x4+y
+cadrift_virtual,4,t,virtual,y,x2,relation,x0+x1+x2+x4+x5+x7+x8+x9+y
+cadrift_virtual,5,t,virtual,y,x7,relation,x0+x1+x2+x3+x5+x6+x7+x8+y
+cadrift_virtual,6,t,virtual,y,x5,relation,x1+x2+x3+x4+x5+x8+y
+drive_diagnosis,0,T1,same,NUM17,,same,
+drive_diagnosis,0,T1_small,same,NUM17,,same,
+drive_diagnosis,0,T2,region,NUM17,,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+drive_diagnosis,0,T3_level,variation,NUM17,,relation,NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM44
+drive_diagnosis,0,T3_slope,variation,NUM17,,values,NUM17
+drive_diagnosis,0,T3_flip,variation,NUM17,,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+drive_diagnosis,0,T3_weak,variation,NUM17,,relation,NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM44
+drive_diagnosis,0,T4_blend,relationship,NUM17,,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+drive_diagnosis,0,T4_add,relationship,NUM17,,relation,NUM11+NUM14+NUM17+NUM20+NUM22+NUM23
+drive_diagnosis,0,T5,none,NUM17,,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+drive_diagnosis,0,T_mix,mix,NUM17,,relation,NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+drive_diagnosis,0,T4_swap,relationship,NUM17,,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+drive_diagnosis,0,T_saturate,region,NUM17,,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+drive_diagnosis,0,T_form,variation,NUM17,,values,NUM17
+drive_diagnosis,0,U_unit,unit,NUM17,,relation,NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44
+jannis,0,T1,same,V25,,same,
+jannis,0,T1_small,same,V25,,same,
+jannis,0,T2,region,V25,,relation,V10+V11+V17+V19+V24+V25+V4
+jannis,0,T2_nolap,region_unverifiable,V25,,relation,V10+V11+V17+V19+V24+V25+V4
+jannis,0,T3_level,variation,V25,,relation,V17+V25
+jannis,0,T3_slope,variation,V25,,relation,V17+V25
+jannis,0,T3_flip,variation,V25,,relation,V10+V11+V17+V19+V24+V25
+jannis,0,T3_weak,variation,V25,,relation,V10+V11+V17+V19+V24+V25
+jannis,0,T4_blend,relationship,V25,,relation,V10+V11+V17+V19+V24+V25+V4
+jannis,0,T4_add,relationship,V25,,relation,V17+V25+V4
+jannis,0,T5,none,V25,,relation,V10+V11+V17+V19+V24+V25
+jannis,0,T_mix,mix,V25,,values,V10+V11+V17+V19+V24+V25
+jannis,0,T4_swap,relationship,V25,,relation,V10+V11+V17+V19+V24+V25+V4
+jannis,0,T_saturate,region,V25,,values,V10+V11+V17+V19+V24+V4
+jannis,0,T_form,variation,V25,,values,V25
+jannis,0,U_unit,unit,V25,,relation,V10+V11+V17+V19+V25
+mice_protein,0,T1,same,pNR1_N,,same,
+mice_protein,0,T1_small,same,pNR1_N,,same,
+mice_protein,0,T2,region,pNR1_N,,values,AMPKA_N+BRAF_N+ERBB4_N+NR1_N+pAKT_N+pELK_N+pNR1_N
+mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,,values,AMPKA_N+ERBB4_N+NR1_N+pELK_N+pNR1_N
+mice_protein,0,T3_level,variation,pNR1_N,,same,
+mice_protein,0,T3_slope,variation,pNR1_N,,same,
+mice_protein,0,T3_flip,variation,pNR1_N,,relation,AMPKA_N+NR1_N+pNR1_N
+mice_protein,0,T3_weak,variation,pNR1_N,,same,
+mice_protein,0,T4_blend,relationship,pNR1_N,,same,
+mice_protein,0,T4_add,relationship,pNR1_N,,same,
+mice_protein,0,T5,none,pNR1_N,,relation,BRAF_N+NR1_N+Ubiquitin_N+pAKT_N+pELK_N+pNR1_N
+mice_protein,0,T_mix,mix,pNR1_N,,values,NR1_N+pNR1_N
+mice_protein,0,T4_swap,relationship,pNR1_N,,relation,BRAF_N+NR1_N+pELK_N+pNR1_N
+mice_protein,0,T_saturate,region,pNR1_N,,relation,AMPKA_N+BRAF_N+ERBB4_N+NR1_N+pAKT_N+pELK_N+pNR1_N
+mice_protein,0,T_form,variation,pNR1_N,,values,pNR1_N
+mice_protein,0,U_unit,unit,pNR1_N,,values,pNR1_N
+miniboone,0,T1,same,ParticleID_15,,same,
+miniboone,0,T1_small,same,ParticleID_15,,same,
+miniboone,0,T2,region,ParticleID_15,,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36
+miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36
+miniboone,0,T3_level,variation,ParticleID_15,,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_22
+miniboone,0,T3_slope,variation,ParticleID_15,,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22
+miniboone,0,T3_flip,variation,ParticleID_15,,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3
+miniboone,0,T3_weak,variation,ParticleID_15,,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22
+miniboone,0,T4_blend,relationship,ParticleID_15,,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22+ParticleID_3+ParticleID_36
+miniboone,0,T4_add,relationship,ParticleID_15,,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_22+ParticleID_3
+miniboone,0,T5,none,ParticleID_15,,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36
+miniboone,0,T_mix,mix,ParticleID_15,,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36
+miniboone,0,T4_swap,relationship,ParticleID_15,,relation,ParticleID_1+ParticleID_10+ParticleID_15+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36
+miniboone,0,T_saturate,region,ParticleID_15,,relation,ParticleID_1+ParticleID_10+ParticleID_16+ParticleID_19+ParticleID_2+ParticleID_22+ParticleID_23+ParticleID_3+ParticleID_36
+miniboone,0,T_form,variation,ParticleID_15,,values,ParticleID_15
+miniboone,0,U_unit,unit,ParticleID_15,,relation,ParticleID_1+ParticleID_15+ParticleID_16+ParticleID_2+ParticleID_22
+students,0,T1,same,Curricular units 2nd sem (grade),,same,
+students,0,T1_small,same,Curricular units 2nd sem (grade),,same,
+students,0,T2,region,Curricular units 2nd sem (grade),,values,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation+GDP
+students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),,values,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation+GDP
+students,0,T3_level,variation,Curricular units 2nd sem (grade),,values,Curricular units 2nd sem (grade)
+students,0,T3_slope,variation,Curricular units 2nd sem (grade),,values,Curricular units 2nd sem (grade)
+students,0,T3_flip,variation,Curricular units 2nd sem (grade),,relation,Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+students,0,T3_weak,variation,Curricular units 2nd sem (grade),,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+students,0,T4_blend,relationship,Curricular units 2nd sem (grade),,relation,Curricular units 2nd sem (grade)+Father's occupation
+students,0,T4_add,relationship,Curricular units 2nd sem (grade),,values,Curricular units 2nd sem (grade)
+students,0,T5,none,Curricular units 2nd sem (grade),,relation,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+GDP+Inflation rate
+students,0,T_mix,mix,Curricular units 2nd sem (grade),,values,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+students,0,T4_swap,relationship,Curricular units 2nd sem (grade),,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation
+students,0,T_saturate,region,Curricular units 2nd sem (grade),,values,Admission grade+Application mode+Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+GDP
+students,0,T_form,variation,Curricular units 2nd sem (grade),,values,Curricular units 2nd sem (grade)
+students,0,U_unit,unit,Curricular units 2nd sem (grade),,values,Curricular units 2nd sem (grade)

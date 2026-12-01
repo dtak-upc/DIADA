@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+cdnod,nasa,0,T1,same,2.15,,sensor_8,sensor_13,sensor_3,same
+cdnod,nasa,0,T1_small,same,0.74,,sensor_8,sensor_13,sensor_3,same
+cdnod,nasa,0,T2,region,1.12,sensor_8+sensor_13+sensor_14,sensor_8,sensor_13,sensor_3,relation
+cdnod,nasa,0,T2_nolap,region_unverifiable,1.16,sensor_8+sensor_13,sensor_8,sensor_13,sensor_3,relation
+cdnod,nasa,0,T3_level,variation,2.91,sensor_13,sensor_8,sensor_13,sensor_3,relation
+cdnod,nasa,0,T3_slope,variation,0.89,sensor_13,sensor_8,sensor_13,sensor_3,relation
+cdnod,nasa,0,T3_flip,variation,1.06,,sensor_8,sensor_13,sensor_3,same
+cdnod,nasa,0,T3_weak,variation,1.16,,sensor_8,sensor_13,sensor_3,same
+cdnod,nasa,0,T4_blend,relationship,2.53,,sensor_8,sensor_13,sensor_3,same
+cdnod,nasa,0,T4_add,relationship,2.55,sensor_13,sensor_8,sensor_13,sensor_3,relation
+cdnod,nasa,0,T5,none,0.32,,sensor_8,sensor_13,sensor_3,same
+cdnod,nasa,0,T_mix,mix,0.62,sensor_8,sensor_8,sensor_13,sensor_3,relation
+cdnod,nasa,0,T4_swap,relationship,2.1,,sensor_8,sensor_13,sensor_3,same
+cdnod,nasa,0,T_saturate,region,0.51,sensor_8+sensor_14,sensor_8,sensor_13,sensor_3,relation
+cdnod,nasa,0,T_form,variation,0.91,sensor_13,sensor_8,sensor_13,sensor_3,values
+cdnod,nasa,0,U_unit,unit,0.98,sensor_13,sensor_8,sensor_13,sensor_3,relation

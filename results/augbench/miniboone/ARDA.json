@@ -1,0 +1,52 @@
+{
+ "offline_s": 13.755376678000175,
+ "params": {
+  "join_paths_df_path": "/q/miniboone/jp_arda.csv",
+  "query_table_path": "/q/miniboone/miniboone.csv",
+  "base_node_id": "miniboone.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "signal",
+  "features": [
+   "ParticleID_19",
+   "ParticleID_33",
+   "ParticleID_43"
+  ],
+  "data_lake_path": "/lakes/miniboone",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": false
+ },
+ "online_s": 140.91537967399927,
+ "materialize_s": 0.9654718239999056,
+ "wall_s": 104.8339612689997,
+ "plan": [
+  "ParticleID_40",
+  "ParticleID_30",
+  "ParticleID_47",
+  "ParticleID_1",
+  "ParticleID_32",
+  "ParticleID_17",
+  "ParticleID_48",
+  "ParticleID_0",
+  "ParticleID_37",
+  "ParticleID_42",
+  "ParticleID_3",
+  "ParticleID_2"
+ ],
+ "n_added": 12,
+ "added_columns": [
+  "ParticleID_40",
+  "ParticleID_30",
+  "ParticleID_47",
+  "ParticleID_1",
+  "ParticleID_32",
+  "ParticleID_17",
+  "ParticleID_48",
+  "ParticleID_0",
+  "ParticleID_37",
+  "ParticleID_42",
+  "ParticleID_3",
+  "ParticleID_2"
+ ]
+}

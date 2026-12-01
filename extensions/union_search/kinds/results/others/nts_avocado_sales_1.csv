@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,avocado_sales,1,T1,same,0.57,,Total Volume,4225,day,score,4.047519954299261
+nts,avocado_sales,1,T1_small,same,0.37,,Total Volume,4225,day,score,5.181196713895199
+nts,avocado_sales,1,T2,region,0.65,,Total Volume,4225,day,score,5.737549050432132
+nts,avocado_sales,1,T2_nolap,region_unverifiable,0.69,,Total Volume,4225,day,score,5.943628536944236
+nts,avocado_sales,1,T3_level,variation,0.65,,Total Volume,4225,day,score,4.309290618541178
+nts,avocado_sales,1,T3_slope,variation,0.63,,Total Volume,4225,day,score,4.146319232568141
+nts,avocado_sales,1,T3_flip,variation,0.59,,Total Volume,4225,day,score,4.036997463246877
+nts,avocado_sales,1,T3_weak,variation,0.59,,Total Volume,4225,day,score,4.016760902577339
+nts,avocado_sales,1,T4_blend,relationship,0.57,,Total Volume,4225,day,score,4.1033496537546785
+nts,avocado_sales,1,T4_add,relationship,0.67,,Total Volume,4225,day,score,4.244964608582205
+nts,avocado_sales,1,T5,none,0.63,,Total Volume,4225,day,score,4.130174846824737
+nts,avocado_sales,1,T_mix,mix,0.63,,Total Volume,4225,day,score,4.836044694712162
+nts,avocado_sales,1,T4_swap,relationship,0.64,,Total Volume,4225,day,score,4.117984235616994
+nts,avocado_sales,1,T_saturate,region,0.66,,Total Volume,4225,day,score,5.631268977902628
+nts,avocado_sales,1,T_form,variation,0.58,,Total Volume,4225,day,score,4.188075820310196
+nts,avocado_sales,1,U_unit,unit,0.65,,Total Volume,4225,day,score,4.314687133869527

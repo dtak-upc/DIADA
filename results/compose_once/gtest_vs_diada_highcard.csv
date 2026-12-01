@@ -1,0 +1,4 @@
+method,edges,false_edges,seconds,V9_text neighbours,V8_text neighbours,V9_text linked to V9,V8_text linked to V8
+G-test,426,35,1.2399043000004895,3,10,True,True
+DIADA C,124,0,14.532599300000584,1,4,True,True
+DIADA E,279,0,7.525715600000694,1,5,True,True

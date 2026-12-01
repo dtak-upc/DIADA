@@ -1,0 +1,17 @@
+base,seed,candidate,truth,y,x,nodes,seconds,C,P,A,undirected_at_C
+students,0,T1,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.18,,,,0
+students,0,T1_small,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.09,,,,0
+students,0,T2,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.27,Curricular units 1st sem (grade),Admission grade+GDP,Admission grade+GDP+Application mode+Inflation rate,0
+students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.21,Curricular units 1st sem (grade),,,0
+students,0,T3_level,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.15,Curricular units 2nd sem (grade),Curricular units 1st sem (grade)+Course+Admission grade,Curricular units 1st sem (grade)+Course+Father's occupation+Admission grade+GDP+Application mode+Inflation rate,0
+students,0,T3_slope,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.17,Curricular units 2nd sem (grade),Curricular units 1st sem (grade)+Course+Admission grade,Curricular units 1st sem (grade)+Course+Father's occupation+Admission grade+GDP+Application mode+Inflation rate,0
+students,0,T3_flip,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.14,,,,0
+students,0,T3_weak,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.14,,,,0
+students,0,T4_blend,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.19,,,,0
+students,0,T4_add,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.15,Curricular units 2nd sem (grade),Curricular units 1st sem (grade)+Course+Father's occupation,Curricular units 1st sem (grade)+Course+Father's occupation+Admission grade,0
+students,0,T5,none,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.07,Father's occupation,,,0
+students,0,T_mix,mix,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.18,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),,,2
+students,0,T4_swap,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.2,,,,0
+students,0,T_saturate,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.26,Curricular units 1st sem (grade),Curricular units 2nd sem (grade)+Course+Admission grade+GDP+Application mode,Curricular units 2nd sem (grade)+Course+Admission grade+GDP+Application mode+Inflation rate,0
+students,0,T_form,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.1,Curricular units 2nd sem (grade),,,0
+students,0,U_unit,unit,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),,0.18,Curricular units 2nd sem (grade),Course,Curricular units 1st sem (grade)+Course+Admission grade+Inflation rate,0

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,covertype,0,T1,same,0.67,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,0.18783626631265898
+nts,covertype,0,T1_small,same,0.39,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,0.9495204484320284
+nts,covertype,0,T2,region,0.68,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,1.0146448516388311
+nts,covertype,0,T2_nolap,region_unverifiable,0.66,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,1.8060324849061924
+nts,covertype,0,T3_level,variation,0.75,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,1.1093488409651218
+nts,covertype,0,T3_slope,variation,0.68,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,1.172624845493154
+nts,covertype,0,T3_flip,variation,0.69,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,0.17794432756067805
+nts,covertype,0,T3_weak,variation,0.63,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,0.18718616693207202
+nts,covertype,0,T4_blend,relationship,0.68,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,0.18315568846885866
+nts,covertype,0,T4_add,relationship,0.66,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,1.1745046576995668
+nts,covertype,0,T5,none,0.63,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,0.18739114025940937
+nts,covertype,0,T_mix,mix,0.67,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,0.27317513959386336
+nts,covertype,0,T4_swap,relationship,0.72,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,0.19120302017936142
+nts,covertype,0,T_saturate,region,0.68,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,1.7730463465779067
+nts,covertype,0,T_form,variation,0.65,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,1.1194639605525882
+nts,covertype,0,U_unit,unit,0.75,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,score,1.0086486056184958

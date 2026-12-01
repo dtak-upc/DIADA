@@ -1,0 +1,38 @@
+{
+ "offline_s": 521.664723838001,
+ "online_s": 151.20678362699982,
+ "runtime_s": 149.4734500329996,
+ "plan": [
+  "table_1_3.csv.particleid32_min",
+  "table_1_1.csv.particleid30_min",
+  "table_1_3.csv.particleid17_min",
+  "table_1_2.csv.particleid0_min",
+  "table_1_3.csv.particleid1_min",
+  "table_1_1.csv.particleid40_min",
+  "table_1_1.csv.particleid47_min",
+  "table_1_2.csv.particleid37_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 8,
+ "added_columns": [
+  "table_1_2.csv.particleid0_min",
+  "table_1_2.csv.particleid37_min",
+  "table_1_1.csv.particleid30_min",
+  "table_1_1.csv.particleid40_min",
+  "table_1_1.csv.particleid47_min",
+  "table_1_3.csv.particleid32_min",
+  "table_1_3.csv.particleid17_min",
+  "table_1_3.csv.particleid1_min"
+ ]
+}

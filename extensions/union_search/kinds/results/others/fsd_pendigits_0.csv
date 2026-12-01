@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,pendigits,0,T1,same,15.63,,input6,input8,input5,same
+fsd,pendigits,0,T1_small,same,15.32,,input6,input8,input5,same
+fsd,pendigits,0,T2,region,15.5,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T2_nolap,region_unverifiable,15.66,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T3_level,variation,15.73,input6+input8+input3+input12+class+input4+input9,input6,input8,input5,differs
+fsd,pendigits,0,T3_slope,variation,15.38,input6+input8+input13+input3+input12+class+input4+input9,input6,input8,input5,differs
+fsd,pendigits,0,T3_flip,variation,15.44,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T3_weak,variation,15.56,input6+input8+input13+input3+input12+class+input4+input9,input6,input8,input5,differs
+fsd,pendigits,0,T4_blend,relationship,15.82,input6+input8+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T4_add,relationship,15.7,input6+input8+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T5,none,17.11,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T_mix,mix,15.78,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T4_swap,relationship,15.53,input6+input8+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T_saturate,region,15.35,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs
+fsd,pendigits,0,T_form,variation,15.98,input6+input8+input2+input13+class,input6,input8,input5,differs
+fsd,pendigits,0,U_unit,unit,16.62,input6+input8+input2+input13+input3+input12+class+input4+input9+input5,input6,input8,input5,differs

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+datadiff,miniboone,1,T1,same,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,same
+datadiff,miniboone,1,T1_small,same,0.01,,ParticleID_16,ParticleID_15,ParticleID_36,same
+datadiff,miniboone,1,T2,region,0.04,ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_19,ParticleID_16,ParticleID_15,ParticleID_36,differs
+datadiff,miniboone,1,T2_nolap,region_unverifiable,0.05,ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,differs
+datadiff,miniboone,1,T3_level,variation,0.02,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,unit
+datadiff,miniboone,1,T3_slope,variation,0.02,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,unit
+datadiff,miniboone,1,T3_flip,variation,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,same
+datadiff,miniboone,1,T3_weak,variation,0.02,ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,unit
+datadiff,miniboone,1,T4_blend,relationship,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,same
+datadiff,miniboone,1,T4_add,relationship,0.02,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,unit
+datadiff,miniboone,1,T5,none,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,same
+datadiff,miniboone,1,T_mix,mix,0.05,ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,differs
+datadiff,miniboone,1,T4_swap,relationship,0.02,,ParticleID_16,ParticleID_15,ParticleID_36,same
+datadiff,miniboone,1,T_saturate,region,0.05,ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3,ParticleID_16,ParticleID_15,ParticleID_36,differs
+datadiff,miniboone,1,T_form,variation,0.03,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,differs
+datadiff,miniboone,1,U_unit,unit,0.03,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,unit

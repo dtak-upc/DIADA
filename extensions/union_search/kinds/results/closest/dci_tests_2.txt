@@ -1,0 +1,13 @@
+same
+slope_doubled
+slope_flipped
+slope_halved
+link_added
+link_removed
+level_shift
+root_shift
+root_spread
+square_flipped
+line_to_square
+line_to_steps
+product_flipped

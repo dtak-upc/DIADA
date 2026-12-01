@@ -1,0 +1,46 @@
+{
+ "offline_s": 104.902039736,
+ "online_s": 38.38629813599982,
+ "runtime_s": 37.09254638200218,
+ "plan": [
+  "2013_NYC_School_Survey.csv.totalsafetyandrespectscore_min",
+  "2013_NYC_School_Survey.csv.totalengagementscore_min",
+  "math.csv.grade_nunique",
+  "Schools_Progress_Report_2012-2013.csv.district_median",
+  "pe.csv.fulltimelicensedpeteachers_median",
+  "gender.csv.category_max",
+  "esl.csv.level3415v2_max",
+  "crime.csv.citycouncildistricts_mean",
+  "gender.csv.level1n_min",
+  "gender.csv.level2_min",
+  "2013_NYC_School_Survey.csv.totalcommunicationscore_min",
+  "yabc.csv.ell_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  },
+  "model": "ClassificationCholesky",
+  "metric": "conditional_mahalanobis",
+  "tol": 0.05,
+  "corr_threshold": null
+ },
+ "n_added": 12,
+ "added_columns": [
+  "2013_NYC_School_Survey.csv.totalsafetyandrespectscore_min",
+  "2013_NYC_School_Survey.csv.totalengagementscore_min",
+  "2013_NYC_School_Survey.csv.totalcommunicationscore_min",
+  "Schools_Progress_Report_2012-2013.csv.district_median",
+  "crime.csv.citycouncildistricts_mean",
+  "esl.csv.level3415v2_max",
+  "gender.csv.category_max",
+  "gender.csv.level1n_min",
+  "gender.csv.level2_min",
+  "math.csv.grade_nunique",
+  "pe.csv.fulltimelicensedpeteachers_median",
+  "yabc.csv.ell_min"
+ ]
+}

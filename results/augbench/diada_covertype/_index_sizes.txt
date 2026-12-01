@@ -1,0 +1,8 @@
+ab_diada_covertype_matryoshka_fs_index|402513920
+ab_diada_covertype_matryoshka_overlap_index|8192
+ab_diada_covertype_qcr_index|2465792
+ab_diada_covertype_cocoa_main_tokenized|565248
+ab_diada_covertype_cocoa_ordered_index|122880
+ab_diada_covertype_cocoa_distinct_tokens|8192
+ab_diada_covertype_cocoa_max_column|8192
+lsh|149479

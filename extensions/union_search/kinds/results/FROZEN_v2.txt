@@ -1,0 +1,6 @@
+v2 frozen 2026-11-02T15:51:49Z
+6131c8617734b5ca6c471b469d081b28c5c78d9c5aec0e5bde720999d6935c93 *method.py
+3fb55910bf94410e4b9a5ac9a401efbee35b1f359ac48c1423825149acc45848 *generate.py
+aa7b114b6d4ed561b9671d92bba98845eb9b402ee477fa6f6a1dde86f21a1e9f *run_ours.py
+37:CFG = dict(EPS=0.02, RHO=0.25, MIN_SHARE=0.2, MIN_ROWS=100, MIN_OVERLAP=0.05, NO_INFO=0.1, REPS=30, FINE=20, ALIVE_SD=5)
+tuned on: flats, house_sales and the first test tables (all seen). Hold-out: drive_diagnosis, jannis, mice_protein, miniboone, students

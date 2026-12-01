@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,online_popularity,1,T1,same,0.94,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,0.07798998037601852,0.05521403339488397
+disde,online_popularity,1,T1_small,same,0.7,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,0.05916662847577232,0.031731819289260686
+disde,online_popularity,1,T2,region,0.93,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,0.57923445297135,6.730504358211109
+disde,online_popularity,1,T2_nolap,region_unverifiable,0.74,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,73083.00175848966,15414.943471994215
+disde,online_popularity,1,T3_level,variation,0.97,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,0.8945973463595962,0.01512337504340192
+disde,online_popularity,1,T3_slope,variation,0.92,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,2.756317826698546,0.15145544531154842
+disde,online_popularity,1,T3_flip,variation,0.94,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,35.571200934486285,2.882899317186318
+disde,online_popularity,1,T3_weak,variation,0.98,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,16.6223419575612,1.9865974112052045
+disde,online_popularity,1,T4_blend,relationship,0.89,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,13.541643141314838,1.0252472326121598
+disde,online_popularity,1,T4_add,relationship,0.88,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,2.45032390615324,0.19265309875543532
+disde,online_popularity,1,T5,none,1.0,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,17.727983328075194,7.97328244846476
+disde,online_popularity,1,T_mix,mix,0.93,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,0.016350496954071217,0.10052997974988502
+disde,online_popularity,1,T4_swap,relationship,0.92,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,32.501782243284204,0.15271142862843942
+disde,online_popularity,1,T_saturate,region,0.8,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,0.05844026709530124,0.0673705954822167
+disde,online_popularity,1,T_form,variation,0.93,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,0.5025132918377467,0.0051976892375619355
+disde,online_popularity,1,U_unit,unit,0.91,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,raw,19863.058653910648,91.25120965487183

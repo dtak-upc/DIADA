@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,flats,0,T1,same,15.51,,size,price,year,same
+fsd,flats,0,T1_small,same,12.94,,size,price,year,same
+fsd,flats,0,T2,region,12.87,size+price+rooms,size,price,year,differs
+fsd,flats,0,T2_nolap,region_unverifiable,12.99,size+price,size,price,year,differs
+fsd,flats,0,T3_level,variation,12.95,size+price,size,price,year,differs
+fsd,flats,0,T3_slope,variation,13.22,size+price,size,price,year,differs
+fsd,flats,0,T3_flip,variation,13.08,size+price,size,price,year,differs
+fsd,flats,0,T3_weak,variation,12.92,size+price,size,price,year,differs
+fsd,flats,0,T4_blend,relationship,13.06,size+price+year,size,price,year,differs
+fsd,flats,0,T4_add,relationship,13.63,size+price+year,size,price,year,differs
+fsd,flats,0,T5,none,13.34,size+price+rooms,size,price,year,differs
+fsd,flats,0,T_mix,mix,13.13,size+price,size,price,year,differs
+fsd,flats,0,T4_swap,relationship,13.16,size+price+year,size,price,year,differs
+fsd,flats,0,T_saturate,region,12.94,size+price+year,size,price,year,differs
+fsd,flats,0,T_form,variation,13.04,size+price,size,price,year,differs
+fsd,flats,0,U_unit,unit,12.39,size+price+rooms+year,size,price,year,differs

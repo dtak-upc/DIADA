@@ -1,0 +1,361 @@
+base,seed,candidate,truth,hard,label,labels,ok,roots,separators,shifted,q_edges,t_edges,t_alive,xy_in_q,x,y,w,seconds
+drive_diagnosis,0,T1,same,False,same,same,True,,,0,28,29,29,True,NUM14,NUM17,NUM11,6.17
+drive_diagnosis,0,T1_small,same,False,same,same,True,,,0,28,13,28,True,NUM14,NUM17,NUM11,4.64
+drive_diagnosis,0,T2,region,False,region,region,True,NUM14,,9,28,15,28,True,NUM14,NUM17,NUM11,7.15
+drive_diagnosis,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,NUM17+NUM20+NUM2,NUM14,9,28,18,29,True,NUM14,NUM17,NUM11,6.59
+drive_diagnosis,0,T3_level,variation,False,variation,variation,True,NUM17,,1,28,28,28,True,NUM14,NUM17,NUM11,5.66
+drive_diagnosis,0,T3_slope,variation,False,variation,variation,True,NUM17,,1,28,27,29,True,NUM14,NUM17,NUM11,5.17
+drive_diagnosis,0,T3_flip,variation,False,variation,variation,True,,,0,28,29,32,True,NUM14,NUM17,NUM11,6.82
+drive_diagnosis,0,T3_weak,variation,False,variation,variation,True,,,0,28,26,31,True,NUM14,NUM17,NUM11,6.91
+drive_diagnosis,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,28,26,30,True,NUM14,NUM17,NUM11,5.41
+drive_diagnosis,0,T4_add,relationship,False,relationship,relationship+variation,True,NUM17,,1,28,33,33,True,NUM14,NUM17,NUM11,4.86
+drive_diagnosis,0,T5,none,False,none,none,True,,,0,28,0,0,True,NUM14,NUM17,NUM11,0.61
+drive_diagnosis,0,T2_T4,relationship,True,relationship,relationship+variation,True,NUM14+NUM17,,9,28,18,30,True,NUM14,NUM17,NUM11,5.07
+drive_diagnosis,0,T2_T3,variation,True,variation,variation,True,NUM14+NUM17,,9,28,18,29,True,NUM14,NUM17,NUM11,5.35
+drive_diagnosis,0,T2_T5,none,True,none,none,True,,,0,28,0,1,True,NUM14,NUM17,NUM11,0.66
+drive_diagnosis,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,NUM17+NUM2+NUM36,NUM14,9,28,19,29,True,NUM14,NUM17,NUM11,6.24
+drive_diagnosis,1,T1,same,False,same,same,True,,,0,28,28,32,True,NUM14,NUM17,NUM11,6.52
+drive_diagnosis,1,T1_small,same,False,same,same,True,,,0,28,17,28,True,NUM14,NUM17,NUM11,4.42
+drive_diagnosis,1,T2,region,False,region,region,True,NUM14,,9,28,14,27,True,NUM14,NUM17,NUM11,7.7
+drive_diagnosis,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,NUM17+NUM2,NUM14,9,28,17,27,True,NUM14,NUM17,NUM11,6.72
+drive_diagnosis,1,T3_level,variation,False,variation,variation,True,NUM17,,1,28,34,35,True,NUM14,NUM17,NUM11,6.22
+drive_diagnosis,1,T3_slope,variation,False,variation,variation,True,NUM17,,1,28,33,37,True,NUM14,NUM17,NUM11,5.4
+drive_diagnosis,1,T3_flip,variation,False,variation,variation,True,,,0,28,28,32,True,NUM14,NUM17,NUM11,5.76
+drive_diagnosis,1,T3_weak,variation,False,variation,variation,True,,,0,28,25,31,True,NUM14,NUM17,NUM11,6.77
+drive_diagnosis,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,28,29,33,True,NUM14,NUM17,NUM11,6.68
+drive_diagnosis,1,T4_add,relationship,False,relationship,relationship+variation,True,NUM17,,1,28,27,30,True,NUM14,NUM17,NUM11,4.85
+drive_diagnosis,1,T5,none,False,none,none,True,,,0,28,0,0,True,NUM14,NUM17,NUM11,0.59
+drive_diagnosis,1,T2_T4,relationship,True,relationship,relationship+variation,True,NUM14+NUM17,,9,28,17,29,True,NUM14,NUM17,NUM11,5.1
+drive_diagnosis,1,T2_T3,variation,True,variation,variation,True,NUM14+NUM17,,9,28,21,31,True,NUM14,NUM17,NUM11,5.64
+drive_diagnosis,1,T2_T5,none,True,none,none,True,,,0,28,0,1,True,NUM14,NUM17,NUM11,0.66
+drive_diagnosis,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,NUM17+NUM2+NUM36,NUM14,9,28,21,30,True,NUM14,NUM17,NUM11,6.42
+drive_diagnosis,2,T1,same,False,same,same,True,,,0,28,28,30,True,NUM14,NUM17,NUM11,5.52
+drive_diagnosis,2,T1_small,same,False,same,same,True,,,0,28,13,27,True,NUM14,NUM17,NUM11,4.05
+drive_diagnosis,2,T2,region,False,region,region,True,NUM14,,9,28,14,27,True,NUM14,NUM17,NUM11,7.11
+drive_diagnosis,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,NUM17+NUM20+NUM2,NUM14,9,28,18,28,True,NUM14,NUM17,NUM11,8.11
+drive_diagnosis,2,T3_level,variation,False,variation,variation,True,NUM17,,1,28,31,32,True,NUM14,NUM17,NUM11,5.64
+drive_diagnosis,2,T3_slope,variation,False,variation,variation,True,NUM17,,1,28,32,33,True,NUM14,NUM17,NUM11,5.16
+drive_diagnosis,2,T3_flip,variation,False,variation,variation,True,,,0,28,29,30,True,NUM14,NUM17,NUM11,6.78
+drive_diagnosis,2,T3_weak,variation,False,variation,variation,True,,,0,28,27,30,True,NUM14,NUM17,NUM11,8.18
+drive_diagnosis,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,28,27,31,True,NUM14,NUM17,NUM11,6.08
+drive_diagnosis,2,T4_add,relationship,False,relationship,relationship+variation,True,NUM17,,1,28,25,30,True,NUM14,NUM17,NUM11,5.17
+drive_diagnosis,2,T5,none,False,none,none,True,,,0,28,0,0,True,NUM14,NUM17,NUM11,0.58
+drive_diagnosis,2,T2_T4,relationship,True,relationship,relationship+variation,True,NUM14+NUM17,,9,28,19,30,True,NUM14,NUM17,NUM11,5.05
+drive_diagnosis,2,T2_T3,variation,True,variation,variation,True,NUM14+NUM17,,9,28,14,27,True,NUM14,NUM17,NUM11,5.26
+drive_diagnosis,2,T2_T5,none,True,none,none,True,,,0,28,0,1,True,NUM14,NUM17,NUM11,0.68
+drive_diagnosis,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,NUM17+NUM2+NUM44+NUM36,NUM14,9,28,26,32,True,NUM14,NUM17,NUM11,7.33
+drive_diagnosis,4,T1,same,False,same,same,True,,,0,31,27,31,True,NUM14,NUM17,NUM11,5.29
+drive_diagnosis,4,T1_small,same,False,same,same,True,,,0,31,13,30,True,NUM14,NUM17,NUM11,4.56
+drive_diagnosis,4,T2,region,False,region,region,True,NUM14,,9,31,14,31,True,NUM14,NUM17,NUM11,7.86
+drive_diagnosis,4,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,NUM17+NUM2,NUM14,9,31,21,35,True,NUM14,NUM17,NUM11,6.62
+drive_diagnosis,4,T3_level,variation,False,variation,variation,True,NUM17,,1,31,30,32,True,NUM14,NUM17,NUM11,5.26
+drive_diagnosis,4,T3_slope,variation,False,variation,variation,True,NUM17,,1,31,29,32,True,NUM14,NUM17,NUM11,5.12
+drive_diagnosis,4,T3_flip,variation,False,variation,variation,True,,,0,31,28,31,True,NUM14,NUM17,NUM11,5.22
+drive_diagnosis,4,T3_weak,variation,False,variation,variation,True,,,0,31,27,36,True,NUM14,NUM17,NUM11,6.09
+drive_diagnosis,4,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,31,36,37,True,NUM14,NUM17,NUM11,5.4
+drive_diagnosis,4,T4_add,relationship,False,relationship,relationship+variation,True,NUM17,,1,31,24,35,True,NUM14,NUM17,NUM11,5.05
+drive_diagnosis,4,T5,none,False,none,none,True,,,0,31,0,0,True,NUM14,NUM17,NUM11,0.7
+drive_diagnosis,4,T2_T4,relationship,True,relationship,relationship+variation,True,NUM14+NUM17,,9,31,19,32,True,NUM14,NUM17,NUM11,5.19
+drive_diagnosis,4,T2_T3,variation,True,variation,variation,True,NUM14+NUM17,,9,31,19,32,True,NUM14,NUM17,NUM11,5.4
+drive_diagnosis,4,T2_T5,none,True,none,none,True,,,0,31,0,0,True,NUM14,NUM17,NUM11,0.7
+drive_diagnosis,4,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,NUM17+NUM2+NUM44+NUM36,NUM14,9,31,21,33,True,NUM14,NUM17,NUM11,7.69
+jannis,0,T1,same,False,same,same,True,,,0,15,15,15,True,V17,V25,V4,5.28
+jannis,0,T1_small,same,False,same,same,True,,,0,15,4,15,True,V17,V25,V4,5.08
+jannis,0,T2,region,False,region,region,True,V17,,6,15,7,15,True,V17,V25,V4,5.52
+jannis,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,V25,V17,6,15,6,15,True,V17,V25,V4,5.32
+jannis,0,T3_level,variation,False,variation,variation,True,V25,,1,15,13,15,True,V17,V25,V4,4.98
+jannis,0,T3_slope,variation,False,variation,variation,True,V25,,1,15,15,15,True,V17,V25,V4,5.56
+jannis,0,T3_flip,variation,False,variation,variation,True,,,0,15,15,15,True,V17,V25,V4,6.03
+jannis,0,T3_weak,variation,False,variation,variation,True,,,0,15,11,15,True,V17,V25,V4,7.09
+jannis,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,15,12,16,True,V17,V25,V4,5.41
+jannis,0,T4_add,relationship,False,relationship,relationship+variation,True,V25,,1,15,13,16,True,V17,V25,V4,4.33
+jannis,0,T5,none,False,none,none,True,,,0,15,0,0,True,V17,V25,V4,0.4
+jannis,0,T2_T4,relationship,True,relationship,relationship+variation,True,V17+V25,,6,15,8,14,True,V17,V25,V4,4.38
+jannis,0,T2_T3,variation,True,variation,variation,True,V17+V25,,6,15,7,14,True,V17,V25,V4,4.43
+jannis,0,T2_T5,none,True,none,none,True,,,0,15,0,0,True,V17,V25,V4,0.52
+jannis,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,V25,V17,6,15,8,16,True,V17,V25,V4,4.02
+jannis,1,T1,same,False,same,same,True,,,0,15,14,15,True,V17,V25,V30,4.16
+jannis,1,T1_small,same,False,same,same,True,,,0,15,5,15,True,V17,V25,V30,3.16
+jannis,1,T2,region,False,region,region,True,V17,,6,15,6,15,True,V17,V25,V30,5.01
+jannis,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,V25,V17,6,15,5,15,True,V17,V25,V30,4.01
+jannis,1,T3_level,variation,False,variation,variation,True,V25,,1,15,15,15,True,V17,V25,V30,5.0
+jannis,1,T3_slope,variation,False,variation,variation,True,V25,,1,15,14,15,True,V17,V25,V30,5.7
+jannis,1,T3_flip,variation,False,variation,variation,True,,,0,15,13,15,True,V17,V25,V30,5.09
+jannis,1,T3_weak,variation,False,variation,variation,True,,,0,15,11,15,True,V17,V25,V30,4.81
+jannis,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,15,12,16,True,V17,V25,V30,4.49
+jannis,1,T4_add,relationship,False,relationship,relationship+variation,True,V25,,1,15,12,16,True,V17,V25,V30,5.34
+jannis,1,T5,none,False,none,none,True,,,0,15,0,0,True,V17,V25,V30,0.37
+jannis,1,T2_T4,relationship,True,relationship,relationship+variation,True,V17+V25,,6,15,7,14,True,V17,V25,V30,4.77
+jannis,1,T2_T3,variation,True,variation,variation,True,V17+V25,,6,15,7,14,True,V17,V25,V30,4.38
+jannis,1,T2_T5,none,True,none,none,True,,,0,15,0,0,True,V17,V25,V30,0.4
+jannis,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,V25,V17,6,15,7,16,True,V17,V25,V30,4.38
+jannis,2,T1,same,False,same,same,True,,,0,13,15,15,True,V17,V25,V38,4.82
+jannis,2,T1_small,same,False,same,same,True,,,0,13,4,13,True,V17,V25,V38,3.48
+jannis,2,T2,region,False,region,region,True,V17,,6,13,6,13,True,V17,V25,V38,4.43
+jannis,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,V25,V17,6,13,7,12,True,V17,V25,V38,3.9
+jannis,2,T3_level,variation,False,variation,variation,True,V25,,1,13,14,14,True,V17,V25,V38,5.89
+jannis,2,T3_slope,variation,False,variation,variation,True,V25,,1,13,14,14,True,V17,V25,V38,5.03
+jannis,2,T3_flip,variation,False,variation,variation,True,,,0,13,13,14,True,V17,V25,V38,4.54
+jannis,2,T3_weak,variation,False,variation,variation,True,,,0,13,9,13,True,V17,V25,V38,5.06
+jannis,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,13,12,15,True,V17,V25,V38,4.98
+jannis,2,T4_add,relationship,False,relationship,relationship+variation,True,V25,,1,13,13,14,True,V17,V25,V38,5.16
+jannis,2,T5,none,False,none,none,True,,,0,13,0,1,True,V17,V25,V38,0.4
+jannis,2,T2_T4,relationship,True,relationship,relationship+variation,True,V17+V25,,6,13,8,12,True,V17,V25,V38,4.61
+jannis,2,T2_T3,variation,True,variation,variation,True,V17+V25,,6,13,8,14,True,V17,V25,V38,4.69
+jannis,2,T2_T5,none,True,variation,variation,False,V17+V25+V11+V19+V10,,6,13,0,2,True,V17,V25,V38,5.82
+jannis,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,V25+V10,V17,6,13,6,13,True,V17,V25,V38,4.05
+jannis,3,T1,same,False,same,same,True,,,0,13,15,15,True,V17,V25,V30,4.11
+jannis,3,T1_small,same,False,same,same,True,,,0,13,4,13,True,V17,V25,V30,3.54
+jannis,3,T2,region,False,region,region,True,V17,,6,13,7,13,True,V17,V25,V30,4.33
+jannis,3,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,V25,V17,6,13,5,13,True,V17,V25,V30,4.02
+jannis,3,T3_level,variation,False,variation,variation,True,V25,,1,13,15,15,True,V17,V25,V30,5.34
+jannis,3,T3_slope,variation,False,variation,variation,True,V25,,1,13,14,14,True,V17,V25,V30,5.13
+jannis,3,T3_flip,variation,False,variation,variation,True,,,0,13,15,15,True,V17,V25,V30,4.39
+jannis,3,T3_weak,variation,False,variation,variation,True,,,0,13,11,15,True,V17,V25,V30,4.76
+jannis,3,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,13,11,15,True,V17,V25,V30,4.58
+jannis,3,T4_add,relationship,False,relationship,relationship+variation,True,V25,,1,13,13,16,True,V17,V25,V30,4.51
+jannis,3,T5,none,False,none,none,True,,,0,13,0,0,True,V17,V25,V30,0.43
+jannis,3,T2_T4,relationship,True,relationship,relationship+variation,True,V17+V25,,6,13,8,13,True,V17,V25,V30,4.71
+jannis,3,T2_T3,variation,True,variation,variation,True,V17+V25,,6,13,7,13,True,V17,V25,V30,4.43
+jannis,3,T2_T5,none,True,none,none,True,,,0,13,0,0,True,V17,V25,V30,0.35
+jannis,3,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,V25,V17,6,13,8,14,True,V17,V25,V30,4.21
+jannis,4,T1,same,False,same,same,True,,,0,15,14,15,True,V17,V25,V38,4.75
+jannis,4,T1_small,same,False,same,same,True,,,0,15,4,15,True,V17,V25,V38,3.63
+jannis,4,T2,region,False,region,region,True,V17,,6,15,7,15,True,V17,V25,V38,4.34
+jannis,4,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,V25,V17,6,15,4,15,True,V17,V25,V38,4.15
+jannis,4,T3_level,variation,False,variation,variation,True,V25,,1,15,14,15,True,V17,V25,V38,5.83
+jannis,4,T3_slope,variation,False,variation,variation,True,V25,,1,15,13,15,True,V17,V25,V38,5.1
+jannis,4,T3_flip,variation,False,variation,variation,True,,,0,15,15,15,True,V17,V25,V38,5.08
+jannis,4,T3_weak,variation,False,variation,variation,True,,,0,15,11,15,True,V17,V25,V38,4.71
+jannis,4,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,15,12,16,True,V17,V25,V38,4.97
+jannis,4,T4_add,relationship,False,relationship,relationship+variation,True,V25,,1,15,13,16,True,V17,V25,V38,4.74
+jannis,4,T5,none,False,none,none,True,,,0,15,0,0,True,V17,V25,V38,0.39
+jannis,4,T2_T4,relationship,True,relationship,relationship+variation,True,V17+V25,,6,15,8,15,True,V17,V25,V38,4.62
+jannis,4,T2_T3,variation,True,variation,variation,True,V17+V25,,6,15,7,15,True,V17,V25,V38,4.66
+jannis,4,T2_T5,none,True,none,none,True,,,0,15,0,1,True,V17,V25,V38,0.52
+jannis,4,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,V25,V17,6,15,7,16,True,V17,V25,V38,3.75
+mice_protein,0,T1,same,False,same,same,True,,,0,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.86
+mice_protein,0,T1_small,same,False,same,same,True,,,0,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.15
+mice_protein,0,T2,region,False,region,region,True,NR1_N+pNR1_N,,7,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.75
+mice_protein,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,7,0,1,1,False,NR1_N,pNR1_N,pELK_N,0.73
+mice_protein,0,T3_level,variation,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,pELK_N,0.88
+mice_protein,0,T3_slope,variation,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,pELK_N,0.93
+mice_protein,0,T3_flip,variation,False,same,same,False,,,0,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.97
+mice_protein,0,T3_weak,variation,False,same,same,False,,,0,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.99
+mice_protein,0,T4_blend,relationship,False,same,same,False,,,0,0,0,0,False,NR1_N,pNR1_N,pELK_N,1.06
+mice_protein,0,T4_add,relationship,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,pELK_N,0.99
+mice_protein,0,T5,none,False,same,same,False,,,0,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.92
+mice_protein,0,T2_T4,relationship,True,region,region,False,NR1_N+pNR1_N,,7,0,1,1,False,NR1_N,pNR1_N,pELK_N,0.77
+mice_protein,0,T2_T3,variation,True,region,region,False,NR1_N+pNR1_N,,7,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.82
+mice_protein,0,T2_T5,none,True,region,region,False,NR1_N+pNR1_N,,8,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.73
+mice_protein,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,7,0,0,0,False,NR1_N,pNR1_N,pELK_N,0.77
+mice_protein,1,T1,same,False,same,same,True,,,0,2,0,2,True,NR1_N,pNR1_N,SHH_N,0.93
+mice_protein,1,T1_small,same,False,none,none,False,,,0,2,0,0,True,NR1_N,pNR1_N,SHH_N,0.07
+mice_protein,1,T2,region,False,region,region,True,NR1_N+pNR1_N,,7,2,1,2,True,NR1_N,pNR1_N,SHH_N,0.93
+mice_protein,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,7,2,1,2,True,NR1_N,pNR1_N,SHH_N,0.7
+mice_protein,1,T3_level,variation,False,variation,variation,True,,,1,2,0,2,True,NR1_N,pNR1_N,SHH_N,0.95
+mice_protein,1,T3_slope,variation,False,same,same,False,,,1,2,1,2,True,NR1_N,pNR1_N,SHH_N,1.01
+mice_protein,1,T3_flip,variation,False,variation,variation,True,,,0,2,0,2,True,NR1_N,pNR1_N,SHH_N,1.07
+mice_protein,1,T3_weak,variation,False,same,same,False,,,1,2,0,1,True,NR1_N,pNR1_N,SHH_N,1.33
+mice_protein,1,T4_blend,relationship,False,same,same,False,,,1,2,0,1,True,NR1_N,pNR1_N,SHH_N,1.34
+mice_protein,1,T4_add,relationship,False,same,same,False,,,1,2,0,2,True,NR1_N,pNR1_N,SHH_N,1.05
+mice_protein,1,T5,none,False,none,none,True,,,0,2,0,0,True,NR1_N,pNR1_N,SHH_N,0.09
+mice_protein,1,T2_T4,relationship,True,region,region,False,NR1_N,,7,2,0,2,True,NR1_N,pNR1_N,SHH_N,0.85
+mice_protein,1,T2_T3,variation,True,region,region,False,NR1_N+pNR1_N,,7,2,0,2,True,NR1_N,pNR1_N,SHH_N,0.86
+mice_protein,1,T2_T5,none,True,none,none,True,,,0,2,0,0,True,NR1_N,pNR1_N,SHH_N,0.14
+mice_protein,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,8,2,0,2,True,NR1_N,pNR1_N,SHH_N,0.73
+mice_protein,2,T1,same,False,same,same,True,,,0,1,0,1,False,NR1_N,pNR1_N,SHH_N,0.89
+mice_protein,2,T1_small,same,False,none,none,False,,,0,1,0,0,False,NR1_N,pNR1_N,SHH_N,0.06
+mice_protein,2,T2,region,False,region,region,True,NR1_N+pNR1_N,,8,1,1,2,False,NR1_N,pNR1_N,SHH_N,0.76
+mice_protein,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,8,1,0,1,False,NR1_N,pNR1_N,SHH_N,0.71
+mice_protein,2,T3_level,variation,False,same,same,False,,,0,1,0,1,False,NR1_N,pNR1_N,SHH_N,1.0
+mice_protein,2,T3_slope,variation,False,same,same,False,,,1,1,2,2,False,NR1_N,pNR1_N,SHH_N,0.88
+mice_protein,2,T3_flip,variation,False,variation,variation,True,,,0,1,2,3,False,NR1_N,pNR1_N,SHH_N,0.89
+mice_protein,2,T3_weak,variation,False,same,same,False,,,0,1,0,1,False,NR1_N,pNR1_N,SHH_N,0.88
+mice_protein,2,T4_blend,relationship,False,same,same,False,,,0,1,0,1,False,NR1_N,pNR1_N,SHH_N,0.98
+mice_protein,2,T4_add,relationship,False,same,same,False,,,0,1,0,1,False,NR1_N,pNR1_N,SHH_N,1.04
+mice_protein,2,T5,none,False,none,none,True,,,0,1,0,0,False,NR1_N,pNR1_N,SHH_N,0.06
+mice_protein,2,T2_T4,relationship,True,region,region,False,NR1_N+pNR1_N,,8,1,0,1,False,NR1_N,pNR1_N,SHH_N,0.74
+mice_protein,2,T2_T3,variation,True,region,region,False,NR1_N+pNR1_N,,8,1,1,2,False,NR1_N,pNR1_N,SHH_N,0.73
+mice_protein,2,T2_T5,none,True,none,none,True,,,0,1,0,0,False,NR1_N,pNR1_N,SHH_N,0.07
+mice_protein,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,7,1,0,1,False,NR1_N,pNR1_N,SHH_N,0.73
+mice_protein,3,T1,same,False,same,same,True,,,0,0,1,1,False,NR1_N,pNR1_N,ERBB4_N,0.94
+mice_protein,3,T1_small,same,False,same,same,True,,,0,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.15
+mice_protein,3,T2,region,False,region,region,True,NR1_N+pNR1_N,,6,0,1,1,False,NR1_N,pNR1_N,ERBB4_N,0.84
+mice_protein,3,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,7,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.7
+mice_protein,3,T3_level,variation,False,same,same,False,,,0,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.91
+mice_protein,3,T3_slope,variation,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,ERBB4_N,0.95
+mice_protein,3,T3_flip,variation,False,same,same,False,,,1,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.92
+mice_protein,3,T3_weak,variation,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,ERBB4_N,0.95
+mice_protein,3,T4_blend,relationship,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,ERBB4_N,0.93
+mice_protein,3,T4_add,relationship,False,same,same,False,,,1,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.98
+mice_protein,3,T5,none,False,same,same,False,,,1,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,1.18
+mice_protein,3,T2_T4,relationship,True,region,region,False,NR1_N+AMPKA_N,,8,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.75
+mice_protein,3,T2_T3,variation,True,region,region,False,NR1_N+pNR1_N,,6,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.82
+mice_protein,3,T2_T5,none,True,region,region,False,NR1_N+pNR1_N,,6,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.73
+mice_protein,3,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,pNR1_N,NR1_N,8,0,0,0,False,NR1_N,pNR1_N,ERBB4_N,0.7
+mice_protein,4,T1,same,False,same,same,True,,,0,0,1,1,False,NR1_N,pNR1_N,SHH_N,0.92
+mice_protein,4,T1_small,same,False,same,same,True,,,0,0,0,0,False,NR1_N,pNR1_N,SHH_N,0.14
+mice_protein,4,T2,region,False,region,region,True,NR1_N+pNR1_N,,6,0,0,0,False,NR1_N,pNR1_N,SHH_N,0.71
+mice_protein,4,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,8,0,1,1,False,NR1_N,pNR1_N,SHH_N,0.79
+mice_protein,4,T3_level,variation,False,same,same,False,,,0,0,0,0,False,NR1_N,pNR1_N,SHH_N,0.85
+mice_protein,4,T3_slope,variation,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,SHH_N,0.9
+mice_protein,4,T3_flip,variation,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,SHH_N,0.92
+mice_protein,4,T3_weak,variation,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,SHH_N,0.86
+mice_protein,4,T4_blend,relationship,False,same,same,False,,,1,0,0,0,False,NR1_N,pNR1_N,SHH_N,1.12
+mice_protein,4,T4_add,relationship,False,same,same,False,,,0,0,1,1,False,NR1_N,pNR1_N,SHH_N,0.97
+mice_protein,4,T5,none,False,same,same,False,,,0,0,0,0,False,NR1_N,pNR1_N,SHH_N,0.91
+mice_protein,4,T2_T4,relationship,True,region,region,False,NR1_N+pNR1_N,,7,0,0,0,False,NR1_N,pNR1_N,SHH_N,0.94
+mice_protein,4,T2_T3,variation,True,region,region,False,NR1_N+pNR1_N,,7,0,0,0,False,NR1_N,pNR1_N,SHH_N,0.75
+mice_protein,4,T2_T5,none,True,region,region,False,NR1_N+pNR1_N,,7,0,0,0,False,NR1_N,pNR1_N,SHH_N,0.81
+mice_protein,4,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,pNR1_N+AMPKA_N,NR1_N,8,0,0,0,False,NR1_N,pNR1_N,SHH_N,0.7
+miniboone,0,T1,same,False,same,same,True,,,0,11,8,13,True,ParticleID_16,ParticleID_15,ParticleID_10,4.68
+miniboone,0,T1_small,same,False,same,same,True,,,0,11,2,10,True,ParticleID_16,ParticleID_15,ParticleID_10,3.3
+miniboone,0,T2,region,False,region,region,True,ParticleID_16,,9,11,8,12,True,ParticleID_16,ParticleID_15,ParticleID_10,4.85
+miniboone,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,11,11,15,True,ParticleID_16,ParticleID_15,ParticleID_10,5.0
+miniboone,0,T3_level,variation,False,variation,variation,True,ParticleID_15,,1,11,8,11,True,ParticleID_16,ParticleID_15,ParticleID_10,4.9
+miniboone,0,T3_slope,variation,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,11,6,12,True,ParticleID_16,ParticleID_15,ParticleID_10,5.22
+miniboone,0,T3_flip,variation,False,variation,variation,True,,,0,11,9,13,True,ParticleID_16,ParticleID_15,ParticleID_10,5.17
+miniboone,0,T3_weak,variation,False,variation,variation,True,,,0,11,5,11,True,ParticleID_16,ParticleID_15,ParticleID_10,5.32
+miniboone,0,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,11,7,13,True,ParticleID_16,ParticleID_15,ParticleID_10,5.05
+miniboone,0,T4_add,relationship,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,11,11,14,True,ParticleID_16,ParticleID_15,ParticleID_10,3.85
+miniboone,0,T5,none,False,none,none,True,,,0,11,0,0,True,ParticleID_16,ParticleID_15,ParticleID_10,0.36
+miniboone,0,T2_T4,relationship,True,relationship,relationship+variation,True,ParticleID_16+ParticleID_15,,9,11,11,15,True,ParticleID_16,ParticleID_15,ParticleID_10,5.42
+miniboone,0,T2_T3,variation,True,variation,variation,True,ParticleID_16+ParticleID_15,,9,11,12,15,True,ParticleID_16,ParticleID_15,ParticleID_10,4.55
+miniboone,0,T2_T5,none,True,none,none,True,,,0,11,0,0,True,ParticleID_16,ParticleID_15,ParticleID_10,0.36
+miniboone,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,11,13,16,True,ParticleID_16,ParticleID_15,ParticleID_10,5.77
+miniboone,1,T1,same,False,same,same,True,,,0,6,9,10,True,ParticleID_16,ParticleID_15,ParticleID_36,4.27
+miniboone,1,T1_small,same,False,same,same,True,,,0,6,3,6,True,ParticleID_16,ParticleID_15,ParticleID_36,3.16
+miniboone,1,T2,region,False,region,region,True,ParticleID_16,,9,6,10,10,True,ParticleID_16,ParticleID_15,ParticleID_36,4.76
+miniboone,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,6,9,9,True,ParticleID_16,ParticleID_15,ParticleID_36,4.31
+miniboone,1,T3_level,variation,False,variation,variation,True,ParticleID_15,,1,6,6,7,True,ParticleID_16,ParticleID_15,ParticleID_36,4.69
+miniboone,1,T3_slope,variation,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,6,8,8,True,ParticleID_16,ParticleID_15,ParticleID_36,4.85
+miniboone,1,T3_flip,variation,False,variation,variation,True,,,0,6,7,8,True,ParticleID_16,ParticleID_15,ParticleID_36,4.57
+miniboone,1,T3_weak,variation,False,variation,variation,True,,,0,6,4,7,True,ParticleID_16,ParticleID_15,ParticleID_36,4.4
+miniboone,1,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,6,11,12,True,ParticleID_16,ParticleID_15,ParticleID_36,5.01
+miniboone,1,T4_add,relationship,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,6,6,8,True,ParticleID_16,ParticleID_15,ParticleID_36,3.97
+miniboone,1,T5,none,False,none,none,True,,,0,6,0,0,True,ParticleID_16,ParticleID_15,ParticleID_36,0.27
+miniboone,1,T2_T4,relationship,True,relationship,relationship+variation,True,ParticleID_16,,9,6,13,13,True,ParticleID_16,ParticleID_15,ParticleID_36,4.54
+miniboone,1,T2_T3,variation,True,variation,variation,True,ParticleID_16+ParticleID_15,,9,6,8,8,True,ParticleID_16,ParticleID_15,ParticleID_36,4.68
+miniboone,1,T2_T5,none,True,none,none,True,,,0,6,0,0,True,ParticleID_16,ParticleID_15,ParticleID_36,0.28
+miniboone,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_22,ParticleID_16,9,6,11,11,True,ParticleID_16,ParticleID_15,ParticleID_36,4.45
+miniboone,2,T1,same,False,same,same,True,,,0,8,9,11,True,ParticleID_16,ParticleID_15,ParticleID_10,4.73
+miniboone,2,T1_small,same,False,same,same,True,,,0,8,2,7,True,ParticleID_16,ParticleID_15,ParticleID_10,3.31
+miniboone,2,T2,region,False,region,region,True,ParticleID_16,,9,8,8,11,True,ParticleID_16,ParticleID_15,ParticleID_10,4.67
+miniboone,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,8,8,11,True,ParticleID_16,ParticleID_15,ParticleID_10,4.82
+miniboone,2,T3_level,variation,False,variation,variation,True,ParticleID_15,,1,8,10,11,True,ParticleID_16,ParticleID_15,ParticleID_10,5.58
+miniboone,2,T3_slope,variation,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,8,9,11,True,ParticleID_16,ParticleID_15,ParticleID_10,4.6
+miniboone,2,T3_flip,variation,False,variation,variation,True,,,0,8,7,9,True,ParticleID_16,ParticleID_15,ParticleID_10,4.66
+miniboone,2,T3_weak,variation,False,variation,variation,True,,,0,8,7,12,True,ParticleID_16,ParticleID_15,ParticleID_10,5.09
+miniboone,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,8,9,11,True,ParticleID_16,ParticleID_15,ParticleID_10,4.92
+miniboone,2,T4_add,relationship,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,8,7,11,True,ParticleID_16,ParticleID_15,ParticleID_10,4.56
+miniboone,2,T5,none,False,none,none,True,,,0,8,0,0,True,ParticleID_16,ParticleID_15,ParticleID_10,0.33
+miniboone,2,T2_T4,relationship,True,relationship,relationship+variation,True,ParticleID_16+ParticleID_15,,9,8,12,15,True,ParticleID_16,ParticleID_15,ParticleID_10,5.05
+miniboone,2,T2_T3,variation,True,variation,variation,True,ParticleID_16+ParticleID_15,,9,8,10,13,True,ParticleID_16,ParticleID_15,ParticleID_10,4.67
+miniboone,2,T2_T5,none,True,none,none,True,,,0,8,0,0,True,ParticleID_16,ParticleID_15,ParticleID_10,0.31
+miniboone,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,8,11,14,True,ParticleID_16,ParticleID_15,ParticleID_10,5.73
+miniboone,3,T1,same,False,same,same,True,,,0,7,7,7,True,ParticleID_16,ParticleID_15,ParticleID_36,4.39
+miniboone,3,T1_small,same,False,same,same,True,,,0,7,4,7,True,ParticleID_16,ParticleID_15,ParticleID_36,3.42
+miniboone,3,T2,region,False,region,region,True,ParticleID_16,,9,7,9,10,True,ParticleID_16,ParticleID_15,ParticleID_36,4.43
+miniboone,3,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,7,9,10,True,ParticleID_16,ParticleID_15,ParticleID_36,4.84
+miniboone,3,T3_level,variation,False,variation,variation,True,ParticleID_15,,1,7,7,8,True,ParticleID_16,ParticleID_15,ParticleID_36,5.55
+miniboone,3,T3_slope,variation,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,7,8,8,True,ParticleID_16,ParticleID_15,ParticleID_36,3.78
+miniboone,3,T3_flip,variation,False,variation,variation,True,,,0,7,8,9,True,ParticleID_16,ParticleID_15,ParticleID_36,5.11
+miniboone,3,T3_weak,variation,False,variation,variation,True,,,0,7,7,9,True,ParticleID_16,ParticleID_15,ParticleID_36,5.09
+miniboone,3,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,7,9,10,True,ParticleID_16,ParticleID_15,ParticleID_36,4.42
+miniboone,3,T4_add,relationship,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,7,10,11,True,ParticleID_16,ParticleID_15,ParticleID_36,4.15
+miniboone,3,T5,none,False,none,none,True,,,0,7,0,0,True,ParticleID_16,ParticleID_15,ParticleID_36,0.35
+miniboone,3,T2_T4,relationship,True,relationship,relationship+variation,True,ParticleID_16,,9,7,10,11,True,ParticleID_16,ParticleID_15,ParticleID_36,4.87
+miniboone,3,T2_T3,variation,True,variation,variation,True,ParticleID_16+ParticleID_15,,9,7,11,12,True,ParticleID_16,ParticleID_15,ParticleID_36,4.44
+miniboone,3,T2_T5,none,True,none,none,True,,,0,7,0,0,True,ParticleID_16,ParticleID_15,ParticleID_36,0.31
+miniboone,3,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,7,10,11,True,ParticleID_16,ParticleID_15,ParticleID_36,4.8
+miniboone,4,T1,same,False,same,same,True,,,0,7,6,8,True,ParticleID_16,ParticleID_15,ParticleID_36,4.61
+miniboone,4,T1_small,same,False,same,same,True,,,0,7,3,8,True,ParticleID_16,ParticleID_15,ParticleID_36,3.16
+miniboone,4,T2,region,False,region,region,True,ParticleID_16,,9,7,11,12,True,ParticleID_16,ParticleID_15,ParticleID_36,4.69
+miniboone,4,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,7,10,11,True,ParticleID_16,ParticleID_15,ParticleID_36,5.29
+miniboone,4,T3_level,variation,False,variation,variation,True,ParticleID_15,,1,7,9,10,True,ParticleID_16,ParticleID_15,ParticleID_36,5.14
+miniboone,4,T3_slope,variation,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,7,8,9,True,ParticleID_16,ParticleID_15,ParticleID_36,4.75
+miniboone,4,T3_flip,variation,False,variation,variation,True,,,0,7,12,12,True,ParticleID_16,ParticleID_15,ParticleID_36,5.15
+miniboone,4,T3_weak,variation,False,variation,variation,True,,,0,7,5,8,True,ParticleID_16,ParticleID_15,ParticleID_36,4.39
+miniboone,4,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,7,13,13,True,ParticleID_16,ParticleID_15,ParticleID_36,5.02
+miniboone,4,T4_add,relationship,False,region_unverifiable,region_unverifiable,False,,ParticleID_15,1,7,6,9,True,ParticleID_16,ParticleID_15,ParticleID_36,4.52
+miniboone,4,T5,none,False,none,none,True,,,0,7,0,0,True,ParticleID_16,ParticleID_15,ParticleID_36,0.28
+miniboone,4,T2_T4,relationship,True,relationship,relationship+variation,True,ParticleID_16,,9,7,11,12,True,ParticleID_16,ParticleID_15,ParticleID_36,4.54
+miniboone,4,T2_T3,variation,True,variation,variation,True,ParticleID_16+ParticleID_15,,9,7,10,10,True,ParticleID_16,ParticleID_15,ParticleID_36,4.45
+miniboone,4,T2_T5,none,True,none,none,True,,,0,7,0,0,True,ParticleID_16,ParticleID_15,ParticleID_36,0.32
+miniboone,4,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22,ParticleID_16,9,7,9,10,True,ParticleID_16,ParticleID_15,ParticleID_36,4.93
+students,0,T1,same,False,same,same,True,,,0,12,13,12,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.68
+students,0,T1_small,same,False,same,same,True,,,0,12,3,5,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.34
+students,0,T2,region,False,region,region,True,Curricular units 1st sem (grade),,3,12,16,14,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.97
+students,0,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),4,12,19,16,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.96
+students,0,T3_level,variation,False,region,region,False,Curricular units 2nd sem (grade),,1,12,14,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.91
+students,0,T3_slope,variation,False,variation,variation,True,Curricular units 2nd sem (grade),,1,12,13,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.76
+students,0,T3_flip,variation,False,variation,variation,True,,,0,12,11,9,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.82
+students,0,T3_weak,variation,False,variation,variation,True,,,0,12,10,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.77
+students,0,T4_blend,relationship,False,relationship,relationship,True,,,0,12,11,12,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.83
+students,0,T4_add,relationship,False,relationship,relationship+variation,True,Curricular units 2nd sem (grade),,1,12,11,12,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.73
+students,0,T5,none,False,none,none,True,,,0,12,0,0,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,0.21
+students,0,T2_T4,relationship,True,relationship,relationship,True,Curricular units 1st sem (grade),,4,12,14,14,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.91
+students,0,T2_T3,variation,True,variation,variation,True,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),,3,12,13,12,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.97
+students,0,T2_T5,none,True,none,none,True,,,0,12,2,0,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,0.27
+students,0,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course,Curricular units 1st sem (grade),5,12,18,14,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.89
+students,1,T1,same,False,same,same,True,,,0,11,9,10,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.57
+students,1,T1_small,same,False,same,same,True,,,0,11,3,6,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.38
+students,1,T2,region,False,region,region,True,Curricular units 1st sem (grade),,3,11,15,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,2.29
+students,1,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course,Curricular units 1st sem (grade),5,11,13,15,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.78
+students,1,T3_level,variation,False,variation,variation,True,Curricular units 2nd sem (grade),,1,11,10,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.65
+students,1,T3_slope,variation,False,variation,variation,True,Curricular units 2nd sem (grade),,1,11,12,9,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.76
+students,1,T3_flip,variation,False,variation,variation,True,,,0,11,12,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.87
+students,1,T3_weak,variation,False,variation,variation,True,,,0,11,10,8,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.66
+students,1,T4_blend,relationship,False,relationship,relationship,True,,,0,11,11,10,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.72
+students,1,T4_add,relationship,False,relationship,relationship+variation,True,Curricular units 2nd sem (grade),,1,11,12,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.72
+students,1,T5,none,False,none,none,True,,,0,11,0,0,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,0.18
+students,1,T2_T4,relationship,True,relationship,relationship,True,Curricular units 1st sem (grade),,3,11,15,15,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.9
+students,1,T2_T3,variation,True,variation,variation,True,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),,5,11,11,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.69
+students,1,T2_T5,none,True,none,none,True,,,0,11,0,0,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,0.17
+students,1,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course+Admission grade,Curricular units 1st sem (grade),5,11,12,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,2.01
+students,2,T1,same,False,same,same,True,,,0,14,13,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,2.01
+students,2,T1_small,same,False,same,same,True,,,1,14,3,8,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.5
+students,2,T2,region,False,variation,variation,False,Curricular units 1st sem (grade),,4,14,15,14,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.96
+students,2,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course,Curricular units 1st sem (grade),5,14,12,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.85
+students,2,T3_level,variation,False,region,region,False,Curricular units 2nd sem (grade),,1,14,12,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.82
+students,2,T3_slope,variation,False,variation,variation,True,Curricular units 2nd sem (grade),,1,14,13,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.81
+students,2,T3_flip,variation,False,variation,variation,True,,,0,14,11,9,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.81
+students,2,T3_weak,variation,False,variation,variation,True,,,0,14,10,9,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.77
+students,2,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,14,12,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,2.04
+students,2,T4_add,relationship,False,relationship,relationship+variation,True,Curricular units 2nd sem (grade),,1,14,12,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.64
+students,2,T5,none,False,none,none,True,,,0,14,0,1,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,0.21
+students,2,T2_T4,relationship,True,variation,variation,False,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),,5,14,16,16,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.88
+students,2,T2_T3,variation,True,variation,variation,True,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),,5,14,17,16,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,2.12
+students,2,T2_T5,none,True,none,none,True,,,0,14,1,1,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,0.26
+students,2,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course+Admission grade+Application mode,Curricular units 1st sem (grade),5,14,13,16,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Admission grade,1.95
+students,3,T1,same,False,same,same,True,,,0,11,12,12,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,2.05
+students,3,T1_small,same,False,same,same,True,,,1,11,2,4,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.21
+students,3,T2,region,False,region,region,True,Curricular units 1st sem (grade),,4,11,14,14,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.94
+students,3,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course,Curricular units 1st sem (grade),5,11,13,14,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.85
+students,3,T3_level,variation,False,region,region,False,Curricular units 2nd sem (grade),,1,11,13,12,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.66
+students,3,T3_slope,variation,False,variation,variation,True,Curricular units 2nd sem (grade),,1,11,14,8,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.72
+students,3,T3_flip,variation,False,variation,variation,True,,,0,11,13,7,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.84
+students,3,T3_weak,variation,False,variation,variation,True,,,0,11,10,10,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.7
+students,3,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,11,12,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.75
+students,3,T4_add,relationship,False,relationship,relationship+variation,True,Curricular units 2nd sem (grade),,1,11,11,12,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.53
+students,3,T5,none,False,none,none,True,,,0,11,0,0,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,0.21
+students,3,T2_T4,relationship,True,relationship,relationship,True,Curricular units 1st sem (grade),,4,11,13,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.76
+students,3,T2_T3,variation,True,variation,variation,True,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),,4,11,17,15,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.97
+students,3,T2_T5,none,True,none,none,True,,,0,11,0,0,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,0.15
+students,3,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course+Admission grade,Curricular units 1st sem (grade),5,11,16,14,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.62
+students,4,T1,same,False,same,same,True,,,0,11,12,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.8
+students,4,T1_small,same,False,same,same,True,,,0,11,3,7,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.34
+students,4,T2,region,False,region,region,True,Curricular units 1st sem (grade),,5,11,13,14,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.91
+students,4,T2_nolap,region_unverifiable,False,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course+Application mode,Curricular units 1st sem (grade),5,11,11,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.83
+students,4,T3_level,variation,False,variation,variation,True,Curricular units 2nd sem (grade),,1,11,11,10,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.63
+students,4,T3_slope,variation,False,variation,variation,True,Curricular units 2nd sem (grade),,1,11,14,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.75
+students,4,T3_flip,variation,False,variation,variation,True,,,0,11,10,10,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.97
+students,4,T3_weak,variation,False,variation,variation,True,,,0,11,11,9,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.66
+students,4,T4_blend,relationship,False,relationship,relationship+variation,True,,,0,11,12,12,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.49
+students,4,T4_add,relationship,False,relationship,relationship+variation,True,Curricular units 2nd sem (grade),,1,11,10,11,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.64
+students,4,T5,none,False,none,none,True,,,0,11,0,0,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,0.26
+students,4,T2_T4,relationship,True,relationship,relationship,True,Curricular units 1st sem (grade),,4,11,11,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.73
+students,4,T2_T3,variation,True,variation,variation,True,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),,4,11,14,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.5
+students,4,T2_T5,none,True,none,none,True,,,0,11,1,0,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,0.16
+students,4,T2_nolap_T4,region_unverifiable,True,region_unverifiable,region_unverifiable,True,Curricular units 2nd sem (grade)+Course,Curricular units 1st sem (grade),5,11,13,13,True,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,1.34

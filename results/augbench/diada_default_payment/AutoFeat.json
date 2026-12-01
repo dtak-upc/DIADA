@@ -1,0 +1,51 @@
+{
+ "offline_s": 4.799414073999742,
+ "params": {
+  "join_paths_df_path": "/q/diada_default_payment/jp_autofeat.csv",
+  "base_node_id": "diada_default_payment.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "default",
+  "features": [],
+  "data_lake_path": "/lakes/diada_default_payment",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 9.983596348999981,
+ "materialize_s": 1.0331648740002493,
+ "wall_s": 11.029396216999885,
+ "plan": [
+  "PAY_3",
+  "LIMIT_BAL",
+  "PAY_0",
+  "PAY_2",
+  "PAY_4",
+  "PAY_AMT4",
+  "PAY_6",
+  "EDUCATION",
+  "PAY_AMT6",
+  "PAY_AMT1",
+  "SEX",
+  "PAY_AMT5",
+  "PAY_5",
+  "PAY_AMT3"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "PAY_3",
+  "LIMIT_BAL",
+  "PAY_0",
+  "PAY_2",
+  "PAY_4",
+  "PAY_AMT4",
+  "PAY_6",
+  "EDUCATION",
+  "PAY_AMT6",
+  "PAY_AMT1",
+  "SEX",
+  "PAY_AMT5",
+  "PAY_5",
+  "PAY_AMT3"
+ ]
+}

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,accepted
+icp,students,1,T1,same,0.14,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,no_relation_change,130
+icp,students,1,T1_small,same,0.13,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,no_relation_change,130
+icp,students,1,T2,region,0.13,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,0
+icp,students,1,T2_nolap,region_unverifiable,0.09,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,0
+icp,students,1,T3_level,variation,0.14,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,0
+icp,students,1,T3_slope,variation,0.15,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,0
+icp,students,1,T3_flip,variation,0.15,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,42
+icp,students,1,T3_weak,variation,0.12,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,no_relation_change,64
+icp,students,1,T4_blend,relationship,0.12,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,no_relation_change,44
+icp,students,1,T4_add,relationship,0.14,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,0
+icp,students,1,T5,none,0.09,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,no_relation_change,60
+icp,students,1,T_mix,mix,0.15,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,no_relation_change,37
+icp,students,1,T4_swap,relationship,0.14,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,26
+icp,students,1,T_saturate,region,0.15,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,0
+icp,students,1,T_form,variation,0.14,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,0
+icp,students,1,U_unit,unit,0.14,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relation,0

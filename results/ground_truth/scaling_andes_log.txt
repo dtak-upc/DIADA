@@ -1,0 +1,12 @@
+C:\Users\marc.maynou\miniconda3\Lib\site-packages\pgmpy\estimators\__init__.py:4: FutureWarning: `pgmpy.estimators.StructureScore` is deprecated and will be removed in v1.3.0. Use `pgmpy.structure_score` instead.
+  from .StructureScore import (
+andes 200000: data ready in 36s
+{'network': 'andes', 'rows': 200000, 'method': 'DIADA V0', 'seconds': 34.186, 'edges': 456, 'dep_precision': 1.0, 'link_precision': 0.476, 'link_recall': 0.642, 'link_f1': 0.547}
+{'network': 'andes', 'rows': 200000, 'method': 'G-test pairs', 'seconds': 57.454, 'edges': 1890, 'dep_precision': 1.0, 'link_precision': 0.176, 'link_recall': 0.985, 'link_f1': 0.299}
+{'network': 'andes', 'rows': 200000, 'method': 'G-test level 1', 'seconds': 103.528, 'edges': 582, 'dep_precision': 1.0, 'link_precision': 0.567, 'link_recall': 0.976, 'link_f1': 0.717}
+{'network': 'andes', 'rows': 200000, 'method': 'PC-stable', 'seconds': 855.742, 'edges': 332, 'dep_precision': 0.985, 'link_precision': 0.985, 'link_recall': 0.967, 'link_f1': 0.976}
+andes 2000000: data ready in 284s
+{'network': 'andes', 'rows': 2000000, 'method': 'DIADA V0', 'seconds': 39.058, 'edges': 444, 'dep_precision': 1.0, 'link_precision': 0.48, 'link_recall': 0.63, 'link_f1': 0.545}
+{'network': 'andes', 'rows': 2000000, 'method': 'G-test pairs', 'seconds': 678.813, 'edges': 2973, 'dep_precision': 1.0, 'link_precision': 0.114, 'link_recall': 1.0, 'link_f1': 0.204}
+{'network': 'andes', 'rows': 2000000, 'method': 'G-test level 1', 'seconds': '>900'}
+{'network': 'andes', 'rows': 2000000, 'method': 'PC-stable', 'seconds': 'not run: ~3 h expected (107 s at 20k rows, linear in rows)'}

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,auc
+c2st,house_sales,1,T1,same,1.62,,sqft_lot,sqft_lot15,sqft_basement,same,0.5124382222222221
+c2st,house_sales,1,T1_small,same,1.39,,sqft_lot,sqft_lot15,sqft_basement,same,0.5019088888888888
+c2st,house_sales,1,T2,region,1.55,sqft_lot,sqft_lot,sqft_lot15,sqft_basement,differs,0.9542867222222222
+c2st,house_sales,1,T2_nolap,region_unverifiable,1.3,sqft_lot,sqft_lot,sqft_lot15,sqft_basement,differs,0.9999918333333333
+c2st,house_sales,1,T3_level,variation,1.68,sqft_lot+sqft_lot15+long+lat,sqft_lot,sqft_lot15,sqft_basement,differs,0.9066526666666668
+c2st,house_sales,1,T3_slope,variation,1.66,sqft_lot+sqft_lot15+long+lat,sqft_lot,sqft_lot15,sqft_basement,differs,0.8459723333333335
+c2st,house_sales,1,T3_flip,variation,1.73,sqft_lot+sqft_lot15+long+lat,sqft_lot,sqft_lot15,sqft_basement,differs,0.9637304444444444
+c2st,house_sales,1,T3_weak,variation,1.55,sqft_lot+sqft_lot15+long,sqft_lot,sqft_lot15,sqft_basement,differs,0.6442521111111111
+c2st,house_sales,1,T4_blend,relationship,1.61,sqft_lot+sqft_lot15+long+sqft_living+lat+sqft_basement,sqft_lot,sqft_lot15,sqft_basement,differs,0.8934520555555556
+c2st,house_sales,1,T4_add,relationship,1.65,sqft_lot+sqft_lot15+long+lat+sqft_basement,sqft_lot,sqft_lot15,sqft_basement,differs,0.9294322222222221
+c2st,house_sales,1,T5,none,1.66,sqft_lot+sqft_lot15+bathrooms+long+sqft_living+lat+price+sqft_basement+grade,sqft_lot,sqft_lot15,sqft_basement,differs,0.9698256666666667
+c2st,house_sales,1,T_mix,mix,1.6,sqft_lot,sqft_lot,sqft_lot15,sqft_basement,differs,0.7554834999999999
+c2st,house_sales,1,T4_swap,relationship,1.62,sqft_lot+sqft_lot15+long+sqft_living+price+sqft_basement,sqft_lot,sqft_lot15,sqft_basement,differs,0.9091506666666667
+c2st,house_sales,1,T_saturate,region,1.48,sqft_lot,sqft_lot,sqft_lot15,sqft_basement,differs,0.957726
+c2st,house_sales,1,T_form,variation,1.59,sqft_lot+sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,differs,0.7282711111111111
+c2st,house_sales,1,U_unit,unit,1.48,sqft_lot15,sqft_lot,sqft_lot15,sqft_basement,differs,0.9996659444444445

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,house_sales,1,T1,same,15.23,,sqft_lot,sqft_lot15,sqft_basement,same
+fsd,house_sales,1,T1_small,same,15.26,,sqft_lot,sqft_lot15,sqft_basement,same
+fsd,house_sales,1,T2,region,15.17,sqft_lot+sqft_lot15+bathrooms+long+sqft_living+lat+price+waterfront+sqft_basement+grade,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T2_nolap,region_unverifiable,15.29,sqft_lot+sqft_lot15+bathrooms+long+sqft_living+lat+price+waterfront+sqft_basement+grade,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T3_level,variation,15.24,,sqft_lot,sqft_lot15,sqft_basement,same
+fsd,house_sales,1,T3_slope,variation,15.32,sqft_lot+sqft_lot15+waterfront,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T3_flip,variation,15.54,sqft_lot+sqft_lot15+lat+price+grade,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T3_weak,variation,15.33,sqft_lot+sqft_lot15+price,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T4_blend,relationship,15.05,sqft_lot+sqft_lot15+sqft_living+sqft_basement+grade,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T4_add,relationship,15.5,sqft_lot+sqft_lot15+price+sqft_basement,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T5,none,15.33,sqft_lot+sqft_lot15+bathrooms+long+sqft_living+lat+price+sqft_basement+grade,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T_mix,mix,15.44,sqft_lot+bathrooms+long+sqft_living+lat+price+sqft_basement+grade,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T4_swap,relationship,15.15,sqft_lot+sqft_lot15+bathrooms+sqft_living+lat+price+sqft_basement,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T_saturate,region,15.3,sqft_lot+sqft_lot15+bathrooms+long+sqft_living+lat+price+waterfront+sqft_basement+grade,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,T_form,variation,15.18,sqft_lot+sqft_lot15+price+grade,sqft_lot,sqft_lot15,sqft_basement,differs
+fsd,house_sales,1,U_unit,unit,15.16,sqft_lot+sqft_lot15+bathrooms+long+sqft_living+lat+price+waterfront+sqft_basement+grade,sqft_lot,sqft_lot15,sqft_basement,differs

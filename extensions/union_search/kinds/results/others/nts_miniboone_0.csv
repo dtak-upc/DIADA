@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,miniboone,0,T1,same,0.99,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.480543859090873
+nts,miniboone,0,T1_small,same,0.57,,ParticleID_16,ParticleID_15,ParticleID_10,score,8.556080040693361
+nts,miniboone,0,T2,region,1.04,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.668346993565602
+nts,miniboone,0,T2_nolap,region_unverifiable,1.03,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.974844725481893
+nts,miniboone,0,T3_level,variation,1.06,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.520612328429527
+nts,miniboone,0,T3_slope,variation,1.06,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.657711751000658
+nts,miniboone,0,T3_flip,variation,1.16,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.485006944239474
+nts,miniboone,0,T3_weak,variation,1.07,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.512872225328482
+nts,miniboone,0,T4_blend,relationship,1.36,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.497282294872835
+nts,miniboone,0,T4_add,relationship,1.11,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.675713292674447
+nts,miniboone,0,T5,none,1.15,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.482575787453458
+nts,miniboone,0,T_mix,mix,1.13,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.480027887873697
+nts,miniboone,0,T4_swap,relationship,1.11,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.491381212059004
+nts,miniboone,0,T_saturate,region,1.04,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.917505866907697
+nts,miniboone,0,T_form,variation,0.99,,ParticleID_16,ParticleID_15,ParticleID_10,score,7.4997907992969965
+nts,miniboone,0,U_unit,unit,1.01,,ParticleID_16,ParticleID_15,ParticleID_10,score,8.392854676776563

@@ -1,0 +1,31 @@
+case,same,seed,p,drift,x_type,t1,t2
+"hinge, no overlap, link appears",True,0,0.5027,False,T2,,x+z+u1+u2+u3
+"hinge, no overlap, link vanishes",True,0,0.5027,False,T1,x+z+u1+u2+u3,
+"hinge, some overlap, link appears",True,0,0.5027,False,T2,,x+z+u1+u2+u3
+"hinge, some overlap, link vanishes",True,0,0.5027,False,T1,x+z+u1+u2+u3,
+"gate, Q closed, T open",True,0,0.2455,False,T2,,x+u1+u2+u3
+"gate, mostly closed, mostly open",True,0,0.5027,False,T2,,x+z+u1+u2+u3
+"changed, same range, link appears",False,0,0.5027,False,T2,,x+z+u1+u2+u3
+"changed, same range, link vanishes",False,0,0.5027,False,T1,x+z+u1+u2+u3,
+"changed, some overlap, link appears",False,0,0.5027,False,T2,,x+z+u1+u2+u3
+same table,True,0,0.2012,False,-,,
+"hinge, no overlap, link appears",True,1,0.5027,False,T2,,x+z+u1+u2+u3
+"hinge, no overlap, link vanishes",True,1,0.5027,False,T1,x+z+u1+u2+u3,
+"hinge, some overlap, link appears",True,1,0.5027,False,T2,,x+z+u1+u2+u3
+"hinge, some overlap, link vanishes",True,1,0.5027,False,T1,x+z+u1+u2+u3,
+"gate, Q closed, T open",True,1,0.2455,False,T2,,x+u1+u2+u3
+"gate, mostly closed, mostly open",True,1,0.6495,False,-,,
+"changed, same range, link appears",False,1,0.5027,False,T2,,x+z+u1+u2+u3
+"changed, same range, link vanishes",False,1,0.5027,False,T1,x+z+u1+u2+u3,
+"changed, some overlap, link appears",False,1,0.5027,False,T2,,x+z+u1+u2+u3
+same table,True,1,0.0002,True,-,,
+"hinge, no overlap, link appears",True,2,0.5027,False,T2,,x+z+u1+u2+u3
+"hinge, no overlap, link vanishes",True,2,0.5027,False,T1,x+z+u1+u2+u3,
+"hinge, some overlap, link appears",True,2,0.5027,False,T2,,x+z+u1+u2+u3
+"hinge, some overlap, link vanishes",True,2,0.5027,False,T1,x+z+u1+u2+u3,
+"gate, Q closed, T open",True,2,0.2455,False,T2,,x+u1+u2+u3
+"gate, mostly closed, mostly open",True,2,0.5027,False,T2,,x+z+u1+u2+u3
+"changed, same range, link appears",False,2,0.5027,False,T2,,x+z+u1+u2+u3
+"changed, same range, link vanishes",False,2,0.5027,False,T1,x+z+u1+u2+u3,
+"changed, some overlap, link appears",False,2,0.5027,False,T2,,x+z+u1+u2+u3
+same table,True,2,0.8041,False,-,,

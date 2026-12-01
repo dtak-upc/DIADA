@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+fsd,dry_beans,0,T1,same,15.41,,ShapeFactor2,Compactness,Solidity,same
+fsd,dry_beans,0,T1_small,same,15.27,,ShapeFactor2,Compactness,Solidity,same
+fsd,dry_beans,0,T2,region,15.48,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T2_nolap,region_unverifiable,15.62,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T3_level,variation,15.33,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T3_slope,variation,15.37,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T3_flip,variation,15.67,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T3_weak,variation,15.55,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T4_blend,relationship,15.7,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T4_add,relationship,15.72,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T5,none,15.59,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T_mix,mix,15.59,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T4_swap,relationship,15.37,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T_saturate,region,15.46,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,T_form,variation,15.68,Compactness+Class+ConvexArea,ShapeFactor2,Compactness,Solidity,differs
+fsd,dry_beans,0,U_unit,unit,15.62,ShapeFactor2+Compactness+Perimeter+roundness+MajorAxisLength+Solidity+Class+MinorAxisLength+ConvexArea+AspectRation,ShapeFactor2,Compactness,Solidity,differs

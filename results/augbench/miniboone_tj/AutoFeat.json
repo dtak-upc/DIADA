@@ -1,0 +1,35 @@
+{
+ "offline_s": 11.857305161000113,
+ "params": {
+  "join_paths_df_path": "/q/miniboone_tj/jp_autofeat.csv",
+  "base_node_id": "miniboone.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "signal",
+  "features": [
+   "ParticleID_19",
+   "ParticleID_33",
+   "ParticleID_43"
+  ],
+  "data_lake_path": "/lakes/miniboone_tj",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 59.85392591000709,
+ "materialize_s": 2.5718551960017066,
+ "wall_s": 63.82737832699786,
+ "plan": [
+  "ParticleID_26",
+  "ParticleID_15",
+  "ParticleID_22",
+  "ParticleID_2"
+ ],
+ "n_added": 4,
+ "added_columns": [
+  "ParticleID_26",
+  "ParticleID_15",
+  "ParticleID_22",
+  "ParticleID_2"
+ ]
+}

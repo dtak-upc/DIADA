@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,students,0,T1,same,0.62,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,0.18457564612505611,0.13954653043471132
+disde,students,0,T1_small,same,0.29,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,0.2179361990398203,0.1573320234721686
+disde,students,0,T2,region,0.5,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,0.6754765666097002,0.47271564237285046
+disde,students,0,T2_nolap,region_unverifiable,0.28,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,0.18497261124622486,0.0
+disde,students,0,T3_level,variation,0.63,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,1.9056814885005198,0.0261377195149433
+disde,students,0,T3_slope,variation,0.64,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,0.38994186486182403,0.1395524387566505
+disde,students,0,T3_flip,variation,0.64,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,7.254182578532782,0.1831113271017928
+disde,students,0,T3_weak,variation,0.79,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,2.285300480330912,0.08100205277517729
+disde,students,0,T4_blend,relationship,0.65,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,2.3639308230961773,0.2431319777132695
+disde,students,0,T4_add,relationship,0.62,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,326.25334232087937,7.239504099724204
+disde,students,0,T5,none,0.62,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,3.7041931958141587,0.2955922576411063
+disde,students,0,T_mix,mix,0.63,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,0.005971448971532586,0.1685974147833521
+disde,students,0,T4_swap,relationship,0.64,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,4.573247378911187,0.11345822405634173
+disde,students,0,T_saturate,region,0.64,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,0.03805880862983517,0.26552723331675887
+disde,students,0,T_form,variation,0.81,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,0.4446152518640835,0.10948827419872623
+disde,students,0,U_unit,unit,0.82,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,raw,797.425434102222,23.869352748111687

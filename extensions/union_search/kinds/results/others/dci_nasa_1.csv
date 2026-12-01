@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+dci,nasa,1,T1,same,0.22,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T1_small,same,0.12,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T2,region,1.39,class+sensor_13+sensor_8,sensor_8,sensor_13,sensor_3,variation
+dci,nasa,1,T2_nolap,region_unverifiable,1.46,class+sensor_13+sensor_14+sensor_8,sensor_8,sensor_13,sensor_3,relationship
+dci,nasa,1,T3_level,variation,0.21,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T3_slope,variation,0.23,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T3_flip,variation,1.13,sensor_13+sensor_8,sensor_8,sensor_13,sensor_3,variation
+dci,nasa,1,T3_weak,variation,0.2,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T4_blend,relationship,0.2,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T4_add,relationship,0.2,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T5,none,0.19,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T_mix,mix,1.07,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T4_swap,relationship,0.2,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,T_saturate,region,1.19,sensor_13+sensor_8,sensor_8,sensor_13,sensor_3,variation
+dci,nasa,1,T_form,variation,0.21,,sensor_8,sensor_13,sensor_3,no_relation_change
+dci,nasa,1,U_unit,unit,1.13,,sensor_8,sensor_13,sensor_3,no_relation_change

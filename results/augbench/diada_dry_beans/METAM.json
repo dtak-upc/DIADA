@@ -1,0 +1,19 @@
+{
+ "offline_s": 4.186192295999717,
+ "online_s": 39.59372444900055,
+ "materialize_s": 0.0,
+ "plan": [
+  "Area"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.8209078664920142,
+  "join_paths": 1
+ },
+ "n_added": 1,
+ "added_columns": [
+  "Area"
+ ]
+}

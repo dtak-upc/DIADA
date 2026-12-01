@@ -1,0 +1,50 @@
+{'network': 'asia', 'method': 'DIADA V0', 'seconds': 0.08, 'edges': 14, 'dep_precision': 1.0, 'dep_recall_strong': 0.867, 'link_precision': 0.571, 'link_recall': 1.0, 'link_f1': 0.727}
+{'network': 'asia', 'method': 'DIADA V2 fixed', 'seconds': 1.656, 'edges': 15, 'dep_precision': 1.0, 'dep_recall_strong': 0.933, 'link_precision': 0.533, 'link_recall': 1.0, 'link_f1': 0.696}
+{'network': 'asia', 'method': 'DIADA V2 seq', 'seconds': 40.074, 'edges': 13, 'dep_precision': 1.0, 'dep_recall_strong': 0.8, 'link_precision': 0.615, 'link_recall': 1.0, 'link_f1': 0.762}
+{'network': 'asia', 'method': 'G-test pairs', 'seconds': 0.006, 'edges': 18, 'dep_precision': 1.0, 'dep_recall_strong': 0.8, 'link_precision': 0.389, 'link_recall': 0.875, 'link_f1': 0.538}
+{'network': 'asia', 'method': 'G-test level 1', 'seconds': 0.023, 'edges': 8, 'dep_precision': 1.0, 'dep_recall_strong': 0.467, 'link_precision': 0.875, 'link_recall': 0.875, 'link_f1': 0.875}
+{'network': 'asia', 'method': 'PC-stable', 'seconds': 0.047, 'edges': 6, 'dep_precision': 1.0, 'dep_recall_strong': 0.333, 'link_precision': 1.0, 'link_recall': 0.75, 'link_f1': 0.857}
+{'network': 'asia', 'method': 'Chow-Liu', 'seconds': 0.678, 'edges': 7, 'dep_precision': 1.0, 'dep_recall_strong': 0.467, 'link_precision': 1.0, 'link_recall': 0.875, 'link_f1': 0.933}
+{'network': 'asia', 'method': 'FD exact', 'seconds': 0.008, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'asia', 'method': 'AFD 5%', 'seconds': 0.007, 'edges': 2, 'dep_precision': 1.0, 'dep_recall_strong': 0.133, 'link_precision': 1.0, 'link_recall': 0.25, 'link_f1': 0.4}
+{'network': 'asia', 'method': 'AFD 10%', 'seconds': 0.006, 'edges': 3, 'dep_precision': 1.0, 'dep_recall_strong': 0.2, 'link_precision': 0.333, 'link_recall': 0.125, 'link_f1': 0.182}
+{'network': 'sachs', 'method': 'DIADA V0', 'seconds': 0.101, 'edges': 25, 'dep_precision': 1.0, 'dep_recall_strong': 0.893, 'link_precision': 0.56, 'link_recall': 0.824, 'link_f1': 0.667}
+{'network': 'sachs', 'method': 'DIADA V2 fixed', 'seconds': 1.273, 'edges': 19, 'dep_precision': 1.0, 'dep_recall_strong': 0.679, 'link_precision': 0.684, 'link_recall': 0.765, 'link_f1': 0.722}
+{'network': 'sachs', 'method': 'DIADA V2 seq', 'seconds': 38.203, 'edges': 15, 'dep_precision': 1.0, 'dep_recall_strong': 0.536, 'link_precision': 0.8, 'link_recall': 0.706, 'link_f1': 0.75}
+{'network': 'sachs', 'method': 'G-test pairs', 'seconds': 0.011, 'edges': 31, 'dep_precision': 1.0, 'dep_recall_strong': 1.0, 'link_precision': 0.548, 'link_recall': 1.0, 'link_f1': 0.708}
+{'network': 'sachs', 'method': 'G-test level 1', 'seconds': 0.053, 'edges': 31, 'dep_precision': 1.0, 'dep_recall_strong': 1.0, 'link_precision': 0.548, 'link_recall': 1.0, 'link_f1': 0.708}
+{'network': 'sachs', 'method': 'PC-stable', 'seconds': 0.341, 'edges': 17, 'dep_precision': 1.0, 'dep_recall_strong': 0.571, 'link_precision': 1.0, 'link_recall': 1.0, 'link_f1': 1.0}
+{'network': 'sachs', 'method': 'Chow-Liu', 'seconds': 1.376, 'edges': 10, 'dep_precision': 0.9, 'dep_recall_strong': 0.321, 'link_precision': 0.8, 'link_recall': 0.471, 'link_f1': 0.593}
+{'network': 'sachs', 'method': 'FD exact', 'seconds': 0.015, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'sachs', 'method': 'AFD 5%', 'seconds': 0.015, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'sachs', 'method': 'AFD 10%', 'seconds': 0.015, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'child', 'method': 'DIADA V0', 'seconds': 0.239, 'edges': 67, 'dep_precision': 1.0, 'dep_recall_strong': 0.851, 'link_precision': 0.313, 'link_recall': 0.84, 'link_f1': 0.457}
+{'network': 'child', 'method': 'DIADA V2 fixed', 'seconds': 2.954, 'edges': 56, 'dep_precision': 1.0, 'dep_recall_strong': 0.689, 'link_precision': 0.393, 'link_recall': 0.88, 'link_f1': 0.543}
+{'network': 'child', 'method': 'DIADA V2 seq', 'seconds': 58.121, 'edges': 40, 'dep_precision': 1.0, 'dep_recall_strong': 0.486, 'link_precision': 0.525, 'link_recall': 0.84, 'link_f1': 0.646}
+{'network': 'child', 'method': 'G-test pairs', 'seconds': 0.034, 'edges': 146, 'dep_precision': 1.0, 'dep_recall_strong': 1.0, 'link_precision': 0.171, 'link_recall': 1.0, 'link_f1': 0.292}
+{'network': 'child', 'method': 'G-test level 1', 'seconds': 0.249, 'edges': 35, 'dep_precision': 1.0, 'dep_recall_strong': 0.378, 'link_precision': 0.714, 'link_recall': 1.0, 'link_f1': 0.833}
+{'network': 'child', 'method': 'PC-stable', 'seconds': 1.74, 'edges': 25, 'dep_precision': 1.0, 'dep_recall_strong': 0.297, 'link_precision': 1.0, 'link_recall': 1.0, 'link_f1': 1.0}
+{'network': 'child', 'method': 'Chow-Liu', 'seconds': 4.802, 'edges': 19, 'dep_precision': 1.0, 'dep_recall_strong': 0.257, 'link_precision': 1.0, 'link_recall': 0.76, 'link_f1': 0.864}
+{'network': 'child', 'method': 'FD exact', 'seconds': 0.079, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'child', 'method': 'AFD 5%', 'seconds': 0.054, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'child', 'method': 'AFD 10%', 'seconds': 0.048, 'edges': 3, 'dep_precision': 1.0, 'dep_recall_strong': 0.041, 'link_precision': 1.0, 'link_recall': 0.12, 'link_f1': 0.214}
+{'network': 'insurance', 'method': 'DIADA V0', 'seconds': 0.482, 'edges': 135, 'dep_precision': 1.0, 'dep_recall_strong': 0.878, 'link_precision': 0.289, 'link_recall': 0.75, 'link_f1': 0.417}
+{'network': 'insurance', 'method': 'DIADA V2 fixed', 'seconds': 7.169, 'edges': 115, 'dep_precision': 1.0, 'dep_recall_strong': 0.723, 'link_precision': 0.304, 'link_recall': 0.673, 'link_f1': 0.419}
+{'network': 'insurance', 'method': 'DIADA V2 seq', 'seconds': 111.594, 'edges': 86, 'dep_precision': 1.0, 'dep_recall_strong': 0.527, 'link_precision': 0.395, 'link_recall': 0.654, 'link_f1': 0.493}
+{'network': 'insurance', 'method': 'G-test pairs', 'seconds': 0.074, 'edges': 242, 'dep_precision': 1.0, 'dep_recall_strong': 0.905, 'link_precision': 0.198, 'link_recall': 0.923, 'link_f1': 0.327}
+{'network': 'insurance', 'method': 'G-test level 1', 'seconds': 0.773, 'edges': 101, 'dep_precision': 1.0, 'dep_recall_strong': 0.466, 'link_precision': 0.465, 'link_recall': 0.904, 'link_f1': 0.614}
+{'network': 'insurance', 'method': 'PC-stable', 'seconds': 4.418, 'edges': 43, 'dep_precision': 1.0, 'dep_recall_strong': 0.25, 'link_precision': 1.0, 'link_recall': 0.827, 'link_f1': 0.905}
+{'network': 'insurance', 'method': 'Chow-Liu', 'seconds': 8.841, 'edges': 26, 'dep_precision': 1.0, 'dep_recall_strong': 0.169, 'link_precision': 0.923, 'link_recall': 0.462, 'link_f1': 0.615}
+{'network': 'insurance', 'method': 'FD exact', 'seconds': 0.099, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'insurance', 'method': 'AFD 5%', 'seconds': 0.087, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'insurance', 'method': 'AFD 10%', 'seconds': 0.122, 'edges': 6, 'dep_precision': 1.0, 'dep_recall_strong': 0.041, 'link_precision': 0.833, 'link_recall': 0.096, 'link_f1': 0.172}
+{'network': 'alarm', 'method': 'DIADA V0', 'seconds': 0.733, 'edges': 211, 'dep_precision': 0.962, 'dep_recall_strong': 0.94, 'link_precision': 0.209, 'link_recall': 0.957, 'link_f1': 0.342}
+{'network': 'alarm', 'method': 'DIADA V2 fixed', 'seconds': 17.257, 'edges': 160, 'dep_precision': 0.925, 'dep_recall_strong': 0.67, 'link_precision': 0.281, 'link_recall': 0.978, 'link_f1': 0.437}
+{'network': 'alarm', 'method': 'DIADA V2 seq', 'seconds': 190.329, 'edges': 116, 'dep_precision': 0.897, 'dep_recall_strong': 0.47, 'link_precision': 0.388, 'link_recall': 0.978, 'link_f1': 0.556}
+{'network': 'alarm', 'method': 'G-test pairs', 'seconds': 0.122, 'edges': 235, 'dep_precision': 1.0, 'dep_recall_strong': 0.967, 'link_precision': 0.191, 'link_recall': 0.978, 'link_f1': 0.32}
+{'network': 'alarm', 'method': 'G-test level 1', 'seconds': 0.639, 'edges': 65, 'dep_precision': 1.0, 'dep_recall_strong': 0.284, 'link_precision': 0.692, 'link_recall': 0.978, 'link_f1': 0.811}
+{'network': 'alarm', 'method': 'PC-stable', 'seconds': 2.395, 'edges': 43, 'dep_precision': 1.0, 'dep_recall_strong': 0.195, 'link_precision': 1.0, 'link_recall': 0.935, 'link_f1': 0.966}
+{'network': 'alarm', 'method': 'Chow-Liu', 'seconds': 15.992, 'edges': 36, 'dep_precision': 0.972, 'dep_recall_strong': 0.158, 'link_precision': 0.861, 'link_recall': 0.674, 'link_f1': 0.756}
+{'network': 'alarm', 'method': 'FD exact', 'seconds': 0.214, 'edges': 0, 'dep_precision': 0.0, 'dep_recall_strong': 0.0, 'link_precision': 0.0, 'link_recall': 0.0, 'link_f1': 0.0}
+{'network': 'alarm', 'method': 'AFD 5%', 'seconds': 0.196, 'edges': 11, 'dep_precision': 1.0, 'dep_recall_strong': 0.051, 'link_precision': 1.0, 'link_recall': 0.239, 'link_f1': 0.386}
+{'network': 'alarm', 'method': 'AFD 10%', 'seconds': 0.199, 'edges': 29, 'dep_precision': 1.0, 'dep_recall_strong': 0.135, 'link_precision': 0.517, 'link_recall': 0.326, 'link_f1': 0.4}

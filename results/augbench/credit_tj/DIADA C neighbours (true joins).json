@@ -1,0 +1,24 @@
+{
+ "offline_s": 0.0,
+ "discovery_s": 0.0,
+ "materialize_s": 0.33220221900046454,
+ "label_s": 0.08012356600011117,
+ "compose_s": 0.022717698999258573,
+ "online_s": 0.4350434839998343,
+ "edges": 25,
+ "input_columns": 19,
+ "target_neighbours": [
+  "table_1_1.housing",
+  "table_1_2.other_payment_plans",
+  "table_2_3.foreign_worker",
+  "table_2_5.checking_status"
+ ],
+ "freyja_joins": 5,
+ "n_added": 4,
+ "added_columns": [
+  "table_1_1.housing",
+  "table_1_2.other_payment_plans",
+  "table_2_3.foreign_worker",
+  "table_2_5.checking_status"
+ ]
+}

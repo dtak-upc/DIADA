@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,auc
+c2st,jannis,0,T1,same,1.62,,V17,V25,V4,same,0.5046562222222222
+c2st,jannis,0,T1_small,same,1.45,,V17,V25,V4,same,0.5188222222222223
+c2st,jannis,0,T2,region,1.58,V17,V17,V25,V4,differs,0.94892
+c2st,jannis,0,T2_nolap,region_unverifiable,1.38,V17,V17,V25,V4,differs,0.9999898333333332
+c2st,jannis,0,T3_level,variation,1.7,V17+V25+V11+V19+V10+V24,V17,V25,V4,differs,0.8729472222222223
+c2st,jannis,0,T3_slope,variation,1.83,V17+V25+V11+V19+V10+V24,V17,V25,V4,differs,0.8758410000000001
+c2st,jannis,0,T3_flip,variation,1.74,V17+V25+V11,V17,V25,V4,differs,0.9642342222222223
+c2st,jannis,0,T3_weak,variation,1.63,V17+V25+V19+V24,V17,V25,V4,differs,0.6505586666666666
+c2st,jannis,0,T4_blend,relationship,1.71,V17+V25+V24+V4,V17,V25,V4,differs,0.8880696666666666
+c2st,jannis,0,T4_add,relationship,1.7,V17+V25+V4,V17,V25,V4,differs,0.857658
+c2st,jannis,0,T5,none,1.79,V17+V25+V11+V19+V10+V24,V17,V25,V4,differs,0.9840598888888887
+c2st,jannis,0,T_mix,mix,1.55,V17+V25+V10+V30,V17,V25,V4,differs,0.7786064444444445
+c2st,jannis,0,T4_swap,relationship,1.68,V17+V25+V4,V17,V25,V4,differs,0.9077835555555557
+c2st,jannis,0,T_saturate,region,1.67,V17,V17,V25,V4,differs,0.9482567777777777
+c2st,jannis,0,T_form,variation,1.92,V17+V25,V17,V25,V4,differs,0.7213952222222222
+c2st,jannis,0,U_unit,unit,1.82,V17+V25,V17,V25,V4,differs,0.9930565555555555

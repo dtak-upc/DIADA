@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+mmd,students,0,T1,same,13.11,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,same
+mmd,students,0,T1_small,same,3.67,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,same
+mmd,students,0,T2,region,12.82,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T2_nolap,region_unverifiable,13.37,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T3_level,variation,12.29,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T3_slope,variation,12.6,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T3_flip,variation,12.35,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T3_weak,variation,12.65,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T4_blend,relationship,12.4,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T4_add,relationship,12.33,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T5,none,12.22,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T_mix,mix,12.13,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T4_swap,relationship,12.68,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T_saturate,region,12.46,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,T_form,variation,12.52,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs
+mmd,students,0,U_unit,unit,12.1,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,differs

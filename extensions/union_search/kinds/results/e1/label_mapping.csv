@@ -1,0 +1,23 @@
+method,label,our group,our kind,meaning
+ours,same,same,same,no difference
+ours,mix,values,mix,
+ours,region,values,region,
+ours,region_unverifiable,values,region_unverifiable,not comparable
+ours,variation,relations,variation,
+ours,relationship,relations,relationship,
+ours,none,relations,none,
+webb,same,same,,no column or pair drifts beyond chance
+webb,values,values,,"a column drifts, no pair drifts beyond its columns"
+webb,relation,relations,,a pair drifts beyond its columns
+cdnod,same,same,,the source has no neighbour
+cdnod,values,values,,only nodes without parents change: exogenous drift
+cdnod,relation,relations,,a node with parents changes: endogenous drift
+dowhy,same,same,,no mechanism changed
+dowhy,values,values,,only root mechanisms changed: exogenous drift
+dowhy,relation,relations,,a non-root mechanism changed: endogenous drift
+dci,no_relation_change,same or values,,no edge weight differs
+dci,variation,relations,variation,an edge differs that holds in both
+dci,relationship,relations,relationship,an edge differs that holds only in T
+dci,none,relations,none,every differing edge holds only in Q
+c2st,same,same,,the classifier cannot tell the tables apart
+c2st,differs,differs,,it can

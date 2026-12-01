@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+contrast,covertype,1,T1,same,0.06,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+contrast,covertype,1,T1_small,same,0.05,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+contrast,covertype,1,T2,region,0.03,Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Aspect+Slope,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix
+contrast,covertype,1,T2_nolap,region_unverifiable,0.03,Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Aspect+Slope+Vertical_Distance_To_Hydrology,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix
+contrast,covertype,1,T3_level,variation,0.02,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix
+contrast,covertype,1,T3_slope,variation,0.02,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix
+contrast,covertype,1,T3_flip,variation,0.07,Aspect+Hillshade_3pm+Hillshade_9am+Slope,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+contrast,covertype,1,T3_weak,variation,0.06,Aspect+Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+contrast,covertype,1,T4_blend,relationship,0.06,Aspect+Hillshade_9am+Horizontal_Distance_To_Hydrology+Vertical_Distance_To_Hydrology,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+contrast,covertype,1,T4_add,relationship,0.02,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix
+contrast,covertype,1,T5,none,0.07,Aspect+Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Horizontal_Distance_To_Hydrology+Slope+Soil_Type+Vertical_Distance_To_Hydrology+class,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+contrast,covertype,1,T_mix,mix,0.03,Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Aspect+Slope+Soil_Type,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix
+contrast,covertype,1,T4_swap,relationship,0.07,Aspect+Hillshade_3pm+Hillshade_9am+Horizontal_Distance_To_Hydrology+Vertical_Distance_To_Hydrology,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,relation
+contrast,covertype,1,T_saturate,region,0.03,Hillshade_3pm+Hillshade_9am+Hillshade_Noon+Aspect+Slope+Soil_Type,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix
+contrast,covertype,1,T_form,variation,0.03,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix
+contrast,covertype,1,U_unit,unit,0.02,Hillshade_9am,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,region_or_mix

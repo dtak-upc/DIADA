@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+mmd,avocado_sales,1,T1,same,12.25,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T1_small,same,5.6,,Total Volume,4225,day,same
+mmd,avocado_sales,1,T2,region,12.19,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T2_nolap,region_unverifiable,13.99,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T3_level,variation,13.55,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T3_slope,variation,12.97,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T3_flip,variation,14.54,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T3_weak,variation,12.87,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T4_blend,relationship,12.51,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T4_add,relationship,12.49,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T5,none,13.01,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T_mix,mix,12.75,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T4_swap,relationship,12.92,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T_saturate,region,12.45,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,T_form,variation,12.38,,Total Volume,4225,day,differs
+mmd,avocado_sales,1,U_unit,unit,13.9,,Total Volume,4225,day,differs

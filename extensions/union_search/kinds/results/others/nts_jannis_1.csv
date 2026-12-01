@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,jannis,1,T1,same,1.45,,V17,V25,V30,score,5.9419101399198535
+nts,jannis,1,T1_small,same,0.6,,V17,V25,V30,score,7.460150676130212
+nts,jannis,1,T2,region,1.08,,V17,V25,V30,score,6.29100869636773
+nts,jannis,1,T2_nolap,region_unverifiable,0.96,,V17,V25,V30,score,6.4792474086661365
+nts,jannis,1,T3_level,variation,1.08,,V17,V25,V30,score,5.904802512505692
+nts,jannis,1,T3_slope,variation,1.08,,V17,V25,V30,score,5.93207535201901
+nts,jannis,1,T3_flip,variation,1.04,,V17,V25,V30,score,5.9486697503255055
+nts,jannis,1,T3_weak,variation,0.95,,V17,V25,V30,score,5.954071942714567
+nts,jannis,1,T4_blend,relationship,0.99,,V17,V25,V30,score,5.939387909740399
+nts,jannis,1,T4_add,relationship,1.01,,V17,V25,V30,score,5.97447360440751
+nts,jannis,1,T5,none,0.97,,V17,V25,V30,score,5.945292623684319
+nts,jannis,1,T_mix,mix,1.19,,V17,V25,V30,score,6.060515655712463
+nts,jannis,1,T4_swap,relationship,1.04,,V17,V25,V30,score,5.939305084566162
+nts,jannis,1,T_saturate,region,1.05,,V17,V25,V30,score,6.275697207854735
+nts,jannis,1,T_form,variation,0.97,,V17,V25,V30,score,5.9496574833406255
+nts,jannis,1,U_unit,unit,1.05,,V17,V25,V30,score,5.95304847833292

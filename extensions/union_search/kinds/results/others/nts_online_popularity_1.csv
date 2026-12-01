@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,online_popularity,1,T1,same,0.66,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.719165711982457
+nts,online_popularity,1,T1_small,same,0.38,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,6.550167196595296
+nts,online_popularity,1,T2,region,0.74,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.876100448260101
+nts,online_popularity,1,T2_nolap,region_unverifiable,0.76,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,6.132804360052636
+nts,online_popularity,1,T3_level,variation,0.68,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.87166787656697
+nts,online_popularity,1,T3_slope,variation,0.74,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.862795744506458
+nts,online_popularity,1,T3_flip,variation,0.72,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.742649674489405
+nts,online_popularity,1,T3_weak,variation,0.67,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.75017240684463
+nts,online_popularity,1,T4_blend,relationship,0.75,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.698421654042348
+nts,online_popularity,1,T4_add,relationship,0.78,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.851298406927993
+nts,online_popularity,1,T5,none,0.7,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.746210589119316
+nts,online_popularity,1,T_mix,mix,0.72,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.625408569335942
+nts,online_popularity,1,T4_swap,relationship,0.97,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.723804642699429
+nts,online_popularity,1,T_saturate,region,0.77,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.844521765178877
+nts,online_popularity,1,T_form,variation,0.77,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.823609215370127
+nts,online_popularity,1,U_unit,unit,0.69,,n_unique_tokens,n_non_stop_unique_tokens,title_subjectivity,score,5.852145972748512

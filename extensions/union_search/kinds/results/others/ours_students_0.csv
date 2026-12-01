@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,students,0,T1,same,1.08,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,same
+ours,students,0,T1_small,same,0.82,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,same
+ours,students,0,T2,region,1.24,Curricular units 1st sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,region
+ours,students,0,T2_nolap,region_unverifiable,1.18,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,region_unverifiable
+ours,students,0,T3_level,variation,1.05,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,region
+ours,students,0,T3_slope,variation,1.08,Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,variation
+ours,students,0,T3_flip,variation,1.06,Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,variation
+ours,students,0,T3_weak,variation,1.06,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,variation
+ours,students,0,T4_blend,relationship,1.31,Curricular units 2nd sem (grade)+Father's occupation,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relationship
+ours,students,0,T4_add,relationship,1.05,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relationship
+ours,students,0,T5,none,0.13,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,none
+ours,students,0,T_mix,mix,1.12,Curricular units 1st sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,mix
+ours,students,0,T4_swap,relationship,1.18,Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Father's occupation,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,relationship
+ours,students,0,T_saturate,region,1.39,Curricular units 1st sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,region
+ours,students,0,T_form,variation,1.21,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,variation
+ours,students,0,U_unit,unit,1.13,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,variation

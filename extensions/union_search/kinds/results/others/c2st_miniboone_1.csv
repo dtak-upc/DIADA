@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,auc
+c2st,miniboone,1,T1,same,1.64,,ParticleID_16,ParticleID_15,ParticleID_36,same,0.4941577777777778
+c2st,miniboone,1,T1_small,same,1.47,,ParticleID_16,ParticleID_15,ParticleID_36,same,0.52267
+c2st,miniboone,1,T2,region,1.67,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.9463507777777778
+c2st,miniboone,1,T2_nolap,region_unverifiable,1.42,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.9999937777777779
+c2st,miniboone,1,T3_level,variation,1.67,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.8260322222222222
+c2st,miniboone,1,T3_slope,variation,1.67,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.9999837222222221
+c2st,miniboone,1,T3_flip,variation,1.85,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_1+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.9557362222222222
+c2st,miniboone,1,T3_weak,variation,1.69,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_1+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.634098
+c2st,miniboone,1,T4_blend,relationship,1.66,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.8705966666666667
+c2st,miniboone,1,T4_add,relationship,1.69,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.9998197777777779
+c2st,miniboone,1,T5,none,1.85,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.9471216666666666
+c2st,miniboone,1,T_mix,mix,1.66,ParticleID_16+ParticleID_15+ParticleID_3,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.7859806666666668
+c2st,miniboone,1,T4_swap,relationship,1.72,ParticleID_16+ParticleID_15+ParticleID_36+ParticleID_1+ParticleID_19+ParticleID_22,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.9009062222222222
+c2st,miniboone,1,T_saturate,region,1.7,ParticleID_16,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.945524
+c2st,miniboone,1,T_form,variation,1.65,ParticleID_16+ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.7350301111111109
+c2st,miniboone,1,U_unit,unit,1.9,ParticleID_15,ParticleID_16,ParticleID_15,ParticleID_36,differs,0.9999923333333334

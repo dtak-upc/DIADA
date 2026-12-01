@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,yx,xterm
+disde,miniboone,1,T1,same,1.09,,ParticleID_16,ParticleID_15,ParticleID_36,raw,0.16413209703649345,0.16481595655573186
+disde,miniboone,1,T1_small,same,0.59,,ParticleID_16,ParticleID_15,ParticleID_36,raw,0.42102151577406777,0.17648140409316904
+disde,miniboone,1,T2,region,0.96,,ParticleID_16,ParticleID_15,ParticleID_36,raw,7.0656977245381904,76.42317580741698
+disde,miniboone,1,T2_nolap,region_unverifiable,0.69,,ParticleID_16,ParticleID_15,ParticleID_36,raw,67.1488640469733,40.26689446699901
+disde,miniboone,1,T3_level,variation,0.9,,ParticleID_16,ParticleID_15,ParticleID_36,raw,1.1670173737579599,0.0347650968418534
+disde,miniboone,1,T3_slope,variation,1.09,,ParticleID_16,ParticleID_15,ParticleID_36,raw,776363.9447494793,258364.3293085813
+disde,miniboone,1,T3_flip,variation,1.02,,ParticleID_16,ParticleID_15,ParticleID_36,raw,29.05233837349135,1.7824262803037836
+disde,miniboone,1,T3_weak,variation,0.94,,ParticleID_16,ParticleID_15,ParticleID_36,raw,6.564750289599011,0.5804761468786191
+disde,miniboone,1,T4_blend,relationship,1.23,,ParticleID_16,ParticleID_15,ParticleID_36,raw,3.745200717684354,0.18676021611032173
+disde,miniboone,1,T4_add,relationship,1.13,,ParticleID_16,ParticleID_15,ParticleID_36,raw,4433.707105266785,42057.956307060136
+disde,miniboone,1,T5,none,1.33,,ParticleID_16,ParticleID_15,ParticleID_36,raw,10.621696757359317,0.21482024279394613
+disde,miniboone,1,T_mix,mix,1.24,,ParticleID_16,ParticleID_15,ParticleID_36,raw,0.13344858761243156,0.8752575104719217
+disde,miniboone,1,T4_swap,relationship,1.27,,ParticleID_16,ParticleID_15,ParticleID_36,raw,13.890654669735122,0.17989745499248946
+disde,miniboone,1,T_saturate,region,1.19,,ParticleID_16,ParticleID_15,ParticleID_36,raw,0.05594663431788886,0.16151552979860903
+disde,miniboone,1,T_form,variation,1.26,,ParticleID_16,ParticleID_15,ParticleID_36,raw,0.41254164296482687,0.016475861292030356
+disde,miniboone,1,U_unit,unit,1.32,,ParticleID_16,ParticleID_15,ParticleID_36,raw,5762.387176427207,2.061877756324814

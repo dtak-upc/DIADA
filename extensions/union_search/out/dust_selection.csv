@@ -1,0 +1,5 @@
+stage,T1_same,T2_bigger,T3_pricier,T4_regulated,T5_noise,T6_misalign,T7_small
+lake sample,1625,1610,1630,1666,1631,1675,163
+after pruning,394,356,410,457,441,399,43
+selected k=100 (42 s),13,13,20,17,17,18,2
+selected k=500 (44 s),53,69,102,104,84,81,7

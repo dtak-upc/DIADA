@@ -1,0 +1,51 @@
+{
+ "offline_s": 3.9423739750000095,
+ "params": {
+  "join_paths_df_path": "/q/diada_covertype/jp_autofeat.csv",
+  "base_node_id": "diada_covertype.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "class",
+  "features": [],
+  "data_lake_path": "/lakes/diada_covertype",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "multiclass"
+ },
+ "online_s": 10.642597252000087,
+ "materialize_s": 1.3848648180000964,
+ "wall_s": 12.03757916900031,
+ "plan": [
+  "Hillshade_Noon",
+  "Horizontal_Distance_To_Hydrology",
+  "Horizontal_Distance_To_Fire_Points",
+  "Aspect_shuffled_2",
+  "Vertical_Distance_To_Hydrology",
+  "Slope",
+  "Hillshade_3pm",
+  "Horizontal_Distance_To_Roadways",
+  "Horizontal_Distance_To_Fire_Points_shuffled_2",
+  "Horizontal_Distance_To_Roadways_shuffled_2",
+  "Wilderness_Area",
+  "Elevation",
+  "Wilderness_Area_shuffled_2",
+  "Soil_Type"
+ ],
+ "n_added": 14,
+ "added_columns": [
+  "Hillshade_Noon",
+  "Horizontal_Distance_To_Hydrology",
+  "Horizontal_Distance_To_Fire_Points",
+  "Aspect_shuffled_2",
+  "Vertical_Distance_To_Hydrology",
+  "Slope",
+  "Hillshade_3pm",
+  "Horizontal_Distance_To_Roadways",
+  "Horizontal_Distance_To_Fire_Points_shuffled_2",
+  "Horizontal_Distance_To_Roadways_shuffled_2",
+  "Wilderness_Area",
+  "Elevation",
+  "Wilderness_Area_shuffled_2",
+  "Soil_Type"
+ ]
+}

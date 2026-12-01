@@ -1,0 +1,39 @@
+{
+ "offline_s": 3.3857742740001413,
+ "params": {
+  "join_paths_df_path": "/q/bioresponse/jp_arda.csv",
+  "query_table_path": "/q/bioresponse/bioresponse.csv",
+  "base_node_id": "bioresponse.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "target",
+  "features": [
+   "D34",
+   "D137",
+   "D415",
+   "D190",
+   "D422",
+   "D399",
+   "D935",
+   "D176",
+   "D926",
+   "D235"
+  ],
+  "data_lake_path": "/lakes/bioresponse",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "sample_size": 3000,
+  "regression": false
+ },
+ "online_s": 109.83014408799954,
+ "materialize_s": 0.14701922699987335,
+ "wall_s": 71.47177102800015,
+ "plan": [
+  "D107",
+  "D99"
+ ],
+ "n_added": 2,
+ "added_columns": [
+  "D107",
+  "D99"
+ ]
+}

@@ -1,0 +1,7 @@
+candidate,rows,seconds,table,links,same information,new relationship,lost relationship,"new region, rule not checked",new distribution,new variation,new region
+same,2000,0.7,-,48,47.0,1.0,0.0,0.0,0.0,0.0,0.0
+2015,1884,0.7,-,51,44.0,4.0,2.0,1.0,0.0,0.0,0.0
+north,2000,0.8,-,54,32.0,6.0,2.0,1.0,8.0,4.0,1.0
+big,1136,0.7,-,61,0.0,12.0,5.0,3.0,15.0,16.0,10.0
+shuffled,2000,0.7,-,45,2.0,0.0,43.0,0.0,0.0,0.0,0.0
+copy,2000,0.8,same dataset,46,46.0,0.0,0.0,0.0,0.0,0.0,0.0

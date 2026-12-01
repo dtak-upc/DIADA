@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+mmd,jannis,0,T1,same,8.69,,V17,V25,V4,same
+mmd,jannis,0,T1_small,same,3.86,,V17,V25,V4,same
+mmd,jannis,0,T2,region,8.75,,V17,V25,V4,differs
+mmd,jannis,0,T2_nolap,region_unverifiable,9.5,,V17,V25,V4,differs
+mmd,jannis,0,T3_level,variation,9.65,,V17,V25,V4,same
+mmd,jannis,0,T3_slope,variation,8.55,,V17,V25,V4,same
+mmd,jannis,0,T3_flip,variation,8.74,,V17,V25,V4,differs
+mmd,jannis,0,T3_weak,variation,8.61,,V17,V25,V4,same
+mmd,jannis,0,T4_blend,relationship,8.65,,V17,V25,V4,same
+mmd,jannis,0,T4_add,relationship,8.67,,V17,V25,V4,same
+mmd,jannis,0,T5,none,8.83,,V17,V25,V4,differs
+mmd,jannis,0,T_mix,mix,9.83,,V17,V25,V4,differs
+mmd,jannis,0,T4_swap,relationship,10.7,,V17,V25,V4,differs
+mmd,jannis,0,T_saturate,region,11.56,,V17,V25,V4,differs
+mmd,jannis,0,T_form,variation,12.64,,V17,V25,V4,differs
+mmd,jannis,0,U_unit,unit,13.08,,V17,V25,V4,differs

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+ours,online_popularity,0,T1,same,1.66,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,same
+ours,online_popularity,0,T1_small,same,1.63,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,same
+ours,online_popularity,0,T2,region,1.81,n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,region
+ours,online_popularity,0,T2_nolap,region_unverifiable,1.84,n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,region_unverifiable
+ours,online_popularity,0,T3_level,variation,1.84,n_non_stop_unique_tokens+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,variation
+ours,online_popularity,0,T3_slope,variation,1.73,n_non_stop_unique_tokens+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,variation
+ours,online_popularity,0,T3_flip,variation,1.87,global_sentiment_polarity+n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,variation
+ours,online_popularity,0,T3_weak,variation,1.79,n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,variation
+ours,online_popularity,0,T4_blend,relationship,1.82,LDA_01+n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens+num_keywords,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relationship
+ours,online_popularity,0,T4_add,relationship,1.78,LDA_01+n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relationship
+ours,online_popularity,0,T5,none,0.13,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,none
+ours,online_popularity,0,T_mix,mix,2.04,n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,region
+ours,online_popularity,0,T4_swap,relationship,1.69,LDA_01+n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens+num_keywords,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,relationship
+ours,online_popularity,0,T_saturate,region,2.05,n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,region
+ours,online_popularity,0,T_form,variation,2.18,n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,variation
+ours,online_popularity,0,U_unit,unit,1.88,n_non_stop_unique_tokens+n_non_stop_words+n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,variation

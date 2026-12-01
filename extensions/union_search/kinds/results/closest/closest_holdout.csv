@@ -1,0 +1,193 @@
+method,base,seed,candidate,truth,y,x,w,seconds,answer,columns,detail
+cdm,drive_diagnosis,0,T1,same,NUM17,NUM14,NUM11,0.96,same,,"0 columns, 0 pairs"
+salesforce,drive_diagnosis,0,T1,same,NUM17,NUM14,NUM11,160.31,same,,{}
+stablerca,drive_diagnosis,0,T1,same,NUM17,NUM14,NUM11,0.31,same,,{}
+cdm,drive_diagnosis,0,T1_small,same,NUM17,NUM14,NUM11,1.13,same,,"0 columns, 0 pairs"
+salesforce,drive_diagnosis,0,T1_small,same,NUM17,NUM14,NUM11,120.36,same,,{}
+stablerca,drive_diagnosis,0,T1_small,same,NUM17,NUM14,NUM11,0.02,same,,{}
+cdm,drive_diagnosis,0,T2,region,NUM17,NUM14,NUM11,2.82,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"10 columns, 34 pairs"
+salesforce,drive_diagnosis,0,T2,region,NUM17,NUM14,NUM11,228.26,relation,NUM17+NUM14,"{'NUM17': ['NUM14', 'NUM4', 'NUM2', 'NUM44', 'NUM36', 'NUM11'], 'NUM14': ['NUM17', 'NUM4', 'NUM20', 'NUM2', 'NUM44', 'NUM36', 'NUM11']}"
+stablerca,drive_diagnosis,0,T2,region,NUM17,NUM14,NUM11,5.89,differs,NUM14+NUM2+NUM36+NUM4+NUM44+NUM17,"{'NUM14': 9.11, 'NUM17': 1.61, 'NUM4': 1.99, 'NUM20': 1.24, 'NUM2': 2.3, 'NUM44': 1.97, 'NUM23': 1.08, 'NUM36': 2.24, 'NUM22': 1.31}"
+cdm,drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,NUM14,NUM11,2.9,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"10 columns, 35 pairs"
+salesforce,drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,NUM14,NUM11,284.96,relation,NUM14,"{'NUM14': ['NUM17', 'NUM4', 'NUM20', 'NUM2', 'NUM44', 'NUM36', 'NUM22', 'NUM11']}"
+stablerca,drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,NUM14,NUM11,5.86,differs,NUM17+NUM14+NUM2+NUM36+NUM44+NUM4+NUM20+NUM23+NUM22,"{'NUM14': 14.71, 'NUM17': 26.55, 'NUM4': 2.55, 'NUM20': 1.82, 'NUM2': 13.27, 'NUM44': 3.09, 'NUM23': 1.81, 'NUM36': 4.77, 'NUM22': 1.72, 'NUM11': 0.81"
+cdm,drive_diagnosis,0,T3_level,variation,NUM17,NUM14,NUM11,1.82,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"1 columns, 9 pairs"
+salesforce,drive_diagnosis,0,T3_level,variation,NUM17,NUM14,NUM11,158.01,relation,NUM17,"{'NUM17': ['NUM14', 'NUM20', 'NUM44', 'NUM11']}"
+stablerca,drive_diagnosis,0,T3_level,variation,NUM17,NUM14,NUM11,0.56,differs,NUM17,{'NUM17': 7.76}
+cdm,drive_diagnosis,0,T3_slope,variation,NUM17,NUM14,NUM11,1.31,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"1 columns, 9 pairs"
+salesforce,drive_diagnosis,0,T3_slope,variation,NUM17,NUM14,NUM11,195.62,relation,NUM17,"{'NUM17': ['NUM14', 'NUM20', 'NUM44', 'NUM36', 'NUM11']}"
+stablerca,drive_diagnosis,0,T3_slope,variation,NUM17,NUM14,NUM11,0.59,differs,NUM17,{'NUM17': 3.64}
+cdm,drive_diagnosis,0,T3_flip,variation,NUM17,NUM14,NUM11,1.82,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"0 columns, 9 pairs"
+salesforce,drive_diagnosis,0,T3_flip,variation,NUM17,NUM14,NUM11,169.78,same,,{}
+stablerca,drive_diagnosis,0,T3_flip,variation,NUM17,NUM14,NUM11,0.02,same,,{}
+cdm,drive_diagnosis,0,T3_weak,variation,NUM17,NUM14,NUM11,2.01,relation,NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM44,"0 columns, 7 pairs"
+salesforce,drive_diagnosis,0,T3_weak,variation,NUM17,NUM14,NUM11,101.74,same,,{}
+stablerca,drive_diagnosis,0,T3_weak,variation,NUM17,NUM14,NUM11,0.04,same,,{}
+cdm,drive_diagnosis,0,T4_blend,relationship,NUM17,NUM14,NUM11,1.93,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"0 columns, 9 pairs"
+salesforce,drive_diagnosis,0,T4_blend,relationship,NUM17,NUM14,NUM11,171.96,same,,{}
+stablerca,drive_diagnosis,0,T4_blend,relationship,NUM17,NUM14,NUM11,0.02,same,,{}
+cdm,drive_diagnosis,0,T4_add,relationship,NUM17,NUM14,NUM11,1.74,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"1 columns, 9 pairs"
+salesforce,drive_diagnosis,0,T4_add,relationship,NUM17,NUM14,NUM11,194.63,relation,NUM17,"{'NUM17': ['NUM14', 'NUM4', 'NUM20', 'NUM44', 'NUM36', 'NUM11']}"
+stablerca,drive_diagnosis,0,T4_add,relationship,NUM17,NUM14,NUM11,0.64,differs,NUM17,{'NUM17': 82.68}
+cdm,drive_diagnosis,0,T5,none,NUM17,NUM14,NUM11,2.55,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"0 columns, 45 pairs"
+salesforce,drive_diagnosis,0,T5,none,NUM17,NUM14,NUM11,390.58,same,,{}
+stablerca,drive_diagnosis,0,T5,none,NUM17,NUM14,NUM11,0.02,same,,{}
+cdm,drive_diagnosis,0,T_mix,mix,NUM17,NUM14,NUM11,2.67,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"10 columns, 42 pairs"
+salesforce,drive_diagnosis,0,T_mix,mix,NUM17,NUM14,NUM11,212.98,relation,NUM14,"{'NUM14': ['NUM17', 'NUM2', 'NUM44', 'NUM36', 'NUM11']}"
+stablerca,drive_diagnosis,0,T_mix,mix,NUM17,NUM14,NUM11,5.16,differs,NUM23+NUM14,"{'NUM14': 1.84, 'NUM17': 1.26, 'NUM4': 1.39, 'NUM20': 1.3, 'NUM2': 1.3, 'NUM44': 1.14, 'NUM23': 2.37, 'NUM36': 1.18, 'NUM22': 1.38}"
+cdm,drive_diagnosis,0,T4_swap,relationship,NUM17,NUM14,NUM11,2.13,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"1 columns, 9 pairs"
+salesforce,drive_diagnosis,0,T4_swap,relationship,NUM17,NUM14,NUM11,165.11,same,,{}
+stablerca,drive_diagnosis,0,T4_swap,relationship,NUM17,NUM14,NUM11,0.03,same,,{}
+cdm,drive_diagnosis,0,T_saturate,region,NUM17,NUM14,NUM11,2.54,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"10 columns, 33 pairs"
+salesforce,drive_diagnosis,0,T_saturate,region,NUM17,NUM14,NUM11,161.78,relation,NUM17+NUM14,"{'NUM17': ['NUM14', 'NUM20', 'NUM44', 'NUM36'], 'NUM14': ['NUM17', 'NUM4', 'NUM20', 'NUM2', 'NUM44', 'NUM36', 'NUM11']}"
+stablerca,drive_diagnosis,0,T_saturate,region,NUM17,NUM14,NUM11,5.1,differs,NUM14+NUM4+NUM36+NUM2+NUM44,"{'NUM14': 12.62, 'NUM17': 0.97, 'NUM4': 4.55, 'NUM20': 1.1, 'NUM2': 2.45, 'NUM44': 1.68, 'NUM23': 1.07, 'NUM36': 2.87, 'NUM22': 1.25}"
+cdm,drive_diagnosis,0,T_form,variation,NUM17,NUM14,NUM11,1.58,relation,NUM14+NUM17+NUM2+NUM20+NUM22+NUM23,"1 columns, 5 pairs"
+salesforce,drive_diagnosis,0,T_form,variation,NUM17,NUM14,NUM11,105.91,relation,NUM17,"{'NUM17': ['NUM14', 'NUM20']}"
+stablerca,drive_diagnosis,0,T_form,variation,NUM17,NUM14,NUM11,0.59,differs,NUM17,{'NUM17': 0.64}
+cdm,drive_diagnosis,0,U_unit,unit,NUM17,NUM14,NUM11,1.76,relation,NUM11+NUM14+NUM17+NUM2+NUM20+NUM22+NUM23+NUM36+NUM4+NUM44,"1 columns, 9 pairs"
+salesforce,drive_diagnosis,0,U_unit,unit,NUM17,NUM14,NUM11,161.9,relation,NUM17,"{'NUM17': ['NUM14', 'NUM20', 'NUM44', 'NUM11']}"
+stablerca,drive_diagnosis,0,U_unit,unit,NUM17,NUM14,NUM11,0.64,differs,NUM17,{'NUM17': 3110.86}
+cdm,flats,0,T1,same,price,size,year,0.16,same,,"0 columns, 0 pairs"
+salesforce,flats,0,T1,same,price,size,year,0.2,same,,{}
+stablerca,flats,0,T1,same,price,size,year,0.02,same,,{}
+cdm,flats,0,T1_small,same,price,size,year,0.2,same,,"0 columns, 0 pairs"
+salesforce,flats,0,T1_small,same,price,size,year,0.19,same,,{}
+stablerca,flats,0,T1_small,same,price,size,year,0.01,same,,{}
+cdm,flats,0,T2,region,price,size,year,0.43,relation,price+rooms+size+year,"3 columns, 3 pairs"
+salesforce,flats,0,T2,region,price,size,year,0.42,relation,size+rooms+price,"{'size': ['price', 'rooms'], 'rooms': ['size', 'price'], 'price': ['size', 'rooms']}"
+stablerca,flats,0,T2,region,price,size,year,1.44,differs,size+price,"{'size': 3.78, 'price': 1.62, 'rooms': 1.16}"
+cdm,flats,0,T2_nolap,region_unverifiable,price,size,year,0.43,relation,price+rooms+size+year,"3 columns, 3 pairs"
+salesforce,flats,0,T2_nolap,region_unverifiable,price,size,year,0.42,relation,size+rooms+price,"{'size': ['price', 'rooms'], 'rooms': ['size', 'price'], 'price': ['size', 'rooms']}"
+stablerca,flats,0,T2_nolap,region_unverifiable,price,size,year,1.13,differs,size+price+rooms,"{'size': 8.05, 'price': 7.58, 'rooms': 5.74}"
+cdm,flats,0,T3_level,variation,price,size,year,0.2,relation,price+rooms+size,"1 columns, 2 pairs"
+salesforce,flats,0,T3_level,variation,price,size,year,0.11,relation,price,{'price': ['size']}
+stablerca,flats,0,T3_level,variation,price,size,year,0.45,differs,price,{'price': 1.45}
+cdm,flats,0,T3_slope,variation,price,size,year,0.3,relation,price+rooms+size,"1 columns, 2 pairs"
+salesforce,flats,0,T3_slope,variation,price,size,year,0.26,relation,price,"{'price': ['size', 'rooms']}"
+stablerca,flats,0,T3_slope,variation,price,size,year,0.46,differs,price,{'price': 1.24}
+cdm,flats,0,T3_flip,variation,price,size,year,0.24,relation,price+rooms+size,"0 columns, 2 pairs"
+salesforce,flats,0,T3_flip,variation,price,size,year,0.13,same,,{}
+stablerca,flats,0,T3_flip,variation,price,size,year,0.01,same,,{}
+cdm,flats,0,T3_weak,variation,price,size,year,0.28,relation,price+rooms+size,"1 columns, 2 pairs"
+salesforce,flats,0,T3_weak,variation,price,size,year,0.16,same,,{}
+stablerca,flats,0,T3_weak,variation,price,size,year,0.01,same,,{}
+cdm,flats,0,T4_blend,relationship,price,size,year,0.22,relation,price+size+year,"0 columns, 2 pairs"
+salesforce,flats,0,T4_blend,relationship,price,size,year,0.14,same,,{}
+stablerca,flats,0,T4_blend,relationship,price,size,year,0.01,same,,{}
+cdm,flats,0,T4_add,relationship,price,size,year,0.2,relation,price+rooms+size+year,"1 columns, 3 pairs"
+salesforce,flats,0,T4_add,relationship,price,size,year,0.25,relation,price,"{'price': ['size', 'year']}"
+stablerca,flats,0,T4_add,relationship,price,size,year,0.48,differs,price,{'price': 1.96}
+cdm,flats,0,T5,none,price,size,year,0.22,relation,price+rooms+size,"0 columns, 3 pairs"
+salesforce,flats,0,T5,none,price,size,year,0.11,same,,{}
+stablerca,flats,0,T5,none,price,size,year,0.01,same,,{}
+cdm,flats,0,T_mix,mix,price,size,year,0.42,relation,price+rooms+size+year,"3 columns, 3 pairs"
+salesforce,flats,0,T_mix,mix,price,size,year,0.21,relation,size+price,"{'size': ['price', 'rooms'], 'price': ['size']}"
+stablerca,flats,0,T_mix,mix,price,size,year,1.39,differs,size,"{'size': 1.64, 'price': 1.21, 'rooms': 1.03}"
+cdm,flats,0,T4_swap,relationship,price,size,year,0.19,relation,price+rooms+size+year,"0 columns, 3 pairs"
+salesforce,flats,0,T4_swap,relationship,price,size,year,0.13,same,,{}
+stablerca,flats,0,T4_swap,relationship,price,size,year,0.01,same,,{}
+cdm,flats,0,T_saturate,region,price,size,year,0.36,relation,price+rooms+size,"3 columns, 1 pairs"
+salesforce,flats,0,T_saturate,region,price,size,year,0.44,relation,size+rooms+price,"{'size': ['price', 'rooms'], 'rooms': ['size', 'price'], 'price': ['size', 'rooms']}"
+stablerca,flats,0,T_saturate,region,price,size,year,1.36,differs,size,"{'size': 7.47, 'price': 0.91, 'rooms': 1.22}"
+cdm,flats,0,T_form,variation,price,size,year,0.21,relation,price+rooms+size,"2 columns, 2 pairs"
+salesforce,flats,0,T_form,variation,price,size,year,0.12,relation,price,{'price': ['size']}
+stablerca,flats,0,T_form,variation,price,size,year,0.48,differs,price,{'price': 0.61}
+cdm,flats,0,U_unit,unit,price,size,year,0.24,values,price,"1 columns, 0 pairs"
+salesforce,flats,0,U_unit,unit,price,size,year,0.13,relation,price,{'price': ['size']}
+stablerca,flats,0,U_unit,unit,price,size,year,0.45,differs,price,{'price': 1405.62}
+cdm,jannis,0,T1,same,V25,V17,V4,1.39,relation,V30+V4,"0 columns, 1 pairs"
+salesforce,jannis,0,T1,same,V25,V17,V4,19.92,same,,{}
+stablerca,jannis,0,T1,same,V25,V17,V4,0.03,same,,{}
+cdm,jannis,0,T1_small,same,V25,V17,V4,1.42,same,,"0 columns, 0 pairs"
+salesforce,jannis,0,T1_small,same,V25,V17,V4,12.19,same,,{}
+stablerca,jannis,0,T1_small,same,V25,V17,V4,0.01,same,,{}
+cdm,jannis,0,T2,region,V25,V17,V4,2.27,relation,V10+V11+V17+V19+V24+V25+V30+V38+V4+V40,"7 columns, 22 pairs"
+salesforce,jannis,0,T2,region,V25,V17,V4,37.44,relation,V17+V25,"{'V17': ['V25', 'V11', 'V19', 'V24'], 'V25': ['V17', 'V19', 'V10', 'V24']}"
+stablerca,jannis,0,T2,region,V25,V17,V4,4.32,differs,V24,"{'V17': 0.23, 'V25': 0.01, 'V11': 1.11, 'V19': 1.39, 'V10': 1.13, 'V24': 1.51, 'V4': 1.01}"
+cdm,jannis,0,T2_nolap,region_unverifiable,V25,V17,V4,3.04,relation,V10+V11+V17+V19+V24+V25+V30+V38+V4+V40,"7 columns, 26 pairs"
+salesforce,jannis,0,T2_nolap,region_unverifiable,V25,V17,V4,37.13,relation,V17+V25,"{'V17': ['V25', 'V11', 'V10', 'V24'], 'V25': ['V17', 'V11', 'V10', 'V24']}"
+stablerca,jannis,0,T2_nolap,region_unverifiable,V25,V17,V4,4.13,differs,V17+V24,"{'V17': 8.25, 'V25': 0.03, 'V11': 0.9, 'V19': 1.35, 'V10': 0.94, 'V24': 1.86, 'V4': 0.98}"
+cdm,jannis,0,T3_level,variation,V25,V17,V4,1.53,relation,V10+V11+V17+V19+V24+V25,"1 columns, 5 pairs"
+salesforce,jannis,0,T3_level,variation,V25,V17,V4,21.18,relation,V25,"{'V25': ['V17', 'V19', 'V10', 'V24', 'V4']}"
+stablerca,jannis,0,T3_level,variation,V25,V17,V4,0.54,differs,V25,{'V25': 1.37}
+cdm,jannis,0,T3_slope,variation,V25,V17,V4,1.27,relation,V10+V11+V17+V19+V24+V25+V30+V38+V4+V40,"1 columns, 9 pairs"
+salesforce,jannis,0,T3_slope,variation,V25,V17,V4,16.52,relation,V25,"{'V25': ['V17', 'V10', 'V24']}"
+stablerca,jannis,0,T3_slope,variation,V25,V17,V4,0.68,differs,V25,{'V25': 1.27}
+cdm,jannis,0,T3_flip,variation,V25,V17,V4,1.35,relation,V10+V11+V17+V19+V24+V25,"0 columns, 5 pairs"
+salesforce,jannis,0,T3_flip,variation,V25,V17,V4,24.53,same,,{}
+stablerca,jannis,0,T3_flip,variation,V25,V17,V4,0.03,same,,{}
+cdm,jannis,0,T3_weak,variation,V25,V17,V4,1.9,relation,V10+V11+V17+V19+V24+V25,"0 columns, 5 pairs"
+salesforce,jannis,0,T3_weak,variation,V25,V17,V4,16.22,same,,{}
+stablerca,jannis,0,T3_weak,variation,V25,V17,V4,0.02,same,,{}
+cdm,jannis,0,T4_blend,relationship,V25,V17,V4,1.32,relation,V10+V11+V17+V19+V24+V25+V4,"0 columns, 6 pairs"
+salesforce,jannis,0,T4_blend,relationship,V25,V17,V4,34.26,same,,{}
+stablerca,jannis,0,T4_blend,relationship,V25,V17,V4,0.02,same,,{}
+cdm,jannis,0,T4_add,relationship,V25,V17,V4,1.49,relation,V10+V11+V17+V19+V24+V25+V30+V4,"1 columns, 7 pairs"
+salesforce,jannis,0,T4_add,relationship,V25,V17,V4,28.42,relation,V25,"{'V25': ['V17', 'V19', 'V10', 'V24', 'V4']}"
+stablerca,jannis,0,T4_add,relationship,V25,V17,V4,0.67,differs,V25,{'V25': 0.35}
+cdm,jannis,0,T5,none,V25,V17,V4,2.04,relation,V10+V11+V17+V19+V24+V25,"0 columns, 15 pairs"
+salesforce,jannis,0,T5,none,V25,V17,V4,39.75,same,,{}
+stablerca,jannis,0,T5,none,V25,V17,V4,0.02,same,,{}
+cdm,jannis,0,T_mix,mix,V25,V17,V4,2.59,relation,V10+V11+V17+V19+V24+V25+V30+V38+V4+V40,"6 columns, 23 pairs"
+salesforce,jannis,0,T_mix,mix,V25,V17,V4,20.74,relation,V17,"{'V17': ['V25', 'V10', 'V24']}"
+stablerca,jannis,0,T_mix,mix,V25,V17,V4,3.4,differs,V17,"{'V17': 0.07, 'V25': 0.01, 'V11': 0.87, 'V19': 1.27, 'V10': 1.03, 'V24': 1.05}"
+cdm,jannis,0,T4_swap,relationship,V25,V17,V4,1.43,relation,V10+V11+V17+V19+V24+V25+V4,"0 columns, 6 pairs"
+salesforce,jannis,0,T4_swap,relationship,V25,V17,V4,13.31,values,V40,{'V40': []}
+stablerca,jannis,0,T4_swap,relationship,V25,V17,V4,0.03,same,,{}
+cdm,jannis,0,T_saturate,region,V25,V17,V4,2.35,relation,V10+V11+V17+V19+V24+V25+V30+V38+V4+V40,"6 columns, 15 pairs"
+salesforce,jannis,0,T_saturate,region,V25,V17,V4,12.01,relation,V17,"{'V17': ['V11', 'V10', 'V24']}"
+stablerca,jannis,0,T_saturate,region,V25,V17,V4,3.68,differs,V17,"{'V17': 0.19, 'V11': 0.87, 'V19': 1.32, 'V10': 1.2, 'V24': 1.36, 'V4': 1.13}"
+cdm,jannis,0,T_form,variation,V25,V17,V4,1.32,relation,V10+V11+V17+V19+V24+V25,"1 columns, 5 pairs"
+salesforce,jannis,0,T_form,variation,V25,V17,V4,12.24,relation,V25,{'V25': ['V17']}
+stablerca,jannis,0,T_form,variation,V25,V17,V4,0.71,differs,V25,{'V25': 0.75}
+cdm,jannis,0,U_unit,unit,V25,V17,V4,1.46,relation,V10+V11+V17+V19+V24+V25+V30+V38+V4+V40,"1 columns, 9 pairs"
+salesforce,jannis,0,U_unit,unit,V25,V17,V4,26.76,relation,V25,"{'V25': ['V17', 'V19', 'V10', 'V24']}"
+stablerca,jannis,0,U_unit,unit,V25,V17,V4,0.63,differs,V25,{'V25': 98.5}
+cdm,mice_protein,0,T1,same,pNR1_N,NR1_N,pELK_N,0.39,same,,"0 columns, 0 pairs"
+salesforce,mice_protein,0,T1,same,pNR1_N,NR1_N,pELK_N,6.54,same,,{}
+stablerca,mice_protein,0,T1,same,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T1_small,same,pNR1_N,NR1_N,pELK_N,0.33,same,,"0 columns, 0 pairs"
+salesforce,mice_protein,0,T1_small,same,pNR1_N,NR1_N,pELK_N,0.77,same,,{}
+stablerca,mice_protein,0,T1_small,same,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T2,region,pNR1_N,NR1_N,pELK_N,0.65,relation,AMPKA_N+BRAF_N+ERBB4_N+NR1_N+RRP1_N+SHH_N+Ubiquitin_N+pAKT_N+pELK_N+pNR1_N,"6 columns, 14 pairs"
+salesforce,mice_protein,0,T2,region,pNR1_N,NR1_N,pELK_N,2.76,relation,NR1_N,{'NR1_N': ['pNR1_N']}
+stablerca,mice_protein,0,T2,region,pNR1_N,NR1_N,pELK_N,1.01,differs,NR1_N+pELK_N+pNR1_N+pAKT_N,"{'NR1_N': 5.25, 'pNR1_N': 2.83, 'pAKT_N': 1.64, 'ERBB4_N': 1.42, 'pELK_N': 3.2, 'AMPKA_N': 0.94}"
+cdm,mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,NR1_N,pELK_N,0.97,relation,AMPKA_N+BRAF_N+ERBB4_N+NR1_N+RRP1_N+SHH_N+Ubiquitin_N+pAKT_N+pELK_N+pNR1_N,"8 columns, 9 pairs"
+salesforce,mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,NR1_N,pELK_N,3.47,relation,NR1_N,"{'NR1_N': ['pNR1_N', 'AMPKA_N']}"
+stablerca,mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,NR1_N,pELK_N,1.25,differs,pNR1_N+NR1_N+pELK_N+ERBB4_N+pAKT_N+AMPKA_N,"{'NR1_N': 9.46, 'pNR1_N': 10.95, 'pAKT_N': 2.18, 'ERBB4_N': 2.68, 'pELK_N': 6.06, 'Ubiquitin_N': 1.11, 'AMPKA_N': 1.64}"
+cdm,mice_protein,0,T3_level,variation,pNR1_N,NR1_N,pELK_N,0.67,same,,"0 columns, 0 pairs"
+salesforce,mice_protein,0,T3_level,variation,pNR1_N,NR1_N,pELK_N,4.54,same,,{}
+stablerca,mice_protein,0,T3_level,variation,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T3_slope,variation,pNR1_N,NR1_N,pELK_N,0.7,same,,"0 columns, 0 pairs"
+salesforce,mice_protein,0,T3_slope,variation,pNR1_N,NR1_N,pELK_N,7.29,same,,{}
+stablerca,mice_protein,0,T3_slope,variation,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T3_flip,variation,pNR1_N,NR1_N,pELK_N,0.67,relation,AMPKA_N+NR1_N+pNR1_N,"0 columns, 2 pairs"
+salesforce,mice_protein,0,T3_flip,variation,pNR1_N,NR1_N,pELK_N,5.21,same,,{}
+stablerca,mice_protein,0,T3_flip,variation,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T3_weak,variation,pNR1_N,NR1_N,pELK_N,0.58,same,,"0 columns, 0 pairs"
+salesforce,mice_protein,0,T3_weak,variation,pNR1_N,NR1_N,pELK_N,4.63,same,,{}
+stablerca,mice_protein,0,T3_weak,variation,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T4_blend,relationship,pNR1_N,NR1_N,pELK_N,0.66,relation,BRAF_N+pNR1_N,"0 columns, 1 pairs"
+salesforce,mice_protein,0,T4_blend,relationship,pNR1_N,NR1_N,pELK_N,10.66,same,,{}
+stablerca,mice_protein,0,T4_blend,relationship,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T4_add,relationship,pNR1_N,NR1_N,pELK_N,0.54,same,,"0 columns, 0 pairs"
+salesforce,mice_protein,0,T4_add,relationship,pNR1_N,NR1_N,pELK_N,6.63,same,,{}
+stablerca,mice_protein,0,T4_add,relationship,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T5,none,pNR1_N,NR1_N,pELK_N,0.71,relation,BRAF_N+NR1_N+Ubiquitin_N+pAKT_N+pELK_N+pNR1_N,"0 columns, 3 pairs"
+salesforce,mice_protein,0,T5,none,pNR1_N,NR1_N,pELK_N,0.27,same,,{}
+stablerca,mice_protein,0,T5,none,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T_mix,mix,pNR1_N,NR1_N,pELK_N,0.63,relation,AMPKA_N+BRAF_N+ERBB4_N+NR1_N+pAKT_N+pELK_N+pNR1_N,"1 columns, 5 pairs"
+salesforce,mice_protein,0,T_mix,mix,pNR1_N,NR1_N,pELK_N,9.31,same,,{}
+stablerca,mice_protein,0,T_mix,mix,pNR1_N,NR1_N,pELK_N,0.36,differs,NR1_N,"{'NR1_N': 0.56, 'pNR1_N': 1.22}"
+cdm,mice_protein,0,T4_swap,relationship,pNR1_N,NR1_N,pELK_N,0.59,relation,pELK_N+pNR1_N,"0 columns, 1 pairs"
+salesforce,mice_protein,0,T4_swap,relationship,pNR1_N,NR1_N,pELK_N,4.17,same,,{}
+stablerca,mice_protein,0,T4_swap,relationship,pNR1_N,NR1_N,pELK_N,0.01,same,,{}
+cdm,mice_protein,0,T_saturate,region,pNR1_N,NR1_N,pELK_N,0.85,relation,AMPKA_N+BRAF_N+ERBB4_N+NR1_N+RRP1_N+SHH_N+pAKT_N+pELK_N+pNR1_N,"6 columns, 9 pairs"
+salesforce,mice_protein,0,T_saturate,region,pNR1_N,NR1_N,pELK_N,3.05,relation,NR1_N,"{'NR1_N': ['pNR1_N', 'pAKT_N', 'AMPKA_N']}"
+stablerca,mice_protein,0,T_saturate,region,pNR1_N,NR1_N,pELK_N,1.19,differs,NR1_N+pELK_N+pAKT_N,"{'NR1_N': 12.59, 'pNR1_N': 0.67, 'pAKT_N': 1.71, 'ERBB4_N': 1.36, 'pELK_N': 2.02, 'Ubiquitin_N': 1.27, 'AMPKA_N': 1.49}"
+cdm,mice_protein,0,T_form,variation,pNR1_N,NR1_N,pELK_N,0.69,relation,NR1_N+pNR1_N,"1 columns, 1 pairs"
+salesforce,mice_protein,0,T_form,variation,pNR1_N,NR1_N,pELK_N,3.83,relation,pNR1_N,{'pNR1_N': ['NR1_N']}
+stablerca,mice_protein,0,T_form,variation,pNR1_N,NR1_N,pELK_N,0.18,differs,pNR1_N,{'pNR1_N': 0.76}
+cdm,mice_protein,0,U_unit,unit,pNR1_N,NR1_N,pELK_N,0.5,relation,NR1_N+RRP1_N+Ubiquitin_N+pELK_N+pNR1_N,"2 columns, 2 pairs"
+salesforce,mice_protein,0,U_unit,unit,pNR1_N,NR1_N,pELK_N,7.78,relation,pNR1_N,"{'pNR1_N': ['NR1_N', 'AMPKA_N']}"
+stablerca,mice_protein,0,U_unit,unit,pNR1_N,NR1_N,pELK_N,0.18,differs,pNR1_N,{'pNR1_N': 34794.84}

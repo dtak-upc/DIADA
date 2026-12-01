@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,drive_diagnosis,0,T1,same,11.14,,NUM14,NUM17,NUM11,score,5.635170470111338
+nts,drive_diagnosis,0,T1_small,same,0.51,,NUM14,NUM17,NUM11,score,8.232496006016685
+nts,drive_diagnosis,0,T2,region,1.03,,NUM14,NUM17,NUM11,score,5.872281301178004
+nts,drive_diagnosis,0,T2_nolap,region_unverifiable,1.12,,NUM14,NUM17,NUM11,score,6.313264564095016
+nts,drive_diagnosis,0,T3_level,variation,1.04,,NUM14,NUM17,NUM11,score,5.675443626765687
+nts,drive_diagnosis,0,T3_slope,variation,1.1,,NUM14,NUM17,NUM11,score,5.758677395270138
+nts,drive_diagnosis,0,T3_flip,variation,1.04,,NUM14,NUM17,NUM11,score,5.651896923049483
+nts,drive_diagnosis,0,T3_weak,variation,0.96,,NUM14,NUM17,NUM11,score,5.629800880170022
+nts,drive_diagnosis,0,T4_blend,relationship,0.98,,NUM14,NUM17,NUM11,score,5.603445826507293
+nts,drive_diagnosis,0,T4_add,relationship,0.92,,NUM14,NUM17,NUM11,score,5.788758742659689
+nts,drive_diagnosis,0,T5,none,0.93,,NUM14,NUM17,NUM11,score,5.669529904750046
+nts,drive_diagnosis,0,T_mix,mix,0.93,,NUM14,NUM17,NUM11,score,5.276759619036629
+nts,drive_diagnosis,0,T4_swap,relationship,1.13,,NUM14,NUM17,NUM11,score,5.607301528530687
+nts,drive_diagnosis,0,T_saturate,region,0.92,,NUM14,NUM17,NUM11,score,5.316633358274286
+nts,drive_diagnosis,0,T_form,variation,0.92,,NUM14,NUM17,NUM11,score,4.905074460121526
+nts,drive_diagnosis,0,U_unit,unit,0.92,,NUM14,NUM17,NUM11,score,5.830704139311993

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+mmd,covertype,0,T1,same,15.13,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+mmd,covertype,0,T1_small,same,5.79,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+mmd,covertype,0,T2,region,12.75,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T2_nolap,region_unverifiable,14.34,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T3_level,variation,13.48,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T3_slope,variation,12.81,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T3_flip,variation,12.52,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T3_weak,variation,13.28,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,same
+mmd,covertype,0,T4_blend,relationship,12.41,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T4_add,relationship,12.55,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T5,none,12.6,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T_mix,mix,12.51,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T4_swap,relationship,13.92,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T_saturate,region,13.17,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,T_form,variation,12.61,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs
+mmd,covertype,0,U_unit,unit,13.27,,Hillshade_3pm,Hillshade_9am,Horizontal_Distance_To_Hydrology,differs

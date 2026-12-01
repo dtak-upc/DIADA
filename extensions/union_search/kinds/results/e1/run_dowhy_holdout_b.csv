@@ -1,0 +1,33 @@
+method,setting,source,case,base,seed,candidate,truth,y,nodes,seconds,answer,columns
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T1,same,ParticleID_15,,100.45,same,
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T1_small,same,ParticleID_15,,1.94,same,
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T2,region,ParticleID_15,,56.8,relation,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,,57.61,relation,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_10+ParticleID_36+ParticleID_3+ParticleID_1+ParticleID_19+ParticleID_22
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T3_level,variation,ParticleID_15,,59.47,relation,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T3_slope,variation,ParticleID_15,,51.67,relation,ParticleID_16+ParticleID_15+ParticleID_23+ParticleID_3+ParticleID_1+ParticleID_2
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T3_flip,variation,ParticleID_15,,50.32,relation,ParticleID_16+ParticleID_3+ParticleID_1+ParticleID_2+ParticleID_22
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T3_weak,variation,ParticleID_15,,49.37,relation,ParticleID_16+ParticleID_10+ParticleID_1
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T4_blend,relationship,ParticleID_15,,57.57,relation,ParticleID_16+ParticleID_10+ParticleID_3+ParticleID_1+ParticleID_19
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T4_add,relationship,ParticleID_15,,57.35,relation,ParticleID_16+ParticleID_15+ParticleID_3+ParticleID_1+ParticleID_22
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T5,none,ParticleID_15,,56.08,relation,ParticleID_23+ParticleID_22
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T_mix,mix,ParticleID_15,,43.62,relation,ParticleID_16+ParticleID_10+ParticleID_3+ParticleID_1+ParticleID_19
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T4_swap,relationship,ParticleID_15,,49.73,relation,ParticleID_16+ParticleID_15
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T_saturate,region,ParticleID_15,,50.52,relation,ParticleID_16+ParticleID_23+ParticleID_36+ParticleID_1+ParticleID_19+ParticleID_22
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,T_form,variation,ParticleID_15,,57.45,relation,ParticleID_15
+dowhy,learned graph,holdout,miniboone_0,miniboone,0,U_unit,unit,ParticleID_15,,45.09,relation,ParticleID_16+ParticleID_15+ParticleID_3+ParticleID_1+ParticleID_22
+dowhy,learned graph,holdout,students_0,students,0,T1,same,Curricular units 2nd sem (grade),,26.67,same,
+dowhy,learned graph,holdout,students_0,students,0,T1_small,same,Curricular units 2nd sem (grade),,0.23,same,
+dowhy,learned graph,holdout,students_0,students,0,T2,region,Curricular units 2nd sem (grade),,38.82,relation,Curricular units 1st sem (grade)+Admission grade+GDP+Application mode+Inflation rate
+dowhy,learned graph,holdout,students_0,students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),,38.67,relation,Curricular units 1st sem (grade)+Admission grade+GDP+Application mode+Inflation rate
+dowhy,learned graph,holdout,students_0,students,0,T3_level,variation,Curricular units 2nd sem (grade),,32.2,relation,Curricular units 2nd sem (grade)
+dowhy,learned graph,holdout,students_0,students,0,T3_slope,variation,Curricular units 2nd sem (grade),,38.04,relation,Curricular units 2nd sem (grade)+Father's occupation
+dowhy,learned graph,holdout,students_0,students,0,T3_flip,variation,Curricular units 2nd sem (grade),,26.88,relation,Curricular units 1st sem (grade)
+dowhy,learned graph,holdout,students_0,students,0,T3_weak,variation,Curricular units 2nd sem (grade),,32.61,relation,Curricular units 2nd sem (grade)
+dowhy,learned graph,holdout,students_0,students,0,T4_blend,relationship,Curricular units 2nd sem (grade),,39.9,relation,Curricular units 2nd sem (grade)
+dowhy,learned graph,holdout,students_0,students,0,T4_add,relationship,Curricular units 2nd sem (grade),,35.64,relation,Curricular units 2nd sem (grade)
+dowhy,learned graph,holdout,students_0,students,0,T5,none,Curricular units 2nd sem (grade),,28.59,relation,Curricular units 2nd sem (grade)
+dowhy,learned graph,holdout,students_0,students,0,T_mix,mix,Curricular units 2nd sem (grade),,28.5,values,Curricular units 1st sem (grade)
+dowhy,learned graph,holdout,students_0,students,0,T4_swap,relationship,Curricular units 2nd sem (grade),,35.58,relation,Curricular units 1st sem (grade)+Father's occupation
+dowhy,learned graph,holdout,students_0,students,0,T_saturate,region,Curricular units 2nd sem (grade),,27.83,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)+Curricular units 2nd sem (credited)+Father's occupation+Admission grade+GDP+Application mode+Inflation rate
+dowhy,learned graph,holdout,students_0,students,0,T_form,variation,Curricular units 2nd sem (grade),,35.44,relation,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+dowhy,learned graph,holdout,students_0,students,0,U_unit,unit,Curricular units 2nd sem (grade),,34.92,values,Curricular units 2nd sem (grade)

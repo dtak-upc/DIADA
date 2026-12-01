@@ -1,0 +1,23 @@
+{
+ "offline_s": 2.81298909799807,
+ "online_s": 302.92136781500085,
+ "materialize_s": 0.0,
+ "plan": [
+  "lat",
+  "long",
+  "grade"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": -0.458266319378251,
+  "join_paths": 1
+ },
+ "n_added": 3,
+ "added_columns": [
+  "lat",
+  "long",
+  "grade"
+ ]
+}

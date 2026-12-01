@@ -1,0 +1,24 @@
+{
+ "offline_s": 4.760588369999823,
+ "online_s": 15.221900580000238,
+ "runtime_s": 13.952860971000064,
+ "plan": [
+  "avocado_sales.csv.4770_min",
+  "avocado_sales.csv.month_min",
+  "avocado_sales.csv.year_min"
+ ],
+ "settings": {
+  "top_k": 20,
+  "budget_seconds": 300.0,
+  "n_jobs": 12,
+  "params": {
+   "n_hops": 1
+  }
+ },
+ "n_added": 3,
+ "added_columns": [
+  "avocado_sales.csv.4770_min",
+  "avocado_sales.csv.month_min",
+  "avocado_sales.csv.year_min"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "offline_s": 0.0,
+ "discovery_s": 0.0,
+ "materialize_s": 0.4245565860001079,
+ "label_s": 0.1037492219984415,
+ "compose_s": 0.03886968400183832,
+ "online_s": 0.5671754920003877,
+ "edges": 277,
+ "input_columns": 32,
+ "max_size": 2,
+ "target_neighbours": [
+  "table_2_11.V1",
+  "table_2_12.V5",
+  "table_2_6.V15",
+  "table_2_7.V27",
+  "table_2_7.V32",
+  "table_2_8.V6",
+  "table_2_9.V2",
+  "table_2_9.V31",
+  "table_3_13.V28",
+  "table_3_13.V8",
+  "table_3_14.V29",
+  "table_3_15.V14"
+ ],
+ "freyja_joins": 15,
+ "n_added": 12,
+ "added_columns": [
+  "table_2_11.V1",
+  "table_2_12.V5",
+  "table_2_6.V15",
+  "table_2_7.V27",
+  "table_2_7.V32",
+  "table_2_8.V6",
+  "table_2_9.V2",
+  "table_2_9.V31",
+  "table_3_13.V28",
+  "table_3_13.V8",
+  "table_3_14.V29",
+  "table_3_15.V14"
+ ]
+}

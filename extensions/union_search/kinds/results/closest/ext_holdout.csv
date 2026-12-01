@@ -1,0 +1,305 @@
+method,base,seed,candidate,truth,y,x,w,seconds,answer,columns,detail
+dowhy,cadrift_none,0,t,none,y,x1,,98.23,relation,x2+x5+x8,attribution of the change in mean of y: largest x2 = -0.0264
+transport,cadrift_none,0,t,none,y,x1,,1.13,differs,x1+x2,x1 moves on average -0.0174 (share of movement 15%); x2 moves on average -0.0523 (share of movement 14%)
+dowhy,cadrift_none,1,t,none,y,x6,,8.89,values,x8+x6,attribution of the change in mean of y: largest x6 = 0
+transport,cadrift_none,1,t,none,y,x6,,0.77,differs,x4+x8,x4 moves on average +0.288 (share of movement 17%); x8 moves on average +0.0696 (share of movement 13%)
+dowhy,cadrift_none,10,t,none,y,x2,,8.47,values,x5,attribution of the change in mean of y: largest x5 = 1.41
+transport,cadrift_none,10,t,none,y,x2,,0.98,same,,x3 moves on average -0.126 (share of movement 15%); y moves on average +0.268 (share of movement 12%)
+dowhy,cadrift_none,11,t,none,y,x0,,36.74,values,x0+x3,attribution of the change in mean of y: largest x5 = 0.0624
+transport,cadrift_none,11,t,none,y,x0,,0.7,differs,x3+x9,x3 moves on average -0.125 (share of movement 14%); x9 moves on average +0.011 (share of movement 13%)
+dowhy,cadrift_none,12,t,none,y,x2,,8.76,same,,attribution of the change in mean of y: largest y = 2.13
+transport,cadrift_none,12,t,none,y,x2,,1.04,same,,x2 moves on average -0.0041 (share of movement 19%); x1 moves on average +0.00604 (share of movement 13%)
+dowhy,cadrift_none,13,t,none,y,x6,,37.69,relation,x3+x6,attribution of the change in mean of y: largest x1 = 0
+transport,cadrift_none,13,t,none,y,x6,,1.0,same,,x8 moves on average +0.0806 (share of movement 19%); x6 moves on average +0.0203 (share of movement 18%)
+dowhy,cadrift_none,15,t,none,y,x2,,17.89,same,,attribution of the change in mean of y: largest x2 = 0
+transport,cadrift_none,15,t,none,y,x2,,0.95,differs,x7+y,x7 moves on average +0.232 (share of movement 13%); y moves on average -0.29 (share of movement 13%)
+dowhy,cadrift_none,16,t,none,y,x3,,8.54,values,x8,attribution of the change in mean of y: largest x8 = 1.02
+transport,cadrift_none,16,t,none,y,x3,,1.07,differs,x7+x8,x7 moves on average -0.05 (share of movement 15%); x8 moves on average -0.191 (share of movement 13%)
+dowhy,cadrift_none,17,t,none,y,x0,,8.68,values,x0,attribution of the change in mean of y: largest y = 1.49
+transport,cadrift_none,17,t,none,y,x0,,1.05,differs,y+x0,y moves on average -0.266 (share of movement 15%); x0 moves on average -0.126 (share of movement 12%)
+dowhy,cadrift_none,19,t,none,y,x5,,8.85,same,,attribution of the change in mean of y: largest y = 2.48
+transport,cadrift_none,19,t,none,y,x5,,0.93,same,,x5 moves on average +0.0207 (share of movement 21%); x4 moves on average -0.00998 (share of movement 19%)
+dowhy,cadrift_none,3,t,none,y,x1,,8.46,values,x1,attribution of the change in mean of y: largest x1 = 1.07
+transport,cadrift_none,3,t,none,y,x1,,1.13,differs,x2+x4,x2 moves on average -0.0645 (share of movement 14%); x4 moves on average +0.0325 (share of movement 13%)
+dowhy,cadrift_none,4,t,none,y,x2,,36.69,values,x2+x5,attribution of the change in mean of y: largest y = 0.227
+transport,cadrift_none,4,t,none,y,x2,,0.97,differs,x5+x9,x5 moves on average -0.156 (share of movement 18%); x9 moves on average +0.052 (share of movement 13%)
+dowhy,cadrift_none,5,t,none,y,x2,,8.9,values,x7,attribution of the change in mean of y: largest x7 = 1.06
+transport,cadrift_none,5,t,none,y,x2,,0.96,same,,x7 moves on average +0.0828 (share of movement 14%); x4 moves on average +0.0136 (share of movement 14%)
+dowhy,cadrift_none,6,t,none,y,x3,,17.67,values,x5+x3,attribution of the change in mean of y: largest x5 = 0.216
+transport,cadrift_none,6,t,none,y,x3,,1.14,same,,x4 moves on average +0.0836 (share of movement 19%); x8 moves on average +0.079 (share of movement 16%)
+dowhy,cadrift_real,0,t,real,y,x1,,41.94,relation,x1+x2+x4+y+x8+x9,attribution of the change in mean of y: largest y = 1.69
+transport,cadrift_real,0,t,real,y,x1,,1.12,differs,x4+y,x4 moves on average +3.47 (share of movement 45%); y moves on average -0.83 (share of movement 22%)
+dowhy,cadrift_real,1,t,real,y,x6,,9.33,values,x8,attribution of the change in mean of y: largest x6 = 0.0278
+transport,cadrift_real,1,t,real,y,x6,,0.97,differs,x1+x8,x1 moves on average -2.85 (share of movement 72%); x8 moves on average +0.0423 (share of movement 5%)
+dowhy,cadrift_real,10,t,real,y,x2,,8.72,values,x5,attribution of the change in mean of y: largest y = 1.45
+transport,cadrift_real,10,t,real,y,x2,,0.92,same,,x3 moves on average -0.173 (share of movement 19%); y moves on average +0.396 (share of movement 17%)
+dowhy,cadrift_real,11,t,real,y,x0,,39.65,relation,x0+x1+x2+x3,attribution of the change in mean of y: largest x1 = 0.49
+transport,cadrift_real,11,t,real,y,x0,,0.93,differs,x1+x8,x1 moves on average +0.999 (share of movement 38%); x8 moves on average +0.755 (share of movement 31%)
+dowhy,cadrift_real,12,t,real,y,x2,,8.5,values,x5,attribution of the change in mean of y: largest y = 2.13
+transport,cadrift_real,12,t,real,y,x2,,1.02,differs,x6+x1,x6 moves on average +0.302 (share of movement 34%); x1 moves on average -0.198 (share of movement 27%)
+dowhy,cadrift_real,13,t,real,y,x6,,34.34,relation,x2+x6+x7+x8,attribution of the change in mean of y: largest x1 = 0
+transport,cadrift_real,13,t,real,y,x6,,0.8,differs,x2+x8,x2 moves on average +1.8 (share of movement 69%); x8 moves on average +0.307 (share of movement 8%)
+dowhy,cadrift_real,15,t,real,y,x2,,17.74,values,x5+x2,attribution of the change in mean of y: largest x2 = 0
+transport,cadrift_real,15,t,real,y,x2,,0.66,differs,x1+x9,x1 moves on average +1.11 (share of movement 55%); x9 moves on average -0.0173 (share of movement 9%)
+dowhy,cadrift_real,16,t,real,y,x3,,8.4,values,x8,attribution of the change in mean of y: largest x8 = 1.66
+transport,cadrift_real,16,t,real,y,x3,,0.97,differs,x4+x1,x4 moves on average +0.226 (share of movement 23%); x1 moves on average -0.078 (share of movement 14%)
+dowhy,cadrift_real,17,t,real,y,x0,,8.65,values,x0,attribution of the change in mean of y: largest y = 1.85
+transport,cadrift_real,17,t,real,y,x0,,0.91,differs,x9+x0,x9 moves on average +0.803 (share of movement 67%); x0 moves on average -0.075 (share of movement 4%)
+dowhy,cadrift_real,19,t,real,y,x5,,8.73,same,,attribution of the change in mean of y: largest x9 = 1.92
+transport,cadrift_real,19,t,real,y,x5,,0.76,differs,x8+x5,x8 moves on average +3.93 (share of movement 77%); x5 moves on average +0.0117 (share of movement 4%)
+dowhy,cadrift_real,3,t,real,y,x1,,8.35,values,x1,attribution of the change in mean of y: largest x1 = 1.02
+transport,cadrift_real,3,t,real,y,x1,,1.03,differs,x7+x1,x7 moves on average -0.119 (share of movement 27%); x1 moves on average -0.106 (share of movement 10%)
+dowhy,cadrift_real,4,t,real,y,x2,,37.03,same,,attribution of the change in mean of y: largest x5 = 0.163
+transport,cadrift_real,4,t,real,y,x2,,0.88,same,,x7 moves on average -0.0355 (share of movement 14%); x4 moves on average -0.05 (share of movement 14%)
+dowhy,cadrift_real,5,t,real,y,x2,,8.82,values,x7,attribution of the change in mean of y: largest x7 = 0.932
+transport,cadrift_real,5,t,real,y,x2,,1.0,differs,x6+x8,x6 moves on average +0.494 (share of movement 21%); x8 moves on average +0.145 (share of movement 13%)
+dowhy,cadrift_real,6,t,real,y,x3,,17.52,relation,y+x2+x5+x3,attribution of the change in mean of y: largest y = 0.815
+transport,cadrift_real,6,t,real,y,x3,,0.89,differs,x2+y,x2 moves on average +1.52 (share of movement 61%); y moves on average -0.036 (share of movement 7%)
+dowhy,cadrift_severe,0,t,severe,y,x1,,38.93,relation,x1+x2+y+x8,attribution of the change in mean of y: largest x7 = -0.0344
+transport,cadrift_severe,0,t,severe,y,x1,,0.72,differs,x3+x1,x3 moves on average +0.102 (share of movement 12%); x1 moves on average +0.022 (share of movement 11%)
+dowhy,cadrift_severe,1,t,severe,y,x6,,8.57,values,x8+x6,attribution of the change in mean of y: largest x6 = 0.0586
+transport,cadrift_severe,1,t,severe,y,x6,,0.71,differs,x4+x8,x4 moves on average +0.342 (share of movement 17%); x8 moves on average +0.0677 (share of movement 13%)
+dowhy,cadrift_severe,10,t,severe,y,x2,,7.7,values,x5,attribution of the change in mean of y: largest x5 = 1.74
+transport,cadrift_severe,10,t,severe,y,x2,,0.77,same,,x3 moves on average +0.0371 (share of movement 15%); x5 moves on average +0.0526 (share of movement 13%)
+dowhy,cadrift_severe,11,t,severe,y,x0,,36.32,values,x0+x2+x3,attribution of the change in mean of y: largest x3 = 0.0937
+transport,cadrift_severe,11,t,severe,y,x0,,1.02,differs,x9+x3,x9 moves on average +0.0213 (share of movement 14%); x3 moves on average +0.0753 (share of movement 12%)
+dowhy,cadrift_severe,12,t,severe,y,x2,,9.17,relation,y,attribution of the change in mean of y: largest y = 8.07
+transport,cadrift_severe,12,t,severe,y,x2,,1.0,differs,y+x6,y moves on average +0.436 (share of movement 21%); x6 moves on average +0.0893 (share of movement 13%)
+dowhy,cadrift_severe,13,t,severe,y,x6,,34.18,values,x7+x8,attribution of the change in mean of y: largest x1 = 0
+transport,cadrift_severe,13,t,severe,y,x6,,0.85,differs,x8+x7,x8 moves on average +0.288 (share of movement 25%); x7 moves on average -0.0978 (share of movement 17%)
+dowhy,cadrift_severe,15,t,severe,y,x2,,17.63,values,x5+x2,attribution of the change in mean of y: largest x2 = 0
+transport,cadrift_severe,15,t,severe,y,x2,,0.92,differs,x7+y,x7 moves on average +0.32 (share of movement 13%); y moves on average -0.4 (share of movement 13%)
+dowhy,cadrift_severe,16,t,severe,y,x3,,8.35,relation,x8+y,attribution of the change in mean of y: largest y = 0.621
+transport,cadrift_severe,16,t,severe,y,x3,,0.97,differs,x4+y,x4 moves on average -0.832 (share of movement 22%); y moves on average -0.866 (share of movement 19%)
+dowhy,cadrift_severe,17,t,severe,y,x0,,8.35,relation,x0+y,attribution of the change in mean of y: largest y = 0.716
+transport,cadrift_severe,17,t,severe,y,x0,,0.69,same,,x0 moves on average -0.0801 (share of movement 13%); x2 moves on average +0.0802 (share of movement 12%)
+dowhy,cadrift_severe,19,t,severe,y,x5,,8.2,relation,y,attribution of the change in mean of y: largest y = 2.43
+transport,cadrift_severe,19,t,severe,y,x5,,0.82,differs,x9+x6,x9 moves on average +0.0354 (share of movement 26%); x6 moves on average +0.17 (share of movement 22%)
+dowhy,cadrift_severe,3,t,severe,y,x1,,8.07,relation,y,attribution of the change in mean of y: largest y = 0.84
+transport,cadrift_severe,3,t,severe,y,x1,,0.85,differs,x1+x4,x1 moves on average -0.0616 (share of movement 14%); x4 moves on average +0.0291 (share of movement 12%)
+dowhy,cadrift_severe,4,t,severe,y,x2,,34.25,values,x2,attribution of the change in mean of y: largest x0 = 0.171
+transport,cadrift_severe,4,t,severe,y,x2,,0.78,same,,x6 moves on average +0.012 (share of movement 63%); y moves on average +0.096 (share of movement 5%)
+dowhy,cadrift_severe,5,t,severe,y,x2,,8.13,relation,x7+y,attribution of the change in mean of y: largest y = 1.65
+transport,cadrift_severe,5,t,severe,y,x2,,0.71,differs,x7+y,x7 moves on average +0.0807 (share of movement 13%); y moves on average +0.392 (share of movement 11%)
+dowhy,cadrift_severe,6,t,severe,y,x3,,16.83,relation,y+x5+x3,attribution of the change in mean of y: largest y = 2.46
+transport,cadrift_severe,6,t,severe,y,x3,,0.75,differs,y+x3,y moves on average +0.798 (share of movement 57%); x3 moves on average -0.0904 (share of movement 8%)
+dowhy,cadrift_virtual,0,t,virtual,y,x1,,37.48,values,x2+x8+x9,attribution of the change in mean of y: largest x7 = 0.0132
+transport,cadrift_virtual,0,t,virtual,y,x1,,0.72,differs,x2+x7,x2 moves on average +1.49 (share of movement 49%); x7 moves on average -0.16 (share of movement 13%)
+dowhy,cadrift_virtual,1,t,virtual,y,x6,,8.52,relation,x8+x6+y,attribution of the change in mean of y: largest y = 1.29
+transport,cadrift_virtual,1,t,virtual,y,x6,,0.73,differs,x8+x3,x8 moves on average -1.46 (share of movement 38%); x3 moves on average -1.16 (share of movement 29%)
+dowhy,cadrift_virtual,10,t,virtual,y,x2,,7.81,values,x5,attribution of the change in mean of y: largest x5 = 7.87
+transport,cadrift_virtual,10,t,virtual,y,x2,,0.75,differs,x5+y,x5 moves on average -0.944 (share of movement 20%); y moves on average -1.85 (share of movement 17%)
+dowhy,cadrift_virtual,11,t,virtual,y,x0,,35.94,values,x0+x3,attribution of the change in mean of y: largest x0 = 0.921
+transport,cadrift_virtual,11,t,virtual,y,x0,,0.65,differs,x0+x6,x0 moves on average +1.51 (share of movement 22%); x6 moves on average +0.576 (share of movement 20%)
+dowhy,cadrift_virtual,12,t,virtual,y,x2,,7.73,same,,attribution of the change in mean of y: largest x5 = 2.5
+transport,cadrift_virtual,12,t,virtual,y,x2,,0.7,differs,x2+x3,x2 moves on average +0.459 (share of movement 30%); x3 moves on average +0.0174 (share of movement 14%)
+dowhy,cadrift_virtual,13,t,virtual,y,x6,,30.72,values,x7+x8,attribution of the change in mean of y: largest x1 = 0
+transport,cadrift_virtual,13,t,virtual,y,x6,,0.61,differs,x8+x9,x8 moves on average -3.3 (share of movement 74%); x9 moves on average -0.1 (share of movement 9%)
+dowhy,cadrift_virtual,15,t,virtual,y,x2,,15.81,values,x5+x2,attribution of the change in mean of y: largest x2 = 0
+transport,cadrift_virtual,15,t,virtual,y,x2,,0.81,differs,x5+x9,x5 moves on average +1 (share of movement 25%); x9 moves on average -0.486 (share of movement 19%)
+dowhy,cadrift_virtual,16,t,virtual,y,x3,,7.89,values,x8,attribution of the change in mean of y: largest x8 = 5.89
+transport,cadrift_virtual,16,t,virtual,y,x3,,0.95,differs,x8+x9,x8 moves on average -9.85 (share of movement 15%); x9 moves on average -5.45 (share of movement 15%)
+dowhy,cadrift_virtual,17,t,virtual,y,x0,,8.0,values,x0,attribution of the change in mean of y: largest y = 2.46
+transport,cadrift_virtual,17,t,virtual,y,x0,,0.66,differs,x7+x3,x7 moves on average -7.26 (share of movement 22%); x3 moves on average +2.41 (share of movement 21%)
+dowhy,cadrift_virtual,19,t,virtual,y,x5,,7.99,values,x9,attribution of the change in mean of y: largest x9 = 2.65
+transport,cadrift_virtual,19,t,virtual,y,x5,,0.73,differs,x9+x3,x9 moves on average +1.56 (share of movement 25%); x3 moves on average +1.07 (share of movement 20%)
+dowhy,cadrift_virtual,3,t,virtual,y,x1,,7.92,values,x1,attribution of the change in mean of y: largest x1 = 1.72
+transport,cadrift_virtual,3,t,virtual,y,x1,,0.84,differs,x4+x1,x4 moves on average +10.8 (share of movement 63%); x1 moves on average -0.0855 (share of movement 6%)
+dowhy,cadrift_virtual,4,t,virtual,y,x2,,33.81,values,x2+x5,attribution of the change in mean of y: largest x9 = 0.196
+transport,cadrift_virtual,4,t,virtual,y,x2,,0.65,differs,x2+x4,x2 moves on average +0.454 (share of movement 28%); x4 moves on average -0.532 (share of movement 20%)
+dowhy,cadrift_virtual,5,t,virtual,y,x2,,7.71,relation,x7+y,attribution of the change in mean of y: largest y = 4.46
+transport,cadrift_virtual,5,t,virtual,y,x2,,0.81,differs,x7+y,x7 moves on average -0.904 (share of movement 39%); y moves on average -0.04 (share of movement 22%)
+dowhy,cadrift_virtual,6,t,virtual,y,x3,,16.31,relation,y+x5+x3,attribution of the change in mean of y: largest y = 4.72
+transport,cadrift_virtual,6,t,virtual,y,x3,,0.73,differs,x5+x2,x5 moves on average -5.94 (share of movement 36%); x2 moves on average +0.706 (share of movement 33%)
+dowhy,drive_diagnosis,0,T1,same,NUM17,NUM14,NUM11,95.74,same,,attribution of the change in mean of NUM17: largest NUM23 = 0.0578
+transport,drive_diagnosis,0,T1,same,NUM17,NUM14,NUM11,0.65,same,,NUM4 moves on average +3.15e-07 (share of movement 54%); NUM11 moves on average -0.00681 (share of movement 11%)
+dowhy,drive_diagnosis,0,T1_small,same,NUM17,NUM14,NUM11,32.0,same,,attribution of the change in mean of NUM17: largest NUM4 = 0.0136
+transport,drive_diagnosis,0,T1_small,same,NUM17,NUM14,NUM11,0.39,same,,NUM11 moves on average -0.00735 (share of movement 17%); NUM4 moves on average +7.41e-07 (share of movement 14%)
+dowhy,drive_diagnosis,0,T2,region,NUM17,NUM14,NUM11,95.71,relation,NUM14+NUM11,attribution of the change in mean of NUM17: largest NUM14 = 2.6
+transport,drive_diagnosis,0,T2,region,NUM17,NUM14,NUM11,0.81,differs,NUM14+NUM17,NUM14 moves on average +0.000771 (share of movement 25%); NUM17 moves on average +0.000743 (share of movement 24%)
+dowhy,drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,NUM14,NUM11,97.14,relation,NUM14+NUM17+NUM20+NUM36+NUM22+NUM11,attribution of the change in mean of NUM17: largest NUM17 = 1.8
+transport,drive_diagnosis,0,T2_nolap,region_unverifiable,NUM17,NUM14,NUM11,0.72,differs,NUM17+NUM14,NUM17 moves on average +0.000838 (share of movement 22%); NUM14 moves on average +0.000921 (share of movement 22%)
+dowhy,drive_diagnosis,0,T3_level,variation,NUM17,NUM14,NUM11,93.99,relation,NUM17,attribution of the change in mean of NUM17: largest NUM17 = 1.27
+transport,drive_diagnosis,0,T3_level,variation,NUM17,NUM14,NUM11,0.65,differs,NUM17+NUM2,NUM17 moves on average +0.000332 (share of movement 31%); NUM2 moves on average -1.29e-06 (share of movement 13%)
+dowhy,drive_diagnosis,0,T3_slope,variation,NUM17,NUM14,NUM11,94.49,relation,NUM17,attribution of the change in mean of NUM17: largest NUM17 = 0.704
+transport,drive_diagnosis,0,T3_slope,variation,NUM17,NUM14,NUM11,0.66,same,,NUM17 moves on average +7.13e-05 (share of movement 17%); NUM2 moves on average -2.32e-06 (share of movement 15%)
+dowhy,drive_diagnosis,0,T3_flip,variation,NUM17,NUM14,NUM11,95.18,relation,NUM17,attribution of the change in mean of NUM17: largest NUM17 = 0.0401
+transport,drive_diagnosis,0,T3_flip,variation,NUM17,NUM14,NUM11,0.96,differs,NUM17+NUM14,NUM17 moves on average +2.74e-05 (share of movement 64%); NUM14 moves on average +1.3e-05 (share of movement 8%)
+dowhy,drive_diagnosis,0,T3_weak,variation,NUM17,NUM14,NUM11,93.69,relation,NUM17,attribution of the change in mean of NUM17: largest NUM17 = 0.154
+transport,drive_diagnosis,0,T3_weak,variation,NUM17,NUM14,NUM11,0.63,differs,NUM17+NUM4,NUM17 moves on average +3.58e-05 (share of movement 24%); NUM4 moves on average +9.27e-07 (share of movement 14%)
+dowhy,drive_diagnosis,0,T4_blend,relationship,NUM17,NUM14,NUM11,93.48,relation,NUM17+NUM20,attribution of the change in mean of NUM17: largest NUM17 = 0.0592
+transport,drive_diagnosis,0,T4_blend,relationship,NUM17,NUM14,NUM11,0.71,differs,NUM17+NUM36,NUM17 moves on average +1.5e-05 (share of movement 24%); NUM36 moves on average +0.000428 (share of movement 14%)
+dowhy,drive_diagnosis,0,T4_add,relationship,NUM17,NUM14,NUM11,94.84,relation,NUM17,attribution of the change in mean of NUM17: largest NUM17 = 0.664
+transport,drive_diagnosis,0,T4_add,relationship,NUM17,NUM14,NUM11,0.63,differs,NUM17+NUM2,NUM17 moves on average +0.000135 (share of movement 46%); NUM2 moves on average -9.8e-07 (share of movement 10%)
+dowhy,drive_diagnosis,0,T5,none,NUM17,NUM14,NUM11,95.97,relation,NUM17+NUM2+NUM44+NUM23+NUM22,attribution of the change in mean of NUM17: largest NUM17 = 0.121
+transport,drive_diagnosis,0,T5,none,NUM17,NUM14,NUM11,0.9,differs,NUM23+NUM22,NUM23 moves on average +0.00616 (share of movement 15%); NUM22 moves on average +0.0342 (share of movement 14%)
+dowhy,drive_diagnosis,0,T_mix,mix,NUM17,NUM14,NUM11,95.69,values,NUM14,attribution of the change in mean of NUM17: largest NUM14 = 0.742
+transport,drive_diagnosis,0,T_mix,mix,NUM17,NUM14,NUM11,0.7,differs,NUM14+NUM17,NUM14 moves on average +0.0004 (share of movement 30%); NUM17 moves on average +0.000411 (share of movement 26%)
+dowhy,drive_diagnosis,0,T4_swap,relationship,NUM17,NUM14,NUM11,95.6,relation,NUM17,attribution of the change in mean of NUM17: largest NUM17 = 0.128
+transport,drive_diagnosis,0,T4_swap,relationship,NUM17,NUM14,NUM11,0.96,differs,NUM17+NUM4,NUM17 moves on average +3.66e-05 (share of movement 45%); NUM4 moves on average +5.42e-07 (share of movement 10%)
+dowhy,drive_diagnosis,0,T_saturate,region,NUM17,NUM14,NUM11,95.42,relation,NUM14+NUM17+NUM11,attribution of the change in mean of NUM17: largest NUM14 = 1.94
+transport,drive_diagnosis,0,T_saturate,region,NUM17,NUM14,NUM11,0.7,differs,NUM17+NUM14,NUM17 moves on average +0.000432 (share of movement 25%); NUM14 moves on average +0.000785 (share of movement 20%)
+dowhy,drive_diagnosis,0,T_form,variation,NUM17,NUM14,NUM11,95.08,relation,NUM17,attribution of the change in mean of NUM17: largest NUM17 = 0.366
+transport,drive_diagnosis,0,T_form,variation,NUM17,NUM14,NUM11,0.87,same,,NUM17 moves on average -2.57e-05 (share of movement 26%); NUM2 moves on average -2.28e-06 (share of movement 13%)
+dowhy,drive_diagnosis,0,U_unit,unit,NUM17,NUM14,NUM11,96.48,relation,NUM17,attribution of the change in mean of NUM17: largest NUM17 = 5.27
+transport,drive_diagnosis,0,U_unit,unit,NUM17,NUM14,NUM11,0.77,differs,NUM17+NUM4,NUM17 moves on average +0.00657 (share of movement 66%); NUM4 moves on average +1.68e-07 (share of movement 7%)
+dowhy,flats,0,T1,same,price,size,year,16.34,same,,attribution of the change in mean of price: largest price = -0.00158
+transport,flats,0,T1,same,price,size,year,0.81,same,,rooms moves on average +0.046 (share of movement 37%); year moves on average +0.246 (share of movement 24%)
+dowhy,flats,0,T1_small,same,price,size,year,1.69,same,,attribution of the change in mean of price: largest size = 0.0519
+transport,flats,0,T1_small,same,price,size,year,0.55,same,,rooms moves on average +0.108 (share of movement 41%); price moves on average +0.653 (share of movement 21%)
+dowhy,flats,0,T2,region,price,size,year,16.43,values,size,attribution of the change in mean of price: largest size = 0.86
+transport,flats,0,T2,region,price,size,year,0.92,differs,size+rooms,size moves on average +33.4 (share of movement 45%); rooms moves on average +1.16 (share of movement 30%)
+dowhy,flats,0,T2_nolap,region_unverifiable,price,size,year,16.43,values,size,attribution of the change in mean of price: largest size = 1.43
+transport,flats,0,T2_nolap,region_unverifiable,price,size,year,0.57,differs,size+rooms,size moves on average +45.3 (share of movement 41%); rooms moves on average +1.63 (share of movement 33%)
+dowhy,flats,0,T3_level,variation,price,size,year,15.96,relation,price,attribution of the change in mean of price: largest price = 0.157
+transport,flats,0,T3_level,variation,price,size,year,0.64,differs,price+rooms,price moves on average +52.9 (share of movement 59%); rooms moves on average +0.024 (share of movement 18%)
+dowhy,flats,0,T3_slope,variation,price,size,year,15.97,relation,price,attribution of the change in mean of price: largest price = 0.0582
+transport,flats,0,T3_slope,variation,price,size,year,0.71,same,,price moves on average -4.68 (share of movement 38%); rooms moves on average -0.014 (share of movement 26%)
+dowhy,flats,0,T3_flip,variation,price,size,year,16.16,relation,price,attribution of the change in mean of price: largest size = 0.0302
+transport,flats,0,T3_flip,variation,price,size,year,0.63,differs,price+size,price moves on average +3.72 (share of movement 57%); size moves on average +0.378 (share of movement 30%)
+dowhy,flats,0,T3_weak,variation,price,size,year,16.58,relation,price,attribution of the change in mean of price: largest price = 0
+transport,flats,0,T3_weak,variation,price,size,year,0.57,differs,rooms+price,rooms moves on average +0.014 (share of movement 38%); price moves on average +7.01 (share of movement 25%)
+dowhy,flats,0,T4_blend,relationship,price,size,year,15.53,relation,price,attribution of the change in mean of price: largest rooms = 0.00738
+transport,flats,0,T4_blend,relationship,price,size,year,0.86,differs,price+rooms,price moves on average +5.75 (share of movement 43%); rooms moves on average +0.004 (share of movement 23%)
+dowhy,flats,0,T4_add,relationship,price,size,year,16.19,relation,price,attribution of the change in mean of price: largest price = 0
+transport,flats,0,T4_add,relationship,price,size,year,1.1,differs,price+year,price moves on average +0.182 (share of movement 45%); year moves on average -0.576 (share of movement 19%)
+dowhy,flats,0,T5,none,price,size,year,16.08,relation,price+rooms,attribution of the change in mean of price: largest rooms = -0.00904
+transport,flats,0,T5,none,price,size,year,0.62,differs,size+rooms,size moves on average +0.808 (share of movement 40%); rooms moves on average -0.006 (share of movement 34%)
+dowhy,flats,0,T_mix,mix,price,size,year,16.48,values,size,attribution of the change in mean of price: largest size = 0.183
+transport,flats,0,T_mix,mix,price,size,year,0.72,differs,size+rooms,size moves on average +12.6 (share of movement 52%); rooms moves on average +0.436 (share of movement 30%)
+dowhy,flats,0,T4_swap,relationship,price,size,year,16.02,relation,price,attribution of the change in mean of price: largest rooms = -0.0122
+transport,flats,0,T4_swap,relationship,price,size,year,0.62,differs,price+year,price moves on average +1.7 (share of movement 45%); year moves on average -0.126 (share of movement 22%)
+dowhy,flats,0,T_saturate,region,price,size,year,16.14,values,size,attribution of the change in mean of price: largest size = 1.4
+transport,flats,0,T_saturate,region,price,size,year,0.62,differs,size+price,size moves on average +34.8 (share of movement 39%); price moves on average +27.3 (share of movement 33%)
+dowhy,flats,0,T_form,variation,price,size,year,16.1,relation,price,attribution of the change in mean of price: largest price = 0.296
+transport,flats,0,T_form,variation,price,size,year,0.72,differs,price+rooms,price moves on average +7.24 (share of movement 60%); rooms moves on average +0 (share of movement 18%)
+dowhy,flats,0,U_unit,unit,price,size,year,16.58,relation,price,attribution of the change in mean of price: largest price = 6.59
+transport,flats,0,U_unit,unit,price,size,year,0.77,differs,price+rooms,price moves on average +2.72e+03 (share of movement 94%); rooms moves on average +0.048 (share of movement 3%)
+dowhy,jannis,0,T1,same,V25,V17,V4,44.04,same,,attribution of the change in mean of V25: largest V4 = -0.0154
+transport,jannis,0,T1,same,V25,V17,V4,0.77,same,,V25 moves on average +0.268 (share of movement 26%); V17 moves on average +0.18 (share of movement 20%)
+dowhy,jannis,0,T1_small,same,V25,V17,V4,10.1,error,,"UFuncTypeError(<ufunc 'add'>, 'same_kind', dtype('float64'), dtype('int64'), 2)"
+transport,jannis,0,T1_small,same,V25,V17,V4,0.53,same,,V25 moves on average +0.712 (share of movement 35%); V17 moves on average +0.589 (share of movement 32%)
+dowhy,jannis,0,T2,region,V25,V17,V4,43.48,relation,V17+V25+V4,attribution of the change in mean of V25: largest V25 = 0.892
+transport,jannis,0,T2,region,V25,V17,V4,0.95,differs,V25+V17,V25 moves on average +2.58 (share of movement 33%); V17 moves on average +2.68 (share of movement 32%)
+dowhy,jannis,0,T2_nolap,region_unverifiable,V25,V17,V4,44.15,relation,V17+V25+V4,attribution of the change in mean of V25: largest V25 = 1.85
+transport,jannis,0,T2_nolap,region_unverifiable,V25,V17,V4,0.95,differs,V25+V17,V25 moves on average +2.88 (share of movement 32%); V17 moves on average +3.07 (share of movement 30%)
+dowhy,jannis,0,T3_level,variation,V25,V17,V4,44.46,relation,V25,attribution of the change in mean of V25: largest V25 = 0.283
+transport,jannis,0,T3_level,variation,V25,V17,V4,0.99,same,,V25 moves on average +1.13 (share of movement 32%); V17 moves on average +0.53 (share of movement 31%)
+dowhy,jannis,0,T3_slope,variation,V25,V17,V4,43.17,relation,V25,attribution of the change in mean of V25: largest V25 = 0.245
+transport,jannis,0,T3_slope,variation,V25,V17,V4,0.73,same,,V17 moves on average +0.429 (share of movement 37%); V25 moves on average +0.551 (share of movement 19%)
+dowhy,jannis,0,T3_flip,variation,V25,V17,V4,44.02,relation,V25,attribution of the change in mean of V25: largest V25 = 0.0308
+transport,jannis,0,T3_flip,variation,V25,V17,V4,0.94,differs,V25+V17,V25 moves on average +0.749 (share of movement 54%); V17 moves on average +0.299 (share of movement 15%)
+dowhy,jannis,0,T3_weak,variation,V25,V17,V4,46.51,relation,V25,attribution of the change in mean of V25: largest V25 = 0.179
+transport,jannis,0,T3_weak,variation,V25,V17,V4,0.89,same,,V25 moves on average +0.77 (share of movement 31%); V17 moves on average +0.56 (share of movement 25%)
+dowhy,jannis,0,T4_blend,relationship,V25,V17,V4,43.93,relation,V25,attribution of the change in mean of V25: largest V19 = 0.0119
+transport,jannis,0,T4_blend,relationship,V25,V17,V4,0.8,same,,V17 moves on average +0.468 (share of movement 42%); V25 moves on average +0.384 (share of movement 19%)
+dowhy,jannis,0,T4_add,relationship,V25,V17,V4,44.05,relation,V25,attribution of the change in mean of V25: largest V25 = 0.286
+transport,jannis,0,T4_add,relationship,V25,V17,V4,0.85,same,,V25 moves on average +0.462 (share of movement 29%); V17 moves on average +0.418 (share of movement 25%)
+dowhy,jannis,0,T5,none,V25,V17,V4,44.67,relation,V25+V19+V10+V24,attribution of the change in mean of V25: largest V25 = 0.0946
+transport,jannis,0,T5,none,V25,V17,V4,1.07,differs,V25+V17,V25 moves on average +0.56 (share of movement 33%); V17 moves on average +0.658 (share of movement 26%)
+dowhy,jannis,0,T_mix,mix,V25,V17,V4,44.15,values,V17,attribution of the change in mean of V25: largest V17 = 0.514
+transport,jannis,0,T_mix,mix,V25,V17,V4,0.92,differs,V25+V17,V25 moves on average +1.87 (share of movement 39%); V17 moves on average +1.64 (share of movement 39%)
+dowhy,jannis,0,T4_swap,relationship,V25,V17,V4,43.3,relation,V25,attribution of the change in mean of V25: largest V25 = 0.0769
+transport,jannis,0,T4_swap,relationship,V25,V17,V4,0.76,differs,V25+V17,V25 moves on average +0.702 (share of movement 55%); V17 moves on average +0.124 (share of movement 11%)
+dowhy,jannis,0,T_saturate,region,V25,V17,V4,43.61,relation,V17+V19+V4,attribution of the change in mean of V25: largest V11 = -0.0222
+transport,jannis,0,T_saturate,region,V25,V17,V4,0.88,differs,V17+V10,V17 moves on average +2.56 (share of movement 44%); V10 moves on average -55.1 (share of movement 12%)
+dowhy,jannis,0,T_form,variation,V25,V17,V4,44.67,relation,V25,attribution of the change in mean of V25: largest V25 = 0.365
+transport,jannis,0,T_form,variation,V25,V17,V4,0.89,same,,V17 moves on average +0.683 (share of movement 39%); V25 moves on average -0.0347 (share of movement 15%)
+dowhy,jannis,0,U_unit,unit,V25,V17,V4,45.97,relation,V25,attribution of the change in mean of V25: largest V25 = 1.54
+transport,jannis,0,U_unit,unit,V25,V17,V4,0.87,differs,V25+V17,V25 moves on average -18.1 (share of movement 40%); V17 moves on average +0.141 (share of movement 18%)
+dowhy,mice_protein,0,T1,same,pNR1_N,NR1_N,pELK_N,0.5,same,,attribution of the change in mean of pNR1_N: largest NR1_N = 0
+transport,mice_protein,0,T1,same,pNR1_N,NR1_N,pELK_N,0.06,same,,RRP1_N moves on average +0.00288 (share of movement 23%); pELK_N moves on average +0.0442 (share of movement 16%)
+dowhy,mice_protein,0,T1_small,same,pNR1_N,NR1_N,pELK_N,0.37,same,,attribution of the change in mean of pNR1_N: largest pELK_N = 0.024
+transport,mice_protein,0,T1_small,same,pNR1_N,NR1_N,pELK_N,0.01,same,,ERBB4_N moves on average -0.0018 (share of movement 13%); AMPKA_N moves on average -0.0154 (share of movement 13%)
+dowhy,mice_protein,0,T2,region,pNR1_N,NR1_N,pELK_N,0.35,values,pELK_N+NR1_N,attribution of the change in mean of pNR1_N: largest NR1_N = 1.89
+transport,mice_protein,0,T2,region,pNR1_N,NR1_N,pELK_N,0.04,differs,NR1_N+pNR1_N,NR1_N moves on average +0.534 (share of movement 22%); pNR1_N moves on average +0.171 (share of movement 20%)
+dowhy,mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,NR1_N,pELK_N,0.45,values,pELK_N+NR1_N,attribution of the change in mean of pNR1_N: largest NR1_N = 3.17
+transport,mice_protein,0,T2_nolap,region_unverifiable,pNR1_N,NR1_N,pELK_N,0.06,differs,NR1_N+pNR1_N,NR1_N moves on average +0.592 (share of movement 22%); pNR1_N moves on average +0.191 (share of movement 20%)
+dowhy,mice_protein,0,T3_level,variation,pNR1_N,NR1_N,pELK_N,0.42,relation,pNR1_N,attribution of the change in mean of pNR1_N: largest pNR1_N = 0.127
+transport,mice_protein,0,T3_level,variation,pNR1_N,NR1_N,pELK_N,0.04,same,,RRP1_N moves on average +0.00404 (share of movement 22%); pELK_N moves on average +0.0373 (share of movement 14%)
+dowhy,mice_protein,0,T3_slope,variation,pNR1_N,NR1_N,pELK_N,0.38,relation,pNR1_N,attribution of the change in mean of pNR1_N: largest pNR1_N = 0.0909
+transport,mice_protein,0,T3_slope,variation,pNR1_N,NR1_N,pELK_N,0.04,same,,pELK_N moves on average -0.0038 (share of movement 16%); RRP1_N moves on average +0.000375 (share of movement 14%)
+dowhy,mice_protein,0,T3_flip,variation,pNR1_N,NR1_N,pELK_N,0.38,relation,pNR1_N,attribution of the change in mean of pNR1_N: largest pNR1_N = 0.0569
+transport,mice_protein,0,T3_flip,variation,pNR1_N,NR1_N,pELK_N,0.07,differs,pNR1_N+RRP1_N,pNR1_N moves on average -0.00027 (share of movement 37%); RRP1_N moves on average +0.00125 (share of movement 13%)
+dowhy,mice_protein,0,T3_weak,variation,pNR1_N,NR1_N,pELK_N,0.49,same,,attribution of the change in mean of pNR1_N: largest pNR1_N = 0.0341
+transport,mice_protein,0,T3_weak,variation,pNR1_N,NR1_N,pELK_N,0.04,same,,RRP1_N moves on average +0.00267 (share of movement 20%); pELK_N moves on average +0.0507 (share of movement 15%)
+dowhy,mice_protein,0,T4_blend,relationship,pNR1_N,NR1_N,pELK_N,0.42,same,,attribution of the change in mean of pNR1_N: largest NR1_N = -0.0156
+transport,mice_protein,0,T4_blend,relationship,pNR1_N,NR1_N,pELK_N,0.07,same,,RRP1_N moves on average +0.000985 (share of movement 21%); pNR1_N moves on average -0.00421 (share of movement 14%)
+dowhy,mice_protein,0,T4_add,relationship,pNR1_N,NR1_N,pELK_N,0.38,relation,pNR1_N,attribution of the change in mean of pNR1_N: largest pNR1_N = 0.164
+transport,mice_protein,0,T4_add,relationship,pNR1_N,NR1_N,pELK_N,0.04,same,,pNR1_N moves on average -0.00835 (share of movement 21%); RRP1_N moves on average -0.000124 (share of movement 15%)
+dowhy,mice_protein,0,T5,none,pNR1_N,NR1_N,pELK_N,0.45,same,,attribution of the change in mean of pNR1_N: largest pELK_N = 0.0744
+transport,mice_protein,0,T5,none,pNR1_N,NR1_N,pELK_N,0.04,differs,pNR1_N+pELK_N,pNR1_N moves on average -0.00557 (share of movement 14%); pELK_N moves on average +0.0307 (share of movement 13%)
+dowhy,mice_protein,0,T_mix,mix,pNR1_N,NR1_N,pELK_N,0.39,values,NR1_N,attribution of the change in mean of pNR1_N: largest NR1_N = 0.248
+transport,mice_protein,0,T_mix,mix,pNR1_N,NR1_N,pELK_N,0.04,differs,NR1_N+pELK_N,NR1_N moves on average +0.108 (share of movement 18%); pELK_N moves on average +0.11 (share of movement 16%)
+dowhy,mice_protein,0,T4_swap,relationship,pNR1_N,NR1_N,pELK_N,0.42,same,,attribution of the change in mean of pNR1_N: largest NR1_N = -0.0246
+transport,mice_protein,0,T4_swap,relationship,pNR1_N,NR1_N,pELK_N,0.04,same,,pNR1_N moves on average -0.00404 (share of movement 19%); RRP1_N moves on average +0.00195 (share of movement 19%)
+dowhy,mice_protein,0,T_saturate,region,pNR1_N,NR1_N,pELK_N,0.43,values,pELK_N+NR1_N,attribution of the change in mean of pNR1_N: largest NR1_N = 0.922
+transport,mice_protein,0,T_saturate,region,pNR1_N,NR1_N,pELK_N,0.04,differs,NR1_N+pNR1_N,NR1_N moves on average +0.513 (share of movement 22%); pNR1_N moves on average +0.0205 (share of movement 18%)
+dowhy,mice_protein,0,T_form,variation,pNR1_N,NR1_N,pELK_N,0.39,relation,pNR1_N,attribution of the change in mean of pNR1_N: largest pNR1_N = 0.271
+transport,mice_protein,0,T_form,variation,pNR1_N,NR1_N,pELK_N,0.05,same,,RRP1_N moves on average +0.00218 (share of movement 22%); pNR1_N moves on average +0.0201 (share of movement 17%)
+dowhy,mice_protein,0,U_unit,unit,pNR1_N,NR1_N,pELK_N,0.38,relation,pNR1_N,attribution of the change in mean of pNR1_N: largest pNR1_N = 10.2
+transport,mice_protein,0,U_unit,unit,pNR1_N,NR1_N,pELK_N,0.04,differs,pNR1_N+RRP1_N,pNR1_N moves on average +6.71 (share of movement 51%); RRP1_N moves on average +0.00103 (share of movement 12%)
+dowhy,miniboone,0,T1,same,ParticleID_15,ParticleID_16,ParticleID_10,33.74,same,,attribution of the change in mean of ParticleID_15: largest ParticleID_1 = -0.0219
+transport,miniboone,0,T1,same,ParticleID_15,ParticleID_16,ParticleID_10,0.91,differs,ParticleID_1+ParticleID_23,ParticleID_1 moves on average -9.98 (share of movement 12%); ParticleID_23 moves on average -10.1 (share of movement 12%)
+dowhy,miniboone,0,T1_small,same,ParticleID_15,ParticleID_16,ParticleID_10,4.93,relation,ParticleID_15,attribution of the change in mean of ParticleID_15: largest ParticleID_15 = 0.0244
+transport,miniboone,0,T1_small,same,ParticleID_15,ParticleID_16,ParticleID_10,0.52,same,,ParticleID_19 moves on average -49.3 (share of movement 36%); ParticleID_1 moves on average -6.63 (share of movement 9%)
+dowhy,miniboone,0,T2,region,ParticleID_15,ParticleID_16,ParticleID_10,33.47,relation,ParticleID_16+ParticleID_15,attribution of the change in mean of ParticleID_15: largest ParticleID_16 = 1.31
+transport,miniboone,0,T2,region,ParticleID_15,ParticleID_16,ParticleID_10,0.92,differs,ParticleID_15+ParticleID_22,ParticleID_15 moves on average +811 (share of movement 47%); ParticleID_22 moves on average +90.9 (share of movement 33%)
+dowhy,miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,ParticleID_16,ParticleID_10,32.85,relation,ParticleID_16+ParticleID_15+ParticleID_10+ParticleID_1,attribution of the change in mean of ParticleID_15: largest ParticleID_16 = 1.48
+transport,miniboone,0,T2_nolap,region_unverifiable,ParticleID_15,ParticleID_16,ParticleID_10,0.97,differs,ParticleID_15+ParticleID_2,ParticleID_15 moves on average +1.07e+03 (share of movement 40%); ParticleID_2 moves on average +93.7 (share of movement 31%)
+dowhy,miniboone,0,T3_level,variation,ParticleID_15,ParticleID_16,ParticleID_10,33.71,relation,ParticleID_15+ParticleID_10,attribution of the change in mean of ParticleID_15: largest ParticleID_15 = 0.179
+transport,miniboone,0,T3_level,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.75,differs,ParticleID_1+ParticleID_23,ParticleID_1 moves on average -9.95 (share of movement 12%); ParticleID_23 moves on average -9.93 (share of movement 12%)
+dowhy,miniboone,0,T3_slope,variation,ParticleID_15,ParticleID_16,ParticleID_10,33.19,relation,ParticleID_15,attribution of the change in mean of ParticleID_15: largest ParticleID_15 = 7.75
+transport,miniboone,0,T3_slope,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.91,same,,ParticleID_15 moves on average +807 (share of movement 15%); ParticleID_3 moves on average -4 (share of movement 11%)
+dowhy,miniboone,0,T3_flip,variation,ParticleID_15,ParticleID_16,ParticleID_10,33.03,relation,ParticleID_15,attribution of the change in mean of ParticleID_15: largest ParticleID_16 = -0.0126
+transport,miniboone,0,T3_flip,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.87,same,,ParticleID_3 moves on average -6 (share of movement 12%); ParticleID_16 moves on average -6 (share of movement 12%)
+dowhy,miniboone,0,T3_weak,variation,ParticleID_15,ParticleID_16,ParticleID_10,33.39,error,,"UFuncTypeError(<ufunc 'add'>, 'same_kind', dtype('float64'), dtype('int64'), 2)"
+transport,miniboone,0,T3_weak,variation,ParticleID_15,ParticleID_16,ParticleID_10,0.92,same,,ParticleID_1 moves on average -5.94 (share of movement 13%); ParticleID_23 moves on average -6.08 (share of movement 13%)
+dowhy,miniboone,0,T4_blend,relationship,ParticleID_15,ParticleID_16,ParticleID_10,33.44,same,,attribution of the change in mean of ParticleID_15: largest ParticleID_10 = -0.00684
+transport,miniboone,0,T4_blend,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.86,same,,ParticleID_1 moves on average -3.97 (share of movement 12%); ParticleID_23 moves on average -4.06 (share of movement 12%)
+dowhy,miniboone,0,T4_add,relationship,ParticleID_15,ParticleID_16,ParticleID_10,33.17,relation,ParticleID_15,attribution of the change in mean of ParticleID_15: largest ParticleID_15 = 5.24
+transport,miniboone,0,T4_add,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.89,same,,ParticleID_2 moves on average +2.2 (share of movement 56%); ParticleID_22 moves on average +1.15 (share of movement 38%)
+dowhy,miniboone,0,T5,none,ParticleID_15,ParticleID_16,ParticleID_10,33.13,error,,"UFuncTypeError(<ufunc 'add'>, 'same_kind', dtype('float64'), dtype('int64'), 2)"
+transport,miniboone,0,T5,none,ParticleID_15,ParticleID_16,ParticleID_10,0.82,differs,ParticleID_19+ParticleID_36,ParticleID_19 moves on average -8 (share of movement 19%); ParticleID_36 moves on average -7.99 (share of movement 19%)
+dowhy,miniboone,0,T_mix,mix,ParticleID_15,ParticleID_16,ParticleID_10,33.27,relation,ParticleID_16+ParticleID_15,attribution of the change in mean of ParticleID_15: largest ParticleID_16 = 0.291
+transport,miniboone,0,T_mix,mix,ParticleID_15,ParticleID_16,ParticleID_10,0.86,differs,ParticleID_19+ParticleID_15,ParticleID_19 moves on average -25.5 (share of movement 90%); ParticleID_15 moves on average +143 (share of movement 6%)
+dowhy,miniboone,0,T4_swap,relationship,ParticleID_15,ParticleID_16,ParticleID_10,32.91,same,,attribution of the change in mean of ParticleID_15: largest ParticleID_1 = -0.0365
+transport,miniboone,0,T4_swap,relationship,ParticleID_15,ParticleID_16,ParticleID_10,0.82,same,,ParticleID_23 moves on average -4.09 (share of movement 12%); ParticleID_1 moves on average -3.92 (share of movement 12%)
+dowhy,miniboone,0,T_saturate,region,ParticleID_15,ParticleID_16,ParticleID_10,32.7,values,ParticleID_16,attribution of the change in mean of ParticleID_15: largest ParticleID_22 = 0.0305
+transport,miniboone,0,T_saturate,region,ParticleID_15,ParticleID_16,ParticleID_10,0.95,differs,ParticleID_2+ParticleID_22,ParticleID_2 moves on average +75.4 (share of movement 54%); ParticleID_22 moves on average +85.9 (share of movement 44%)
+dowhy,miniboone,0,T_form,variation,ParticleID_15,ParticleID_16,ParticleID_10,33.21,relation,ParticleID_16+ParticleID_15,attribution of the change in mean of ParticleID_15: largest ParticleID_15 = 0.291
+transport,miniboone,0,T_form,variation,ParticleID_15,ParticleID_16,ParticleID_10,1.01,same,,ParticleID_1 moves on average -5.93 (share of movement 12%); ParticleID_3 moves on average -6 (share of movement 12%)
+dowhy,miniboone,0,U_unit,unit,ParticleID_15,ParticleID_16,ParticleID_10,32.9,relation,ParticleID_15,attribution of the change in mean of ParticleID_15: largest ParticleID_15 = 5.75
+transport,miniboone,0,U_unit,unit,ParticleID_15,ParticleID_16,ParticleID_10,0.81,differs,ParticleID_15+ParticleID_1,ParticleID_15 moves on average +5.61e+03 (share of movement 13%); ParticleID_1 moves on average -9.9 (share of movement 12%)
+dowhy,students,0,T1,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.56,same,,attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 1st sem (grade) = 0.0404
+transport,students,0,T1,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.85,same,,Father's occupation moves on average -3.37 (share of movement 17%); Curricular units 2nd sem (credited) moves on average +0.032 (share of movement 13%)
+dowhy,students,0,T1_small,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,1.13,same,,attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 1st sem (grade) = -0.0509
+transport,students,0,T1_small,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.17,same,,Father's occupation moves on average -5.24 (share of movement 18%); Course moves on average +344 (share of movement 13%)
+dowhy,students,0,T2,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,15.97,values,Curricular units 1st sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 1st sem (grade) = 0.939
+transport,students,0,T2,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.86,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade) moves on average +5.33 (share of movement 32%); Curricular units 2nd sem (grade) moves on average +4.85 (share of movement 24%)
+dowhy,students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.03,values,Curricular units 1st sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 1st sem (grade) = 1
+transport,students,0,T2_nolap,region_unverifiable,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.83,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade) moves on average +5.6 (share of movement 33%); Curricular units 2nd sem (grade) moves on average +4.99 (share of movement 24%)
+dowhy,students,0,T3_level,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.55,relation,Curricular units 2nd sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 1.86
+transport,students,0,T3_level,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.81,differs,Curricular units 2nd sem (grade)+Admission grade,Curricular units 2nd sem (grade) moves on average +4.48 (share of movement 25%); Admission grade moves on average +0.472 (share of movement 14%)
+dowhy,students,0,T3_slope,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,15.92,relation,Curricular units 2nd sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 0.838
+transport,students,0,T3_slope,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.91,same,,Admission grade moves on average +0.804 (share of movement 14%); Father's occupation moves on average -2.69 (share of movement 13%)
+dowhy,students,0,T3_flip,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.07,relation,Curricular units 2nd sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 0.469
+transport,students,0,T3_flip,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.85,differs,Curricular units 2nd sem (grade)+Curricular units 1st sem (grade),Curricular units 2nd sem (grade) moves on average +0.0759 (share of movement 41%); Curricular units 1st sem (grade) moves on average +0.156 (share of movement 19%)
+dowhy,students,0,T3_weak,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.35,relation,Curricular units 2nd sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 0.246
+transport,students,0,T3_weak,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.7,differs,Curricular units 2nd sem (grade)+Father's occupation,Curricular units 2nd sem (grade) moves on average +0.0416 (share of movement 21%); Father's occupation moves on average -3.36 (share of movement 12%)
+dowhy,students,0,T4_blend,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,15.69,relation,Course+Curricular units 2nd sem (grade)+Father's occupation,attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 0.141
+transport,students,0,T4_blend,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.66,differs,Curricular units 2nd sem (grade)+Course,Curricular units 2nd sem (grade) moves on average -0.0128 (share of movement 24%); Course moves on average +314 (share of movement 15%)
+dowhy,students,0,T4_add,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.33,relation,Curricular units 2nd sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 1.35
+transport,students,0,T4_add,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.76,differs,Curricular units 2nd sem (grade)+Father's occupation,Curricular units 2nd sem (grade) moves on average -2.2 (share of movement 40%); Father's occupation moves on average -4.45 (share of movement 14%)
+dowhy,students,0,T5,none,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.56,relation,Course+Curricular units 2nd sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 0.1
+transport,students,0,T5,none,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.86,differs,Curricular units 2nd sem (grade)+Curricular units 1st sem (grade),Curricular units 2nd sem (grade) moves on average +0.229 (share of movement 24%); Curricular units 1st sem (grade) moves on average +0.621 (share of movement 17%)
+dowhy,students,0,T_mix,mix,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,15.96,values,Curricular units 1st sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 1st sem (grade) = 0.332
+transport,students,0,T_mix,mix,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.88,differs,Curricular units 1st sem (grade)+Course,Curricular units 1st sem (grade) moves on average +3.39 (share of movement 32%); Course moves on average +712 (share of movement 22%)
+dowhy,students,0,T4_swap,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.15,relation,Course+Curricular units 2nd sem (grade)+Father's occupation,attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 0.226
+transport,students,0,T4_swap,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.66,differs,Curricular units 2nd sem (grade)+Curricular units 1st sem (grade),Curricular units 2nd sem (grade) moves on average +0.000833 (share of movement 32%); Curricular units 1st sem (grade) moves on average -0.0366 (share of movement 15%)
+dowhy,students,0,T_saturate,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.1,values,Curricular units 1st sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 1st sem (grade) = 2.03
+transport,students,0,T_saturate,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.79,differs,Curricular units 1st sem (grade)+Curricular units 2nd sem (grade),Curricular units 1st sem (grade) moves on average +5.24 (share of movement 31%); Curricular units 2nd sem (grade) moves on average +5.49 (share of movement 29%)
+dowhy,students,0,T_form,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,15.93,relation,Curricular units 2nd sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 0.726
+transport,students,0,T_form,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,1.03,same,,Curricular units 2nd sem (grade) moves on average +1.17 (share of movement 26%); Father's occupation moves on average -2.96 (share of movement 12%)
+dowhy,students,0,U_unit,unit,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,16.33,relation,Curricular units 2nd sem (grade),attribution of the change in mean of Curricular units 2nd sem (grade): largest Curricular units 2nd sem (grade) = 2.45
+transport,students,0,U_unit,unit,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),Father's occupation,0.74,differs,Curricular units 2nd sem (grade)+Admission grade,Curricular units 2nd sem (grade) moves on average +74.4 (share of movement 62%); Admission grade moves on average +1.04 (share of movement 6%)

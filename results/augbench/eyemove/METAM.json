@@ -1,0 +1,21 @@
+{
+ "offline_s": 1.1504757060001793,
+ "online_s": 300.7051682880001,
+ "materialize_s": 0.0,
+ "plan": [
+  "lineNo",
+  "lineNo.1"
+ ],
+ "params": {
+  "epsilon": 0.05,
+  "theta": 0.9,
+  "uninfo": 0,
+  "orig_metric": 0.5271013354281225,
+  "join_paths": 7
+ },
+ "n_added": 2,
+ "added_columns": [
+  "lineNo",
+  "lineNo.1"
+ ]
+}

@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,pendigits,0,T1,same,0.18,,input6,input8,input5,score,0.002437472228121605
+nts,pendigits,0,T1_small,same,0.1,,input6,input8,input5,score,0.06156243307945998
+nts,pendigits,0,T2,region,0.19,,input6,input8,input5,score,0.520170358353897
+nts,pendigits,0,T2_nolap,region_unverifiable,0.2,,input6,input8,input5,score,0.9575481345605519
+nts,pendigits,0,T3_level,variation,0.21,,input6,input8,input5,score,0.004760671503858742
+nts,pendigits,0,T3_slope,variation,0.22,,input6,input8,input5,score,0.004882401161652342
+nts,pendigits,0,T3_flip,variation,0.18,,input6,input8,input5,score,0.0016447122995332894
+nts,pendigits,0,T3_weak,variation,0.2,,input6,input8,input5,score,0.002819122835933432
+nts,pendigits,0,T4_blend,relationship,0.19,,input6,input8,input5,score,0.0024852154529249985
+nts,pendigits,0,T4_add,relationship,0.21,,input6,input8,input5,score,0.00992994830320694
+nts,pendigits,0,T5,none,0.21,,input6,input8,input5,score,0.003487947398296889
+nts,pendigits,0,T_mix,mix,0.2,,input6,input8,input5,score,0.012866337783474992
+nts,pendigits,0,T4_swap,relationship,0.22,,input6,input8,input5,score,0.002090418332931242
+nts,pendigits,0,T_saturate,region,0.21,,input6,input8,input5,score,0.6167832236698906
+nts,pendigits,0,T_form,variation,0.24,,input6,input8,input5,score,0.0033610455372756875
+nts,pendigits,0,U_unit,unit,0.26,,input6,input8,input5,score,0.7757914370640151

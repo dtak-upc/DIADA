@@ -1,0 +1,32 @@
+{
+ "join_seconds": 6.940134199998283,
+ "Matryoshka seconds": 195.87873679099994,
+ "DIADA C seconds": 1.1272955000022193,
+ "DIADA C components": [
+  50,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "G-test seconds": 0.3834964999987278,
+ "DIADA D seconds": 18.667724299997644,
+ "DIADA D components": [
+  50,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "DIADA E seconds": 7.235242700000526,
+ "DIADA E components": [
+  50,
+  1,
+  1,
+  1,
+  1,
+  1
+ ]
+}

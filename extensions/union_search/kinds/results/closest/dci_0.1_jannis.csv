@@ -1,0 +1,17 @@
+base,seed,candidate,truth,y,nodes,setting,answer,columns,seconds
+jannis,0,T1,same,V25,,0.1,variation,V17+V25,8.2
+jannis,0,T1_small,same,V25,,0.1,variation,V11+V19,1.29
+jannis,0,T2,region,V25,,0.1,variation,V11+V17+V19+V25,2.32
+jannis,0,T2_nolap,region_unverifiable,V25,,0.1,relationship,V10+V11+V17+V19+V24+V25,2.43
+jannis,0,T3_level,variation,V25,,0.1,variation,V17+V25,2.21
+jannis,0,T3_slope,variation,V25,,0.1,variation,V17+V25,2.25
+jannis,0,T3_flip,variation,V25,,0.1,variation,V10+V11+V17+V25,2.4
+jannis,0,T3_weak,variation,V25,,0.1,variation,V17+V25,2.42
+jannis,0,T4_blend,relationship,V25,,0.1,relationship,V17+V25+V4,2.34
+jannis,0,T4_add,relationship,V25,,0.1,relationship,V17+V25+V4,2.95
+jannis,0,T5,none,V25,,0.1,none,V10+V11+V17+V19+V24+V25,2.72
+jannis,0,T_mix,mix,V25,,0.1,relationship,V10+V11+V17+V19,2.47
+jannis,0,T4_swap,relationship,V25,,0.1,relationship,V17+V25+V4,2.51
+jannis,0,T_saturate,region,V25,,0.1,relationship,V10+V11+V17+V19+V24+V25+V40,2.9
+jannis,0,T_form,variation,V25,,0.1,variation,V17+V25,2.31
+jannis,0,U_unit,unit,V25,,0.1,variation,V10+V11+V17+V25,2.32

@@ -1,0 +1,49 @@
+{
+ "offline_s": 2.8250601770000685,
+ "params": {
+  "join_paths_df_path": "/q/diada_mice_protein/jp_autofeat.csv",
+  "base_node_id": "diada_mice_protein.csv",
+  "query_column_name": "rownum",
+  "target_column_name": "class",
+  "features": [],
+  "data_lake_path": "/lakes/diada_mice_protein",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "multiclass"
+ },
+ "online_s": 5.713089387999958,
+ "materialize_s": 0.08309302800000751,
+ "wall_s": 5.799182854000037,
+ "plan": [
+  "P3525_N",
+  "GluR3_N",
+  "nNOS_N",
+  "S6_N",
+  "Ubiquitin_N",
+  "RRP1_N",
+  "CaNA_N",
+  "SYP_N",
+  "pPKCG_N",
+  "ERBB4_N",
+  "Behavior",
+  "Tau_N",
+  "AcetylH3K9_N"
+ ],
+ "n_added": 13,
+ "added_columns": [
+  "P3525_N",
+  "GluR3_N",
+  "nNOS_N",
+  "S6_N",
+  "Ubiquitin_N",
+  "RRP1_N",
+  "CaNA_N",
+  "SYP_N",
+  "pPKCG_N",
+  "ERBB4_N",
+  "Behavior",
+  "Tau_N",
+  "AcetylH3K9_N"
+ ]
+}

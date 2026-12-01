@@ -1,0 +1,19 @@
+{
+ "offline_s": 9.911731565000082,
+ "params": {
+  "distinct_tokens_table": "ab_eyemove_tj_cocoa_distinct_tokens",
+  "main_tokenized_table": "ab_eyemove_tj_cocoa_main_tokenized",
+  "max_column_table": "ab_eyemove_tj_cocoa_max_column",
+  "order_index_table": "ab_eyemove_tj_cocoa_ordered_index",
+  "query_table_path": "/q/eyemove_tj/eyemove.csv",
+  "query_column": "Key_0_0",
+  "target_column": "label",
+  "top_k_joinable": 20,
+  "top_k_correlated": 20
+ },
+ "wall_s": 1.1881321280015982,
+ "n_added": 1,
+ "added_columns": [
+  "rank_target"
+ ]
+}

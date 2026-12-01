@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,score
+nts,students,0,T1,same,10.06,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.5363539563203227
+nts,students,0,T1_small,same,0.06,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.8114114173121069
+nts,students,0,T2,region,0.14,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.8561142000780687
+nts,students,0,T2_nolap,region_unverifiable,0.16,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.949920440986648
+nts,students,0,T3_level,variation,0.11,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.7732973803121895
+nts,students,0,T3_slope,variation,0.14,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.662957860455837
+nts,students,0,T3_flip,variation,0.11,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.581111140041135
+nts,students,0,T3_weak,variation,0.11,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.5706380003598965
+nts,students,0,T4_blend,relationship,0.11,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.5377696167579064
+nts,students,0,T4_add,relationship,0.1,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.776568706056751
+nts,students,0,T5,none,0.1,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.5133547755575594
+nts,students,0,T_mix,mix,0.11,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.5969467604558946
+nts,students,0,T4_swap,relationship,0.11,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.5593044961616653
+nts,students,0,T_saturate,region,0.12,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,1.370212102641156
+nts,students,0,T_form,variation,0.11,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.2659682303586473
+nts,students,0,U_unit,unit,0.12,,Curricular units 1st sem (grade),Curricular units 2nd sem (grade),Father's occupation,score,0.9231359802478577

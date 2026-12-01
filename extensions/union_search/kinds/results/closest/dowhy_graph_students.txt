@@ -1,0 +1,18 @@
+students T1 right 
+students T1 reversed Course
+students T1 other_target 
+students T2 right Curricular units 1st sem (grade)+Father's occupation
+students T2 reversed Course+Curricular units 1st sem (grade)+Curricular units 2nd sem (grade)
+students T2 other_target Admission grade+Application mode+Curricular units 1st sem (grade)
+students T3_level right Course+Curricular units 2nd sem (grade)
+students T3_level reversed Curricular units 2nd sem (grade)
+students T3_level other_target error
+students T3_flip right Curricular units 2nd sem (grade)
+students T3_flip reversed Course+Curricular units 1st sem (grade)
+students T3_flip other_target 
+students T4_blend right Course+Curricular units 2nd sem (grade)
+students T4_blend reversed Course+Curricular units 1st sem (grade)
+students T4_blend other_target error
+students T5 right Course+Curricular units 2nd sem (grade)
+students T5 reversed Course+Curricular units 1st sem (grade)
+students T5 other_target Course+Previous qualification

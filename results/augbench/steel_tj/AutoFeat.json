@@ -1,0 +1,32 @@
+{
+ "offline_s": 1.5039164119989437,
+ "params": {
+  "join_paths_df_path": "/q/steel_tj/jp_autofeat.csv",
+  "base_node_id": "steel.csv",
+  "query_column_name": "Key_0_0",
+  "target_column_name": "Class",
+  "features": [
+   "V13",
+   "V12"
+  ],
+  "data_lake_path": "/lakes/steel_tj",
+  "lake_table_sep": ",",
+  "budget_seconds": 300.0,
+  "base_table_sep": ",",
+  "problem_type": "binary"
+ },
+ "online_s": 49.92144211699997,
+ "materialize_s": 0.14326547200107598,
+ "wall_s": 50.57489358999737,
+ "plan": [
+  "V30",
+  "V33",
+  "V29"
+ ],
+ "n_added": 3,
+ "added_columns": [
+  "V30",
+  "V33",
+  "V29"
+ ]
+}

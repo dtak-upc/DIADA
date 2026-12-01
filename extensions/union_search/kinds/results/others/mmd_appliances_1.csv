@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer
+mmd,appliances,1,T1,same,12.55,,T7,T9,rv2,same
+mmd,appliances,1,T1_small,same,5.4,,T7,T9,rv2,same
+mmd,appliances,1,T2,region,12.4,,T7,T9,rv2,differs
+mmd,appliances,1,T2_nolap,region_unverifiable,12.14,,T7,T9,rv2,differs
+mmd,appliances,1,T3_level,variation,12.84,,T7,T9,rv2,differs
+mmd,appliances,1,T3_slope,variation,14.76,,T7,T9,rv2,differs
+mmd,appliances,1,T3_flip,variation,12.86,,T7,T9,rv2,differs
+mmd,appliances,1,T3_weak,variation,13.99,,T7,T9,rv2,differs
+mmd,appliances,1,T4_blend,relationship,13.84,,T7,T9,rv2,differs
+mmd,appliances,1,T4_add,relationship,12.58,,T7,T9,rv2,differs
+mmd,appliances,1,T5,none,12.61,,T7,T9,rv2,differs
+mmd,appliances,1,T_mix,mix,13.43,,T7,T9,rv2,differs
+mmd,appliances,1,T4_swap,relationship,12.68,,T7,T9,rv2,differs
+mmd,appliances,1,T_saturate,region,12.25,,T7,T9,rv2,differs
+mmd,appliances,1,T_form,variation,12.73,,T7,T9,rv2,differs
+mmd,appliances,1,U_unit,unit,12.24,,T7,T9,rv2,differs

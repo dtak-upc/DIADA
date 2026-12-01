@@ -1,0 +1,18 @@
+{
+ "offline_s": 0.3195216289996097,
+ "discovery_s": 0.35604025199972966,
+ "materialize_s": 0.43329283200000646,
+ "label_s": 0.11800057000073139,
+ "compose_s": 0.09824037999896973,
+ "online_s": 1.0055740339994372,
+ "edges": 10,
+ "input_columns": 21,
+ "target_neighbours": [
+  "table_1_1.housing"
+ ],
+ "freyja_joins": 5,
+ "n_added": 1,
+ "added_columns": [
+  "table_1_1.housing"
+ ]
+}

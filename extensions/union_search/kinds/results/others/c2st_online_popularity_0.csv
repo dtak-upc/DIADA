@@ -1,0 +1,17 @@
+method,base,seed,candidate,truth,seconds,columns,x,y,w,answer,auc
+c2st,online_popularity,0,T1,same,1.79,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,same,0.5001918333333333
+c2st,online_popularity,0,T1_small,same,1.65,,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,same,0.5155933333333333
+c2st,online_popularity,0,T2,region,1.8,n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.9487713333333334
+c2st,online_popularity,0,T2_nolap,region_unverifiable,1.58,n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.9999884444444445
+c2st,online_popularity,0,T3_level,variation,1.81,n_unique_tokens+n_non_stop_unique_tokens+LDA_00+n_non_stop_words,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.7486046666666666
+c2st,online_popularity,0,T3_slope,variation,2.04,n_unique_tokens+n_non_stop_unique_tokens+LDA_00+n_non_stop_words,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.7062613333333334
+c2st,online_popularity,0,T3_flip,variation,1.94,n_unique_tokens+n_non_stop_unique_tokens+n_non_stop_words,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.909651111111111
+c2st,online_popularity,0,T3_weak,variation,1.67,n_unique_tokens+n_non_stop_unique_tokens+kw_avg_max+n_non_stop_words+LDA_01,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.603209
+c2st,online_popularity,0,T4_blend,relationship,1.63,n_unique_tokens+n_non_stop_unique_tokens+LDA_00+n_non_stop_words+LDA_01,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.833598111111111
+c2st,online_popularity,0,T4_add,relationship,1.75,n_unique_tokens+n_non_stop_unique_tokens+n_non_stop_words+LDA_01,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.9699106666666667
+c2st,online_popularity,0,T5,none,1.8,n_unique_tokens+n_non_stop_unique_tokens+global_sentiment_polarity+num_keywords+LDA_00+n_non_stop_words+LDA_01,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.975856
+c2st,online_popularity,0,T_mix,mix,1.62,n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.7643548888888889
+c2st,online_popularity,0,T4_swap,relationship,1.66,n_unique_tokens+n_non_stop_unique_tokens+LDA_00+n_non_stop_words+LDA_01,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.8732246666666666
+c2st,online_popularity,0,T_saturate,region,1.57,n_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.9497925555555556
+c2st,online_popularity,0,T_form,variation,1.55,n_unique_tokens+n_non_stop_unique_tokens+n_non_stop_words,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.7127937777777777
+c2st,online_popularity,0,U_unit,unit,1.4,n_unique_tokens+n_non_stop_unique_tokens,n_unique_tokens,n_non_stop_unique_tokens,LDA_01,differs,0.9989615555555554

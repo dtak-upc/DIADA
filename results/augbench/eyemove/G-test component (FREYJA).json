@@ -1,0 +1,29 @@
+{
+ "offline_s": 0.3116842409999663,
+ "discovery_s": 0.13767922999841176,
+ "materialize_s": 0.5953858369994123,
+ "label_s": 0.2058627759997762,
+ "compose_s": 0.6139727009995113,
+ "online_s": 1.5529005439971115,
+ "edges": 74,
+ "input_columns": 24,
+ "target_neighbours": [
+  "table_1_1.Key_1_1"
+ ],
+ "freyja_joins": 6,
+ "n_added": 12,
+ "added_columns": [
+  "table_1_1.Key_1_1",
+  "table_2_4.lastSaccLen",
+  "table_2_4.pupilDiamLag",
+  "table_2_4.regressLen",
+  "table_2_5.P2stFixation",
+  "table_2_5.firstSaccLen",
+  "table_2_5.landingPos",
+  "table_2_6.nextWordRegress",
+  "table_2_6.prevFixPos",
+  "table_2_6.regressDur",
+  "table_2_6.titleNo",
+  "table_2_6.wordNo"
+ ]
+}

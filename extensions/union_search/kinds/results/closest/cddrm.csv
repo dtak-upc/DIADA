@@ -1,0 +1,41 @@
+group,case,truth,changed,x,seconds,drift,type1,type2,type3,type4
+students,T1,same,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),2.93,False,,,0,True
+students,T2,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),3.08,False,,,0,True
+students,T_saturate,region,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),2.74,False,Curricular units 1st sem (grade),,8,False
+students,T3_level,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),3.09,False,,,0,True
+students,T3_slope,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),2.76,False,,Curricular units 1st sem (grade),8,False
+students,T3_flip,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),2.61,False,,Curricular units 1st sem (grade),8,False
+students,T3_weak,variation,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),2.53,False,,,0,True
+students,T4_blend,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),2.88,False,,,0,True
+students,T4_swap,relationship,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),2.57,False,,,0,True
+students,T5,none,Curricular units 2nd sem (grade),Curricular units 1st sem (grade),1.53,False,,,0,True
+jannis,T1,same,V25,V17,3.15,False,V17,,8,False
+jannis,T2,region,V25,V17,3.04,False,V17,,8,False
+jannis,T_saturate,region,V25,V17,3.17,False,,,0,True
+jannis,T3_level,variation,V25,V17,3.03,False,V17,,8,False
+jannis,T3_slope,variation,V25,V17,3.26,False,,V17,8,False
+jannis,T3_flip,variation,V25,V17,2.98,False,V17,,8,False
+jannis,T3_weak,variation,V25,V17,3.42,False,,,0,True
+jannis,T4_blend,relationship,V25,V17,3.34,False,V17,,8,False
+jannis,T4_swap,relationship,V25,V17,3.29,False,V17,,8,False
+jannis,T5,none,V25,V17,1.57,False,V17,,8,False
+miniboone,T1,same,ParticleID_15,ParticleID_16,13.32,False,,,0,True
+miniboone,T2,region,ParticleID_15,ParticleID_16,4.08,False,,ParticleID_22,0,False
+miniboone,T_saturate,region,ParticleID_15,ParticleID_16,4.52,False,ParticleID_36,,5,False
+miniboone,T3_level,variation,ParticleID_15,ParticleID_16,14.03,False,,,0,True
+miniboone,T3_slope,variation,ParticleID_15,ParticleID_16,14.76,False,,ParticleID_19,2,False
+miniboone,T3_flip,variation,ParticleID_15,ParticleID_16,14.14,False,,,0,True
+miniboone,T3_weak,variation,ParticleID_15,ParticleID_16,8.93,False,ParticleID_22,,0,False
+miniboone,T4_blend,relationship,ParticleID_15,ParticleID_16,13.8,False,,,0,True
+miniboone,T4_swap,relationship,ParticleID_15,ParticleID_16,15.01,False,ParticleID_22,,0,False
+miniboone,T5,none,ParticleID_15,ParticleID_16,6.04,False,ParticleID_22,,0,False
+support,"hinge, no overlap, link appears",same mechanism,y,x,0.19,False,,x,5,False
+support,"hinge, no overlap, link vanishes",same mechanism,y,x,0.2,False,x,,5,False
+support,"hinge, some overlap, link appears",same mechanism,y,x,0.25,False,,x,5,False
+support,"hinge, some overlap, link vanishes",same mechanism,y,x,0.32,False,x,,5,False
+support,"gate, Q closed, T open",same mechanism,y,x,0.24,False,,x,5,False
+support,"gate, mostly closed, mostly open",same mechanism,y,x,0.3,False,,x,5,False
+support,"changed, same range, link appears",changed,y,x,0.27,False,,x,5,False
+support,"changed, same range, link vanishes",changed,y,x,0.28,False,x,,5,False
+support,"changed, some overlap, link appears",changed,y,x,0.27,False,,x,5,False
+support,same table,same mechanism,y,x,0.52,False,x,,5,False
