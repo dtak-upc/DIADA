@@ -31,6 +31,9 @@ def specs() -> dict:
     local = Path(__file__).parent / "diada_queries.json"  # the DIADA paper's noisy tables as one-table lakes (build_diada.py)
     if local.exists():
         out.update({q["name"]: q for q in json.loads(local.read_text())["queries"]})
+    resub = Path(__file__).parent.parent.parent / "resubmission" / "augbench_queries.json"  # kitana_systems.py layout
+    if resub.exists():
+        out.update({q["name"]: q for q in json.loads(resub.read_text())["queries"]})
     return out
 
 

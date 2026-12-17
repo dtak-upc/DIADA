@@ -1,5 +1,10 @@
 # DIADA resubmission: handoff (state on 1 Dec 2026)
 
+> **17 Dec 2026: superseded for the new framing (relate, compute information with the G-test, serve).** To run the
+> resubmission's experiments, follow `resubmission/RUN_EXPERIMENTS.md`. The setup steps below (Docker images,
+> network, database, volume) still apply.
+
+
 This note lets a new machine, or a new Claude session, pick up the resubmission work. It covers what the paper now
 claims, how to run every experiment, what has been found so far, and what is left.
 
